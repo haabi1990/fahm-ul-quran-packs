@@ -108,6 +108,270 @@
                        "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sunanNisai-dc5d5949dddc.db.zip"
                    }
                ],
+    "hadith_json_backup":  {
+                               "value":  [
+                                             {
+                                                 "id":  "ara-abudawud",
+                                                 "file_name":  "ara-abudawud.json.zip",
+                                                 "size_bytes":  1013183,
+                                                 "sha256":  "44bda7403c515cc6122584afa8abb4badce91736bf89448e1c0aa01e128f6100",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-abudawud.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-abudawud1",
+                                                 "file_name":  "ara-abudawud1.json.zip",
+                                                 "size_bytes":  764995,
+                                                 "sha256":  "a804f764660dbee2da16b1f597ce162d0a68f4c69300ffc6818e7958ef7d4e8a",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-abudawud1.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-bukhari",
+                                                 "file_name":  "ara-bukhari.json.zip",
+                                                 "size_bytes":  1565000,
+                                                 "sha256":  "e301891902fc332e9a74bedb7107f1bb4692e61d8119cf20fcff912c9e61dc2c",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-bukhari.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-bukhari1",
+                                                 "file_name":  "ara-bukhari1.json.zip",
+                                                 "size_bytes":  1142095,
+                                                 "sha256":  "4c2d0dc3f3c2fd5cb6531b9aa950345d30afa612fed0f1e372a1ffa5e0d9d0a3",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-bukhari1.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-dehlawi",
+                                                 "file_name":  "ara-dehlawi.json.zip",
+                                                 "size_bytes":  1935,
+                                                 "sha256":  "2a0c48f99bf718962bba54d26269ef08350889b0cb95cff586be4c7c4a4455be",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-dehlawi.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-dehlawi1",
+                                                 "file_name":  "ara-dehlawi1.json.zip",
+                                                 "size_bytes":  1548,
+                                                 "sha256":  "39ae2daf7ef105046b32a2abecaf74c6d4c9e9ed3b33099cf24446a6f9ae6fe6",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-dehlawi1.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-ibnmajah",
+                                                 "file_name":  "ara-ibnmajah.json.zip",
+                                                 "size_bytes":  708666,
+                                                 "sha256":  "481274f7415dfdb10e8ce6bea2f0c52a12e780e8f120d59896fbd4812e3e4491",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-ibnmajah.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-ibnmajah1",
+                                                 "file_name":  "ara-ibnmajah1.json.zip",
+                                                 "size_bytes":  528892,
+                                                 "sha256":  "51fd4db93e30ea689428fbfd841b45b97a049d7eac7ccf8604207ec964af5634",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-ibnmajah1.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-malik",
+                                                 "file_name":  "ara-malik.json.zip",
+                                                 "size_bytes":  321283,
+                                                 "sha256":  "78e39b8549fad2cc3df4bb8a5d4c4e8212718c36b0050e38fd1ade7383588dda",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-malik.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-malik1",
+                                                 "file_name":  "ara-malik1.json.zip",
+                                                 "size_bytes":  238341,
+                                                 "sha256":  "5fbca181a7629213445701e6973a2955ce70bdfd47620ea7b4069a0c9bc81b5b",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-malik1.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-muslim",
+                                                 "file_name":  "ara-muslim.json.zip",
+                                                 "size_bytes":  1249091,
+                                                 "sha256":  "9f1183abfb5b958cac56841ae0362b41ce2e32eff3a45e197376c34aa6309a75",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-muslim.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-muslim1",
+                                                 "file_name":  "ara-muslim1.json.zip",
+                                                 "size_bytes":  930799,
+                                                 "sha256":  "d1ce40deac84202392d381c80cc70e4604b310e2c4ad17d066970a0a091005a9",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-muslim1.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-nasai",
+                                                 "file_name":  "ara-nasai.json.zip",
+                                                 "size_bytes":  863563,
+                                                 "sha256":  "a648bed5d1d4de674bfcab6ad92a6d9616d64dbadea6e304c772dd19f49253e6",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-nasai.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-nasai1",
+                                                 "file_name":  "ara-nasai1.json.zip",
+                                                 "size_bytes":  647583,
+                                                 "sha256":  "eab3c8dd88a3c5a8e9f81cd001da1ee11463a4883316eee186bb882338274a48",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-nasai1.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-nawawi",
+                                                 "file_name":  "ara-nawawi.json.zip",
+                                                 "size_bytes":  10247,
+                                                 "sha256":  "28b05ef695af63cf8dafe62908f68246a4a4ce5fc683a147a9b4ae4810982ea1",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-nawawi.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-nawawi1",
+                                                 "file_name":  "ara-nawawi1.json.zip",
+                                                 "size_bytes":  7662,
+                                                 "sha256":  "975b855638a6d5cc9e53905cc07f388a32f99acd8519228e81768410f7104563",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-nawawi1.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-qudsi",
+                                                 "file_name":  "ara-qudsi.json.zip",
+                                                 "size_bytes":  11015,
+                                                 "sha256":  "3b22c5611a342079ad3f995bd95ed8e79f4b3ea42e105e9a9bd4e59820222701",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-qudsi.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-qudsi1",
+                                                 "file_name":  "ara-qudsi1.json.zip",
+                                                 "size_bytes":  8194,
+                                                 "sha256":  "ca9d9ce6ab3cc73b1bac5bba5fdc98b6a2496b27c85fdaf93c37ba9b2e4e04b1",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-qudsi1.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-tirmidhi",
+                                                 "file_name":  "ara-tirmidhi.json.zip",
+                                                 "size_bytes":  968112,
+                                                 "sha256":  "49dbb06e62b51698dcd705a93ef1075b5afb526ae9262a1dacb1452990cbc0b6",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-tirmidhi.json.zip"
+                                             },
+                                             {
+                                                 "id":  "ara-tirmidhi1",
+                                                 "file_name":  "ara-tirmidhi1.json.zip",
+                                                 "size_bytes":  709690,
+                                                 "sha256":  "12801b718cb53d0549ea6700074860cd622bdc527cf39834614731d408ccc5c1",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/ara-tirmidhi1.json.zip"
+                                             },
+                                             {
+                                                 "id":  "eng-abudawud",
+                                                 "file_name":  "eng-abudawud.json.zip",
+                                                 "size_bytes":  754993,
+                                                 "sha256":  "169a1d225fe88fb310d23fcb5486da7b0ace12ac6f512af80088cd439013c05b",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/eng-abudawud.json.zip"
+                                             },
+                                             {
+                                                 "id":  "eng-bukhari",
+                                                 "file_name":  "eng-bukhari.json.zip",
+                                                 "size_bytes":  1270913,
+                                                 "sha256":  "c048b8893ed2eb9b124837837fcd70ec3407d28197480748c643047b291e7c9f",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/eng-bukhari.json.zip"
+                                             },
+                                             {
+                                                 "id":  "eng-dehlawi",
+                                                 "file_name":  "eng-dehlawi.json.zip",
+                                                 "size_bytes":  1777,
+                                                 "sha256":  "beb8308c238ccfba65487b54fca3af1046898280b6b4f0ee734afe4630e6108c",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/eng-dehlawi.json.zip"
+                                             },
+                                             {
+                                                 "id":  "eng-ibnmajah",
+                                                 "file_name":  "eng-ibnmajah.json.zip",
+                                                 "size_bytes":  494214,
+                                                 "sha256":  "e9ea3275209b673e8f1e680645a6a13df9e7c5799daa9f4836aa9f1323d10539",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/eng-ibnmajah.json.zip"
+                                             },
+                                             {
+                                                 "id":  "eng-malik",
+                                                 "file_name":  "eng-malik.json.zip",
+                                                 "size_bytes":  339041,
+                                                 "sha256":  "4011e9dfd506ba7b0fea3a22ae5779db9d645018b7dcc2114ad73c2b4951d3d8",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/eng-malik.json.zip"
+                                             },
+                                             {
+                                                 "id":  "eng-muslim",
+                                                 "file_name":  "eng-muslim.json.zip",
+                                                 "size_bytes":  945201,
+                                                 "sha256":  "6d3570f076ca6d85f0cb7eaf768700434a75254d15b4f6b35bfe30d01eaffa75",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/eng-muslim.json.zip"
+                                             },
+                                             {
+                                                 "id":  "eng-nasai",
+                                                 "file_name":  "eng-nasai.json.zip",
+                                                 "size_bytes":  601315,
+                                                 "sha256":  "9ea482fbbee0eb42f93a0bb27f959aa0eee361426eede977ee0db68a751d4456",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/eng-nasai.json.zip"
+                                             },
+                                             {
+                                                 "id":  "eng-nawawi",
+                                                 "file_name":  "eng-nawawi.json.zip",
+                                                 "size_bytes":  9946,
+                                                 "sha256":  "526d3804a7f9bb53a02ef6af247e853d1bfcf625ce317ac7d096f302660a2ede",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/eng-nawawi.json.zip"
+                                             },
+                                             {
+                                                 "id":  "eng-qudsi",
+                                                 "file_name":  "eng-qudsi.json.zip",
+                                                 "size_bytes":  10888,
+                                                 "sha256":  "ed4ce40e71937daf85459bcee28148a03a38424f97ecd807649ddcf95b833860",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/eng-qudsi.json.zip"
+                                             },
+                                             {
+                                                 "id":  "eng-tirmidhi",
+                                                 "file_name":  "eng-tirmidhi.json.zip",
+                                                 "size_bytes":  539763,
+                                                 "sha256":  "43d3bb0d20523e718cea393354e69150935a736640c67ac814b8cd70d3cd5365",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/eng-tirmidhi.json.zip"
+                                             },
+                                             {
+                                                 "id":  "urd-abudawud",
+                                                 "file_name":  "urd-abudawud.json.zip",
+                                                 "size_bytes":  922867,
+                                                 "sha256":  "2b4d5e09bb3574fedb936139d31273272d4f5b882712a7424494341d9fd42da5",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/urd-abudawud.json.zip"
+                                             },
+                                             {
+                                                 "id":  "urd-bukhari",
+                                                 "file_name":  "urd-bukhari.json.zip",
+                                                 "size_bytes":  1825662,
+                                                 "sha256":  "2ffcf1a7429696c0e89337e90e0b11fb8bbf5ef933c32482439c39f368437b07",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/urd-bukhari.json.zip"
+                                             },
+                                             {
+                                                 "id":  "urd-ibnmajah",
+                                                 "file_name":  "urd-ibnmajah.json.zip",
+                                                 "size_bytes":  586802,
+                                                 "sha256":  "384400bedd55121fb29b2ffa58137d1347cba426ec69938c1a3f05f853b52160",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/urd-ibnmajah.json.zip"
+                                             },
+                                             {
+                                                 "id":  "urd-malik",
+                                                 "file_name":  "urd-malik.json.zip",
+                                                 "size_bytes":  251662,
+                                                 "sha256":  "8cbb27590c4ff6a493cf68c830f24495cb81cb53d273f8fcc9f8b69bf31d46ed",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/urd-malik.json.zip"
+                                             },
+                                             {
+                                                 "id":  "urd-muslim",
+                                                 "file_name":  "urd-muslim.json.zip",
+                                                 "size_bytes":  1336398,
+                                                 "sha256":  "ffbba1ba6436c8c07760c259152b2e93173886f6fd61295cff8006ae2234d220",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/urd-muslim.json.zip"
+                                             },
+                                             {
+                                                 "id":  "urd-nasai",
+                                                 "file_name":  "urd-nasai.json.zip",
+                                                 "size_bytes":  577065,
+                                                 "sha256":  "673ee426235e15435e6aad314b966c047f0c685f6a19659a01b954f5e6c47e7b",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/urd-nasai.json.zip"
+                                             },
+                                             {
+                                                 "id":  "urd-tirmidhi",
+                                                 "file_name":  "urd-tirmidhi.json.zip",
+                                                 "size_bytes":  907387,
+                                                 "sha256":  "367d5be60fdf74a7d5507e24dae59cd3f60e5d50e314e4740b689c5b4dc6383e",
+                                                 "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/urd-tirmidhi.json.zip"
+                                             }
+                                         ],
+                               "Count":  37
+                           },
     "quran_text":  [
 
                    ],
