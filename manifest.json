@@ -110,12 +110,13 @@
                ],
     "hadith_json_backup_manifest":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/hadith-json-backup.json",
     "quran_text_manifest":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/quran-text.json",
+    "essentials_manifest":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/essentials.json",
     "audio_translations":  [
                                {
                                    "id":  "urdu-shamshad-ali-khan",
                                    "language":  "ur",
                                    "title_en":  "Shamshad Ali Khan (Urdu Translation)",
-                                   "title_ur":  "شمشاد علی خان (اردو ترجمہ)",
+                                   "title_ur":  "Ø´Ù…Ø´Ø§Ø¯ Ø¹Ù„ÛŒ Ø®Ø§Ù† (Ø§Ø±Ø¯Ùˆ ØªØ±Ø¬Ù…Û)",
                                    "type":  "ayah_by_ayah",
                                    "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/audio-ur-shamshad.json"
                                },
@@ -123,7 +124,7 @@
                                    "id":  "urdu-farhat-hashmi",
                                    "language":  "ur",
                                    "title_en":  "Dr. Farhat Hashmi (Word-for-Word Urdu)",
-                                   "title_ur":  "ڈاکٹر فرحت ہاشمی (لفظی ترجمہ)",
+                                   "title_ur":  "ÚˆØ§Ú©Ù¹Ø± ÙØ±Ø­Øª ÛØ§Ø´Ù…ÛŒ (Ù„ÙØ¸ÛŒ ØªØ±Ø¬Ù…Û)",
                                    "type":  "ayah_by_ayah",
                                    "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/audio-ur-farhat.json"
                                },
@@ -131,7 +132,7 @@
                                    "id":  "english-ibrahim-walk",
                                    "language":  "en",
                                    "title_en":  "Ibrahim Walk (Saheeh International - English Only)",
-                                   "title_ur":  "ابراہیم واک (صحيح انٹرنیشنل - انگریزی)",
+                                   "title_ur":  "Ø§Ø¨Ø±Ø§ÛÛŒÙ… ÙˆØ§Ú© (ØµØ­ÙŠØ­ Ø§Ù†Ù¹Ø±Ù†ÛŒØ´Ù†Ù„ - Ø§Ù†Ú¯Ø±ÛŒØ²ÛŒ)",
                                    "type":  "ayah_by_ayah",
                                    "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/audio-en-ibrahim-walk.json"
                                },
@@ -139,7 +140,7 @@
                                    "id":  "english-basfar-ibrahim-walk",
                                    "language":  "en",
                                    "title_en":  "Sheikh Abdullah Basfar + Ibrahim Walk (Arabic \u0026 English)",
-                                   "title_ur":  "شیخ عبد اللہ بصفر + ابراہیم واک (عربی مع انگریزی)",
+                                   "title_ur":  "Ø´ÛŒØ® Ø¹Ø¨Ø¯ Ø§Ù„Ù„Û Ø¨ØµÙØ± + Ø§Ø¨Ø±Ø§ÛÛŒÙ… ÙˆØ§Ú© (Ø¹Ø±Ø¨ÛŒ Ù…Ø¹ Ø§Ù†Ú¯Ø±ÛŒØ²ÛŒ)",
                                    "type":  "ayah_by_ayah_bilingual",
                                    "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/audio-en-basfar-walk.json"
                                }
@@ -148,56 +149,56 @@
                         {
                             "id":  "saad-al-ghamidi",
                             "title_en":  "Sheikh Saad Al-Ghamidi",
-                            "title_ar":  "الشيخ سعد الغامدي",
-                            "title_ur":  "شیخ سعد الغامدی",
+                            "title_ar":  "Ø§Ù„Ø´ÙŠØ® Ø³Ø¹Ø¯ Ø§Ù„ØºØ§Ù…Ø¯ÙŠ",
+                            "title_ur":  "Ø´ÛŒØ® Ø³Ø¹Ø¯ Ø§Ù„ØºØ§Ù…Ø¯ÛŒ",
                             "type":  "ayah_by_ayah",
                             "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/reciter-saad-al-ghamidi.json"
                         },
                         {
                             "id":  "mishary-alafasy",
                             "title_en":  "Sheikh Mishary Rashid Alafasy",
-                            "title_ar":  "الشيخ مشاري راشد العفاسي",
-                            "title_ur":  "شیخ مشاری راشد العفاسی",
+                            "title_ar":  "Ø§Ù„Ø´ÙŠØ® Ù…Ø´Ø§Ø±ÙŠ Ø±Ø§Ø´Ø¯ Ø§Ù„Ø¹ÙØ§Ø³ÙŠ",
+                            "title_ur":  "Ø´ÛŒØ® Ù…Ø´Ø§Ø±ÛŒ Ø±Ø§Ø´Ø¯ Ø§Ù„Ø¹ÙØ§Ø³ÛŒ",
                             "type":  "ayah_by_ayah",
                             "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/reciter-mishary-alafasy.json"
                         },
                         {
                             "id":  "abdul-basit",
                             "title_en":  "Sheikh Abdul Basit Abdus Samad",
-                            "title_ar":  "الشيخ عبد الباسط عبد الصمد",
-                            "title_ur":  "شیخ عبد الباسط عبد الصمد",
+                            "title_ar":  "Ø§Ù„Ø´ÙŠØ® Ø¹Ø¨Ø¯ Ø§Ù„Ø¨Ø§Ø³Ø· Ø¹Ø¨Ø¯ Ø§Ù„ØµÙ…Ø¯",
+                            "title_ur":  "Ø´ÛŒØ® Ø¹Ø¨Ø¯ Ø§Ù„Ø¨Ø§Ø³Ø· Ø¹Ø¨Ø¯ Ø§Ù„ØµÙ…Ø¯",
                             "type":  "ayah_by_ayah",
                             "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/reciter-abdul-basit.json"
                         },
                         {
                             "id":  "abdurrahman-sudais",
                             "title_en":  "Sheikh Abdul Rahman Al-Sudais",
-                            "title_ar":  "الشيخ عبد الرحمن السديس",
-                            "title_ur":  "شیخ عبد الرحمن السدیس",
+                            "title_ar":  "Ø§Ù„Ø´ÙŠØ® Ø¹Ø¨Ø¯ Ø§Ù„Ø±Ø­Ù…Ù† Ø§Ù„Ø³Ø¯ÙŠØ³",
+                            "title_ur":  "Ø´ÛŒØ® Ø¹Ø¨Ø¯ Ø§Ù„Ø±Ø­Ù…Ù† Ø§Ù„Ø³Ø¯ÛŒØ³",
                             "type":  "ayah_by_ayah",
                             "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/reciter-abdurrahman-sudais.json"
                         },
                         {
                             "id":  "saud-al-shuraim",
                             "title_en":  "Sheikh Saud Al-Shuraim",
-                            "title_ar":  "الشيخ سعود الشريم",
-                            "title_ur":  "شیخ سعود الشریم",
+                            "title_ar":  "Ø§Ù„Ø´ÙŠØ® Ø³Ø¹ÙˆØ¯ Ø§Ù„Ø´Ø±ÙŠÙ…",
+                            "title_ur":  "Ø´ÛŒØ® Ø³Ø¹ÙˆØ¯ Ø§Ù„Ø´Ø±ÛŒÙ…",
                             "type":  "ayah_by_ayah",
                             "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/reciter-saud-al-shuraim.json"
                         },
                         {
                             "id":  "maher-al-muaiqly",
                             "title_en":  "Sheikh Maher Al-Muaiqly",
-                            "title_ar":  "الشيخ ماهر المعيقلي",
-                            "title_ur":  "شیخ ماہر المعیقلی",
+                            "title_ar":  "Ø§Ù„Ø´ÙŠØ® Ù…Ø§Ù‡Ø± Ø§Ù„Ù…Ø¹ÙŠÙ‚Ù„ÙŠ",
+                            "title_ur":  "Ø´ÛŒØ® Ù…Ø§ÛØ± Ø§Ù„Ù…Ø¹ÛŒÙ‚Ù„ÛŒ",
                             "type":  "ayah_by_ayah",
                             "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/reciter-maher-al-muaiqly.json"
                         },
                         {
                             "id":  "khalil-al-husary",
                             "title_en":  "Sheikh Mahmoud Khalil Al-Husary",
-                            "title_ar":  "الشيخ محمود خليل الحصري",
-                            "title_ur":  "شیخ محمود خلیل الحصری",
+                            "title_ar":  "Ø§Ù„Ø´ÙŠØ® Ù…Ø­Ù…ÙˆØ¯ Ø®Ù„ÙŠÙ„ Ø§Ù„Ø­ØµØ±ÙŠ",
+                            "title_ur":  "Ø´ÛŒØ® Ù…Ø­Ù…ÙˆØ¯ Ø®Ù„ÛŒÙ„ Ø§Ù„Ø­ØµØ±ÛŒ",
                             "type":  "ayah_by_ayah",
                             "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/reciter-khalil-al-husary.json"
                         }
@@ -207,7 +208,7 @@
                               "id":  "tafseer-ur-dr-israr-ahmed",
                               "language":  "ur",
                               "title_en":  "Dr. Israr Ahmed (Bayan-ul-Quran Audio Tafseer)",
-                              "title_ur":  "ڈاکٹر اسرار احمد (بیان القرآن آڈیو تفسیر)",
+                              "title_ur":  "ÚˆØ§Ú©Ù¹Ø± Ø§Ø³Ø±Ø§Ø± Ø§Ø­Ù…Ø¯ (Ø¨ÛŒØ§Ù† Ø§Ù„Ù‚Ø±Ø¢Ù† Ø¢ÚˆÛŒÙˆ ØªÙØ³ÛŒØ±)",
                               "type":  "surah_by_surah",
                               "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/tafseer-ur-dr-israr.json"
                           }
