@@ -1,6 +1,6 @@
 {
     "app":  "Fahm Ul Quran",
-    "updated_at":  "2026-12-09",
+    "updated_at":  "2026-12-10",
     "hadith":  [
                    {
                        "id":  "alAdabAlMufrad",
@@ -375,7 +375,28 @@
     "quran_text":  [
 
                    ],
-    "audio":  [
+    "audio_translations":  [
+                               {
+                                   "id":  "urdu-shamshad-ali-khan",
+                                   "language":  "ur",
+                                   "title_en":  "Shamshad Ali Khan (Urdu Translation)",
+                                   "title_ur":  "شمشاد علی خان (اردو ترجمہ)",
+                                   "type":  "ayah_by_ayah",
+                                   "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/audio-ur-shamshad.json"
+                               },
+                               {
+                                   "id":  "urdu-farhat-hashmi",
+                                   "language":  "ur",
+                                   "title_en":  "Dr. Farhat Hashmi (Word-for-Word Urdu)",
+                                   "title_ur":  "ڈاکٹر فرحت ہاشمی (لفظی ترجمہ)",
+                                   "type":  "ayah_by_ayah",
+                                   "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/audio-ur-farhat.json"
+                               }
+                           ],
+    "tafseer_audio":  [
 
-              ]
+                      ],
+    "recitations":  [
+
+                    ]
 }
