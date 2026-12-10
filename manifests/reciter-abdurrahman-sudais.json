@@ -1,0 +1,813 @@
+﻿{
+    "id":  "abdurrahman-sudais",
+    "title_en":  "Sheikh Abdul Rahman Al-Sudais",
+    "title_ar":  "الشيخ عبد الرحمن السديس",
+    "title_ur":  "شیخ عبد الرحمن السدیس",
+    "type":  "ayah_by_ayah",
+    "full_pack":  {
+                      "file_name":  "abdurrahman-sudais-full.zip",
+                      "size_bytes":  612152391,
+                      "sha256":  "6cc822fad14a4124de92fedce893457362f198818da8fac002cbc4413bf1fd1d",
+                      "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-full.zip"
+                  },
+    "surahs":  [
+                   {
+                       "surah":  1,
+                       "file_name":  "abdurrahman-sudais-001.zip",
+                       "size_bytes":  308879,
+                       "sha256":  "9a1c0656ca4aced24b0276343b775ae4fea344ccba71c2a7e8c66ec13ef88695",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-001.zip"
+                   },
+                   {
+                       "surah":  2,
+                       "file_name":  "abdurrahman-sudais-002.zip",
+                       "size_bytes":  47731002,
+                       "sha256":  "c96fdd424e00b287670e1d4c02fe2308605724591253a60fb6e89839466d4a32",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-002.zip"
+                   },
+                   {
+                       "surah":  3,
+                       "file_name":  "abdurrahman-sudais-003.zip",
+                       "size_bytes":  26622725,
+                       "sha256":  "9ff9cb2f8fe57af2e34d15df84b15ca1924a2630b38cc3abbcadc186483cb60d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-003.zip"
+                   },
+                   {
+                       "surah":  4,
+                       "file_name":  "abdurrahman-sudais-004.zip",
+                       "size_bytes":  29321420,
+                       "sha256":  "a6e931fd46248e140c0b6a6d3d260e28e87ac788ce14cf3080fedcd2dae6be92",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-004.zip"
+                   },
+                   {
+                       "surah":  5,
+                       "file_name":  "abdurrahman-sudais-005.zip",
+                       "size_bytes":  21605759,
+                       "sha256":  "efc9d84db1f13a78bab77e73294b9a95bf11046b2b9f00010cf2331e8c463fbd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-005.zip"
+                   },
+                   {
+                       "surah":  6,
+                       "file_name":  "abdurrahman-sudais-006.zip",
+                       "size_bytes":  22685925,
+                       "sha256":  "f8317aed61fec9f27edb86f37474c62673970c81b5042b805b6e9f1d29486bc0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-006.zip"
+                   },
+                   {
+                       "surah":  7,
+                       "file_name":  "abdurrahman-sudais-007.zip",
+                       "size_bytes":  25826334,
+                       "sha256":  "0adfd68b545bfc8b3789ba7fce857c54dbbf672c4158282b9847a47aed4ece35",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-007.zip"
+                   },
+                   {
+                       "surah":  8,
+                       "file_name":  "abdurrahman-sudais-008.zip",
+                       "size_bytes":  9653493,
+                       "sha256":  "eac499608c7ecfe8a32c18e6597b52eca4ddb69edeb87a138a62d887dbac9f11",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-008.zip"
+                   },
+                   {
+                       "surah":  9,
+                       "file_name":  "abdurrahman-sudais-009.zip",
+                       "size_bytes":  19674864,
+                       "sha256":  "e5b7901eac8822bc6b7393de1394f024642aa290bed03c83712ab96209de9e9c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-009.zip"
+                   },
+                   {
+                       "surah":  10,
+                       "file_name":  "abdurrahman-sudais-010.zip",
+                       "size_bytes":  14035571,
+                       "sha256":  "6271aaf9b7f28923c26985ac372001a8870207918b38dfce1e3a3649358e3a5a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-010.zip"
+                   },
+                   {
+                       "surah":  11,
+                       "file_name":  "abdurrahman-sudais-011.zip",
+                       "size_bytes":  15131102,
+                       "sha256":  "6cd013329d47c0cdc37ab5565df58ddf02a6d262b22bfa119b15abe2a8c66033",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-011.zip"
+                   },
+                   {
+                       "surah":  12,
+                       "file_name":  "abdurrahman-sudais-012.zip",
+                       "size_bytes":  13084314,
+                       "sha256":  "d2d0cb0c7c29ad02735f12d8556e31d53889ca66d22ef69c611d0e6fa7c31f92",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-012.zip"
+                   },
+                   {
+                       "surah":  13,
+                       "file_name":  "abdurrahman-sudais-013.zip",
+                       "size_bytes":  7149559,
+                       "sha256":  "bf8dcd7c92bd230a944bff9b2608e5e4a447115fa9895ee6b91335a1a5d17322",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-013.zip"
+                   },
+                   {
+                       "surah":  14,
+                       "file_name":  "abdurrahman-sudais-014.zip",
+                       "size_bytes":  6317520,
+                       "sha256":  "57be42f26148ea8573420efad7326bf4350dcccf601c599a80fcf923f49cdb34",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-014.zip"
+                   },
+                   {
+                       "surah":  15,
+                       "file_name":  "abdurrahman-sudais-015.zip",
+                       "size_bytes":  5318218,
+                       "sha256":  "c8bbfde5d7067bd3c4ce14cc037cf2c12787dec9bcedd4d01bc4d35cd01981ed",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-015.zip"
+                   },
+                   {
+                       "surah":  16,
+                       "file_name":  "abdurrahman-sudais-016.zip",
+                       "size_bytes":  13895709,
+                       "sha256":  "06d8592af08c86ef74637c73a75aef1d84647a4474b5393f6af7754a84e46697",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-016.zip"
+                   },
+                   {
+                       "surah":  17,
+                       "file_name":  "abdurrahman-sudais-017.zip",
+                       "size_bytes":  12220682,
+                       "sha256":  "399c5ad6958a153e661bbe4677802c397a13af54c588b1362ac69dfa6b16af90",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-017.zip"
+                   },
+                   {
+                       "surah":  18,
+                       "file_name":  "abdurrahman-sudais-018.zip",
+                       "size_bytes":  11425331,
+                       "sha256":  "e92884d1302b732727805807d5c908f34ed6144b7d49223b98b7228acb6baaea",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-018.zip"
+                   },
+                   {
+                       "surah":  19,
+                       "file_name":  "abdurrahman-sudais-019.zip",
+                       "size_bytes":  7569183,
+                       "sha256":  "fe5f020322b83a35ae1a23f2c256e32e7fe18e499a7e234b4db56fe8979d7fe3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-019.zip"
+                   },
+                   {
+                       "surah":  20,
+                       "file_name":  "abdurrahman-sudais-020.zip",
+                       "size_bytes":  9215350,
+                       "sha256":  "2a073256c4728c150d1fdf6eeed7389079786e69c5d3c3adfa70341572920ff2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-020.zip"
+                   },
+                   {
+                       "surah":  21,
+                       "file_name":  "abdurrahman-sudais-021.zip",
+                       "size_bytes":  9207910,
+                       "sha256":  "af6543b87022e8bc1b9606ecc9a11dc04f1fea6478a352bf637154af4e4f687f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-021.zip"
+                   },
+                   {
+                       "surah":  22,
+                       "file_name":  "abdurrahman-sudais-022.zip",
+                       "size_bytes":  9542584,
+                       "sha256":  "b3ce840a2213ff73b0ab6ed6961763e9fa8789645af6a64fa3cf01f40b756c0c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-022.zip"
+                   },
+                   {
+                       "surah":  23,
+                       "file_name":  "abdurrahman-sudais-023.zip",
+                       "size_bytes":  8017355,
+                       "sha256":  "9eef39a0381ed92120e39724ce6382ace1b715803c973d63029de894f7f1a08e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-023.zip"
+                   },
+                   {
+                       "surah":  24,
+                       "file_name":  "abdurrahman-sudais-024.zip",
+                       "size_bytes":  10528382,
+                       "sha256":  "dbf29be7f2f645c16f66f7c29e0c94d0e49e7217b92c30e148feaaced0c2837b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-024.zip"
+                   },
+                   {
+                       "surah":  25,
+                       "file_name":  "abdurrahman-sudais-025.zip",
+                       "size_bytes":  6800875,
+                       "sha256":  "d515f1f39f492aeb16b0df86909eebc8c40a58febae23bdaa8e5452f8a6c9eff",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-025.zip"
+                   },
+                   {
+                       "surah":  26,
+                       "file_name":  "abdurrahman-sudais-026.zip",
+                       "size_bytes":  9712709,
+                       "sha256":  "371d4dcf0c1a84dd26ad57f9d0ac8641428dccd3c485f69a87fd29e3ba67a694",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-026.zip"
+                   },
+                   {
+                       "surah":  27,
+                       "file_name":  "abdurrahman-sudais-027.zip",
+                       "size_bytes":  8316104,
+                       "sha256":  "cf8f10134bbf19c27c6d5b071799f0e2fb94bad031fde785e4f99145f96bb07c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-027.zip"
+                   },
+                   {
+                       "surah":  28,
+                       "file_name":  "abdurrahman-sudais-028.zip",
+                       "size_bytes":  10938495,
+                       "sha256":  "155ed83fc044365192e5de8d216d3f3b1c14ab28ab5b2a945884d78e9b2b1936",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-028.zip"
+                   },
+                   {
+                       "surah":  29,
+                       "file_name":  "abdurrahman-sudais-029.zip",
+                       "size_bytes":  7258465,
+                       "sha256":  "d8dda827d4c4b0726785cb0d4ebfcdae1240d1c408cc5e17d998cdeefec4377f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-029.zip"
+                   },
+                   {
+                       "surah":  30,
+                       "file_name":  "abdurrahman-sudais-030.zip",
+                       "size_bytes":  5751018,
+                       "sha256":  "c0b5f2becbcd779da86374e27b9c95ac86e454b58d3b2879fe8a39f4ba60f577",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-030.zip"
+                   },
+                   {
+                       "surah":  31,
+                       "file_name":  "abdurrahman-sudais-031.zip",
+                       "size_bytes":  4165037,
+                       "sha256":  "4da314ccc9bff6e89498fbc08fd939fb721e96bae6e4087387bbcfed731daf80",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-031.zip"
+                   },
+                   {
+                       "surah":  32,
+                       "file_name":  "abdurrahman-sudais-032.zip",
+                       "size_bytes":  2808181,
+                       "sha256":  "6ab6db108271614a66a21131f4974221b40762e6d4c6fdedbd16d15dbd2c2b81",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-032.zip"
+                   },
+                   {
+                       "surah":  33,
+                       "file_name":  "abdurrahman-sudais-033.zip",
+                       "size_bytes":  11513072,
+                       "sha256":  "062c0ddeb25eb25f678a44f1f0d268c51a8cf9685199681dd884e0419797cb82",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-033.zip"
+                   },
+                   {
+                       "surah":  34,
+                       "file_name":  "abdurrahman-sudais-034.zip",
+                       "size_bytes":  6939719,
+                       "sha256":  "983044b6c2875b7a0e942609f1c622978c4dffcc63b5e51862548d9ea52982fc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-034.zip"
+                   },
+                   {
+                       "surah":  35,
+                       "file_name":  "abdurrahman-sudais-035.zip",
+                       "size_bytes":  5583208,
+                       "sha256":  "bef091dd2b62d15918545c9f4686a9a8159969a78d8c27c0ad4d58d8642cd5d8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-035.zip"
+                   },
+                   {
+                       "surah":  36,
+                       "file_name":  "abdurrahman-sudais-036.zip",
+                       "size_bytes":  6087071,
+                       "sha256":  "be12137bcb51f9f11515906aa3d5658d794de16737a978591d87a7cfab3b1898",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-036.zip"
+                   },
+                   {
+                       "surah":  37,
+                       "file_name":  "abdurrahman-sudais-037.zip",
+                       "size_bytes":  6892765,
+                       "sha256":  "8180ced1c121cba031fe119e82eb88b24d58b05aa3bb8a91b6066db519261bc1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-037.zip"
+                   },
+                   {
+                       "surah":  38,
+                       "file_name":  "abdurrahman-sudais-038.zip",
+                       "size_bytes":  5572543,
+                       "sha256":  "59af0a7509ef832e99cbb29e6f6fa23855377a112fa459d62a43bc608c899f6d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-038.zip"
+                   },
+                   {
+                       "surah":  39,
+                       "file_name":  "abdurrahman-sudais-039.zip",
+                       "size_bytes":  9078291,
+                       "sha256":  "71fe0e03baa5ce783db06e458a68595f876e293cb0279028d76ac1ff797bc0e1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-039.zip"
+                   },
+                   {
+                       "surah":  40,
+                       "file_name":  "abdurrahman-sudais-040.zip",
+                       "size_bytes":  9697299,
+                       "sha256":  "7a6ef22e5ba8212a27bc83bb22e46d1b89c796f77d624db8b650b8a1bb64f490",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-040.zip"
+                   },
+                   {
+                       "surah":  41,
+                       "file_name":  "abdurrahman-sudais-041.zip",
+                       "size_bytes":  6141938,
+                       "sha256":  "9339957c721fb58c908cea114099c1041661acc30b9bfba3e1971c97c14e4511",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-041.zip"
+                   },
+                   {
+                       "surah":  42,
+                       "file_name":  "abdurrahman-sudais-042.zip",
+                       "size_bytes":  7168499,
+                       "sha256":  "55f8af627a83b4efdadd9ca0f24e0dc6210ed88d21df3f609913812664f87c90",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-042.zip"
+                   },
+                   {
+                       "surah":  43,
+                       "file_name":  "abdurrahman-sudais-043.zip",
+                       "size_bytes":  7730470,
+                       "sha256":  "c8e8996e7809a64ec8f26c85daa7d1c4b652724426d4095200e6a42bcbd976a1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-043.zip"
+                   },
+                   {
+                       "surah":  44,
+                       "file_name":  "abdurrahman-sudais-044.zip",
+                       "size_bytes":  3143104,
+                       "sha256":  "215a0781d89e7fa3b3f0bc6671da291ed07e19e989857ba333c101eb973014bd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-044.zip"
+                   },
+                   {
+                       "surah":  45,
+                       "file_name":  "abdurrahman-sudais-045.zip",
+                       "size_bytes":  4008788,
+                       "sha256":  "b1ab58f6169bca936b6eb700de7192181b9bd20501d01363c44ca40d0ab15bd0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-045.zip"
+                   },
+                   {
+                       "surah":  46,
+                       "file_name":  "abdurrahman-sudais-046.zip",
+                       "size_bytes":  5080397,
+                       "sha256":  "728c22daf0678adb8d09657a38d91d502e40dd4027fc5c612c263bcb6048c46c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-046.zip"
+                   },
+                   {
+                       "surah":  47,
+                       "file_name":  "abdurrahman-sudais-047.zip",
+                       "size_bytes":  4453669,
+                       "sha256":  "88eadfe1779eb8780d2f3d2dcb0fd14806ada7c5e2a354ce041f5fbe1ea15b8e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-047.zip"
+                   },
+                   {
+                       "surah":  48,
+                       "file_name":  "abdurrahman-sudais-048.zip",
+                       "size_bytes":  4646341,
+                       "sha256":  "fbdea72e61ab1beed562e6a94ce1b294997dea14cfe06bb044c46f7d4503eaf2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-048.zip"
+                   },
+                   {
+                       "surah":  49,
+                       "file_name":  "abdurrahman-sudais-049.zip",
+                       "size_bytes":  2962936,
+                       "sha256":  "b63e5e4ff91088e64ffb275deb72cafb90274c6851c0bd71cd06e3e96bc562d4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-049.zip"
+                   },
+                   {
+                       "surah":  50,
+                       "file_name":  "abdurrahman-sudais-050.zip",
+                       "size_bytes":  3547009,
+                       "sha256":  "d2003dcd3a28a9056cd5f934808bede714eb4573038076f17e19d540412ec2e0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-050.zip"
+                   },
+                   {
+                       "surah":  51,
+                       "file_name":  "abdurrahman-sudais-051.zip",
+                       "size_bytes":  3263589,
+                       "sha256":  "04f2382d6edc378399ce6579f1deea5090fef5f208e895b8808d46aa8bd97916",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-051.zip"
+                   },
+                   {
+                       "surah":  52,
+                       "file_name":  "abdurrahman-sudais-052.zip",
+                       "size_bytes":  2723048,
+                       "sha256":  "6b4d288eca02b682f617263fb4b81ab5900a3c193c536f08b363839cdd83c5f0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-052.zip"
+                   },
+                   {
+                       "surah":  53,
+                       "file_name":  "abdurrahman-sudais-053.zip",
+                       "size_bytes":  3205453,
+                       "sha256":  "5c0a006485a6c75f0f884c730b36b1c875eac31c25be7e88cd2de73529676a6f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-053.zip"
+                   },
+                   {
+                       "surah":  54,
+                       "file_name":  "abdurrahman-sudais-054.zip",
+                       "size_bytes":  2801199,
+                       "sha256":  "758f014c65a8dbf1bfaa12c5600987e2179c530b9ae1de42cf9e194fc0aed059",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-054.zip"
+                   },
+                   {
+                       "surah":  55,
+                       "file_name":  "abdurrahman-sudais-055.zip",
+                       "size_bytes":  3838650,
+                       "sha256":  "3fb0e8d89ecf5e9a5a32ee7ff4266521e3ea1704c31b359a504369f887dd8459",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-055.zip"
+                   },
+                   {
+                       "surah":  56,
+                       "file_name":  "abdurrahman-sudais-056.zip",
+                       "size_bytes":  3076461,
+                       "sha256":  "0dc7a7617f10bd785bdc197617e9430031fd00c54490a221ff867f98d6719410",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-056.zip"
+                   },
+                   {
+                       "surah":  57,
+                       "file_name":  "abdurrahman-sudais-057.zip",
+                       "size_bytes":  4229152,
+                       "sha256":  "c4ff631b4a12c34b04a4912a9f9215119d0a8ea8fa305c18289ed5a4bd68f909",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-057.zip"
+                   },
+                   {
+                       "surah":  58,
+                       "file_name":  "abdurrahman-sudais-058.zip",
+                       "size_bytes":  4040566,
+                       "sha256":  "49dabee7a2d874f7dcbeff6d298c420dec6ccc2e37ac45d1f69af752183a3ee1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-058.zip"
+                   },
+                   {
+                       "surah":  59,
+                       "file_name":  "abdurrahman-sudais-059.zip",
+                       "size_bytes":  3736437,
+                       "sha256":  "67e2d0e7211a10ab6556b2191042e816a5d5ba98b3882ad58a6d5c15c912b750",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-059.zip"
+                   },
+                   {
+                       "surah":  60,
+                       "file_name":  "abdurrahman-sudais-060.zip",
+                       "size_bytes":  2946763,
+                       "sha256":  "06f46efa9fb001d69d6683587f4d6f806ac75ca30ed42d881f6a9354c23abf8a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-060.zip"
+                   },
+                   {
+                       "surah":  61,
+                       "file_name":  "abdurrahman-sudais-061.zip",
+                       "size_bytes":  1867097,
+                       "sha256":  "77a634a34e6775274bb6faa6b45e22cb52d8be6139a6b5417efb7c701689c392",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-061.zip"
+                   },
+                   {
+                       "surah":  62,
+                       "file_name":  "abdurrahman-sudais-062.zip",
+                       "size_bytes":  1459040,
+                       "sha256":  "bece51ec22e161955c91216d6f8a652602f5c07a1b50e7a0ea394fd606f61ef5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-062.zip"
+                   },
+                   {
+                       "surah":  63,
+                       "file_name":  "abdurrahman-sudais-063.zip",
+                       "size_bytes":  1591974,
+                       "sha256":  "d17ca0db994914c464b78b98635d496b355fdb49f5398b21074cd3e67a19fade",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-063.zip"
+                   },
+                   {
+                       "surah":  64,
+                       "file_name":  "abdurrahman-sudais-064.zip",
+                       "size_bytes":  1971592,
+                       "sha256":  "119e12798112c68d6dab5eab5037475c4c91c5c44599282f1fff7352c0840ae4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-064.zip"
+                   },
+                   {
+                       "surah":  65,
+                       "file_name":  "abdurrahman-sudais-065.zip",
+                       "size_bytes":  2308562,
+                       "sha256":  "25627621874e137aec1451d77c1a595fee825aad71afdb24843966fbd17f06e4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-065.zip"
+                   },
+                   {
+                       "surah":  66,
+                       "file_name":  "abdurrahman-sudais-066.zip",
+                       "size_bytes":  2259025,
+                       "sha256":  "95e629191edcb0a82852b11dc8efe66c2d55f26a0783e0b4a81c13c2879f5f6f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-066.zip"
+                   },
+                   {
+                       "surah":  67,
+                       "file_name":  "abdurrahman-sudais-067.zip",
+                       "size_bytes":  2876085,
+                       "sha256":  "2c13460e64edc0096cedc3a452fdeb1ad6a4dc8e81c940573695e71b518136bb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-067.zip"
+                   },
+                   {
+                       "surah":  68,
+                       "file_name":  "abdurrahman-sudais-068.zip",
+                       "size_bytes":  2668399,
+                       "sha256":  "ec22e1e030e14c1112ed5f31c4c0aea77dbeb2583de40b9598e8c5998daf832e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-068.zip"
+                   },
+                   {
+                       "surah":  69,
+                       "file_name":  "abdurrahman-sudais-069.zip",
+                       "size_bytes":  2629728,
+                       "sha256":  "b0c75595a1716ef04371933cbcf8f4e3216945187fbfaa9e971bbbb9756f873c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-069.zip"
+                   },
+                   {
+                       "surah":  70,
+                       "file_name":  "abdurrahman-sudais-070.zip",
+                       "size_bytes":  2342598,
+                       "sha256":  "d5101fd24f3dbb9b793a839258d6d395814e7a290869795f54680605a835bc37",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-070.zip"
+                   },
+                   {
+                       "surah":  71,
+                       "file_name":  "abdurrahman-sudais-071.zip",
+                       "size_bytes":  2040695,
+                       "sha256":  "482ba7cd1f55e27d3353863e4036cbd4371f91584a69cb7ee98b0161a60139ed",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-071.zip"
+                   },
+                   {
+                       "surah":  72,
+                       "file_name":  "abdurrahman-sudais-072.zip",
+                       "size_bytes":  2170699,
+                       "sha256":  "47694e62b7769a68481800e4910ab3526d6192571fc17120406564fac0432256",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-072.zip"
+                   },
+                   {
+                       "surah":  73,
+                       "file_name":  "abdurrahman-sudais-073.zip",
+                       "size_bytes":  1640286,
+                       "sha256":  "2251eebb6da033ca1173911a02cde0925f62589108bfb19a5b0ff41ad407c7ef",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-073.zip"
+                   },
+                   {
+                       "surah":  74,
+                       "file_name":  "abdurrahman-sudais-074.zip",
+                       "size_bytes":  2081012,
+                       "sha256":  "5a26a077cfd85f7b075ea8d4cf401145ee85c4504b5d09be7c929b5a5b4d69e0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-074.zip"
+                   },
+                   {
+                       "surah":  75,
+                       "file_name":  "abdurrahman-sudais-075.zip",
+                       "size_bytes":  1301963,
+                       "sha256":  "0c5e611f81925961c25114915a576b029e87c5675da3ec724f3bbdfb3c71f4e2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-075.zip"
+                   },
+                   {
+                       "surah":  76,
+                       "file_name":  "abdurrahman-sudais-076.zip",
+                       "size_bytes":  2014032,
+                       "sha256":  "6a4b5237e1e56b42ccf7ccf5ea7183042b0d451f3086bdec1407fd93844d81f5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-076.zip"
+                   },
+                   {
+                       "surah":  77,
+                       "file_name":  "abdurrahman-sudais-077.zip",
+                       "size_bytes":  1683752,
+                       "sha256":  "2e4938a2ee7395da7e2130a9c78a7a4a49e576efec262e04b257dd971077f4ef",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-077.zip"
+                   },
+                   {
+                       "surah":  78,
+                       "file_name":  "abdurrahman-sudais-078.zip",
+                       "size_bytes":  1705963,
+                       "sha256":  "98cf290c8e59aa4f3bbbfb383ef1ffa7a2b44b35d2b260282eeee6ae0f599236",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-078.zip"
+                   },
+                   {
+                       "surah":  79,
+                       "file_name":  "abdurrahman-sudais-079.zip",
+                       "size_bytes":  1451127,
+                       "sha256":  "81929e564bbe5df200e659df4dc5e42fb330301cbc05f2f237b499001ccaa2ad",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-079.zip"
+                   },
+                   {
+                       "surah":  80,
+                       "file_name":  "abdurrahman-sudais-080.zip",
+                       "size_bytes":  1205560,
+                       "sha256":  "60f8f516df3a705f8dade377b6f267cc18d6105bfa034030c5e339d29b1c8cf2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-080.zip"
+                   },
+                   {
+                       "surah":  81,
+                       "file_name":  "abdurrahman-sudais-081.zip",
+                       "size_bytes":  828502,
+                       "sha256":  "838de2508131df9f5a107ff71ecc606b89b0a1590c76e4cfd1df6eb259764034",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-081.zip"
+                   },
+                   {
+                       "surah":  82,
+                       "file_name":  "abdurrahman-sudais-082.zip",
+                       "size_bytes":  616235,
+                       "sha256":  "16e2ef281422dc3d2f9edc262f16d4907a8c871d273de89bcb0401ca1640936e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-082.zip"
+                   },
+                   {
+                       "surah":  83,
+                       "file_name":  "abdurrahman-sudais-083.zip",
+                       "size_bytes":  1375760,
+                       "sha256":  "0c26b3ab925b06538d416a8ecb4ce73d5acd6ca170eaf27f2cfdd565cb568841",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-083.zip"
+                   },
+                   {
+                       "surah":  84,
+                       "file_name":  "abdurrahman-sudais-084.zip",
+                       "size_bytes":  864294,
+                       "sha256":  "0717874551450ec2b6f44b7c22cccffd23c705b0230ccfd95c91c566b4bc87b5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-084.zip"
+                   },
+                   {
+                       "surah":  85,
+                       "file_name":  "abdurrahman-sudais-085.zip",
+                       "size_bytes":  889076,
+                       "sha256":  "62576e58c2fb05f13c11248d35a9b5201c181d6e63fc411955d2ada9f81a383a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-085.zip"
+                   },
+                   {
+                       "surah":  86,
+                       "file_name":  "abdurrahman-sudais-086.zip",
+                       "size_bytes":  567354,
+                       "sha256":  "6c704aa18e2814d5f13df8af35181fdf4b4f535a9ab921806ca436d9fdc8f366",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-086.zip"
+                   },
+                   {
+                       "surah":  87,
+                       "file_name":  "abdurrahman-sudais-087.zip",
+                       "size_bytes":  589067,
+                       "sha256":  "5f254092be73402fcf2b58c6f928c1d5db0aea0211853238f1813a797a3896b2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-087.zip"
+                   },
+                   {
+                       "surah":  88,
+                       "file_name":  "abdurrahman-sudais-088.zip",
+                       "size_bytes":  822991,
+                       "sha256":  "d96053a2ac3ead78bb3597cedadcd3ef8ab7307f85149bd3aa954754440036f1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-088.zip"
+                   },
+                   {
+                       "surah":  89,
+                       "file_name":  "abdurrahman-sudais-089.zip",
+                       "size_bytes":  1177676,
+                       "sha256":  "b9081c59e415cac4615737a790a5d98b4cf736890826bd87b24f899a2c71f09b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-089.zip"
+                   },
+                   {
+                       "surah":  90,
+                       "file_name":  "abdurrahman-sudais-090.zip",
+                       "size_bytes":  646019,
+                       "sha256":  "8ed5a152deec446a1971dd2d637edbfdef34c5f1b3dca0a402fac5af5422c8d6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-090.zip"
+                   },
+                   {
+                       "surah":  91,
+                       "file_name":  "abdurrahman-sudais-091.zip",
+                       "size_bytes":  488144,
+                       "sha256":  "0cae6bfd6220d6be4cbef59a7326093d84e85bac716896f8fb7cc76d444a5dc5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-091.zip"
+                   },
+                   {
+                       "surah":  92,
+                       "file_name":  "abdurrahman-sudais-092.zip",
+                       "size_bytes":  626041,
+                       "sha256":  "e26f65178cb8bb1ef4da2235f9d7b6439822d604e5e3336fc27a84d80c2e3e68",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-092.zip"
+                   },
+                   {
+                       "surah":  93,
+                       "file_name":  "abdurrahman-sudais-093.zip",
+                       "size_bytes":  370510,
+                       "sha256":  "29a9ac61d842bcd46d54d4d1c9bb364b7e00f497795cd48afc1c3d18284433c5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-093.zip"
+                   },
+                   {
+                       "surah":  94,
+                       "file_name":  "abdurrahman-sudais-094.zip",
+                       "size_bytes":  213450,
+                       "sha256":  "f5033e7b159b048c714d16dfd82f9184117859e08ea1c6ba61414799c02e1e06",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-094.zip"
+                   },
+                   {
+                       "surah":  95,
+                       "file_name":  "abdurrahman-sudais-095.zip",
+                       "size_bytes":  307092,
+                       "sha256":  "c1e50176f2d0ddacdcb55effde337adf6ed3962093f197c8af97bc4f9f6ebc4e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-095.zip"
+                   },
+                   {
+                       "surah":  96,
+                       "file_name":  "abdurrahman-sudais-096.zip",
+                       "size_bytes":  572346,
+                       "sha256":  "7a65e4213f84211d3b7f8a38f6109504f5be6d4e47e77197b3c195cd15899275",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-096.zip"
+                   },
+                   {
+                       "surah":  97,
+                       "file_name":  "abdurrahman-sudais-097.zip",
+                       "size_bytes":  259993,
+                       "sha256":  "e3075d094609e804d25b89da57cacf9371e6e0e9b1454ec6c9de6a7c5de73031",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-097.zip"
+                   },
+                   {
+                       "surah":  98,
+                       "file_name":  "abdurrahman-sudais-098.zip",
+                       "size_bytes":  746229,
+                       "sha256":  "a043f0738e678d337329a39b1211defffc3e2c302ae937b6a51549f2dc0e11ad",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-098.zip"
+                   },
+                   {
+                       "surah":  99,
+                       "file_name":  "abdurrahman-sudais-099.zip",
+                       "size_bytes":  403248,
+                       "sha256":  "df40e03ac3f41386b81f7f6ee537429b808902de7ee35d6381ec7490765b0fb8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-099.zip"
+                   },
+                   {
+                       "surah":  100,
+                       "file_name":  "abdurrahman-sudais-100.zip",
+                       "size_bytes":  452019,
+                       "sha256":  "cb874e702a6f99d7ec0b17f1083cfedd5c9bbdbf72753b59249b6bf1f699e039",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-100.zip"
+                   },
+                   {
+                       "surah":  101,
+                       "file_name":  "abdurrahman-sudais-101.zip",
+                       "size_bytes":  423600,
+                       "sha256":  "6287015f9d322023c2d79702e5739b81fab46c7670041d578772b12d6a840a47",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-101.zip"
+                   },
+                   {
+                       "surah":  102,
+                       "file_name":  "abdurrahman-sudais-102.zip",
+                       "size_bytes":  344092,
+                       "sha256":  "404976572185aa96780e18dfb4ecdc9c9cff4190a93b5a33bb3759a79234e958",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-102.zip"
+                   },
+                   {
+                       "surah":  103,
+                       "file_name":  "abdurrahman-sudais-103.zip",
+                       "size_bytes":  205659,
+                       "sha256":  "d6de80d1eb0d363029953d407f344b9380dab407d619e2adb7a7b5aff16357cc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-103.zip"
+                   },
+                   {
+                       "surah":  104,
+                       "file_name":  "abdurrahman-sudais-104.zip",
+                       "size_bytes":  333946,
+                       "sha256":  "a34c82d2928c0a80c6622892ab582be796b5d792554140ccfcd20ed3e554a3ea",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-104.zip"
+                   },
+                   {
+                       "surah":  105,
+                       "file_name":  "abdurrahman-sudais-105.zip",
+                       "size_bytes":  282563,
+                       "sha256":  "36e21706fc837897436f663d2b7e7bc0e304f585f76bfe05030729e203a64dec",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-105.zip"
+                   },
+                   {
+                       "surah":  106,
+                       "file_name":  "abdurrahman-sudais-106.zip",
+                       "size_bytes":  242539,
+                       "sha256":  "baa217ddb8a36f936dd1c1c88c3b303202acc4574e6880c03f78bf913668df97",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-106.zip"
+                   },
+                   {
+                       "surah":  107,
+                       "file_name":  "abdurrahman-sudais-107.zip",
+                       "size_bytes":  279408,
+                       "sha256":  "9395d57b71767d305f011ad4a28873ab3890c6d40403d111dddb83f87b74309a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-107.zip"
+                   },
+                   {
+                       "surah":  108,
+                       "file_name":  "abdurrahman-sudais-108.zip",
+                       "size_bytes":  136267,
+                       "sha256":  "3aea359820770c30e164deb9aeabcde0b58b4b6d9842d02edf60b137c2fca547",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-108.zip"
+                   },
+                   {
+                       "surah":  109,
+                       "file_name":  "abdurrahman-sudais-109.zip",
+                       "size_bytes":  246500,
+                       "sha256":  "06bee7c691b758998f63d897bd6f6269798fe01c055b7483a82b50b91f35d0e2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-109.zip"
+                   },
+                   {
+                       "surah":  110,
+                       "file_name":  "abdurrahman-sudais-110.zip",
+                       "size_bytes":  213391,
+                       "sha256":  "e0b035c9bf67b7b8a329c4f7201ba3062c75b2f591f20b802996c9c81282da29",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-110.zip"
+                   },
+                   {
+                       "surah":  111,
+                       "file_name":  "abdurrahman-sudais-111.zip",
+                       "size_bytes":  238045,
+                       "sha256":  "9e6103b2cddd79784f778b91e318130cebc098035cd4954f9a06db4aae231c82",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-111.zip"
+                   },
+                   {
+                       "surah":  112,
+                       "file_name":  "abdurrahman-sudais-112.zip",
+                       "size_bytes":  138456,
+                       "sha256":  "6e67c5596e2bdc736ece816c2be86996dbd20bbea1f1ae220bb19fb4b8f2808f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-112.zip"
+                   },
+                   {
+                       "surah":  113,
+                       "file_name":  "abdurrahman-sudais-113.zip",
+                       "size_bytes":  207737,
+                       "sha256":  "d4bfb4115f92dd91113f7836b255e3d81846b62e6f45ea951fbc1c06479f97bd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-113.zip"
+                   },
+                   {
+                       "surah":  114,
+                       "file_name":  "abdurrahman-sudais-114.zip",
+                       "size_bytes":  244827,
+                       "sha256":  "8b5e5e1bcdcbf3fd3d7fe7559056a4f1406ad2be8d3d0923e7ed14ae201aa87c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-sudais-v1/abdurrahman-sudais-114.zip"
+                   }
+               ]
+}

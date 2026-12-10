@@ -1,0 +1,813 @@
+﻿{
+    "id":  "saud-al-shuraim",
+    "title_en":  "Sheikh Saud Al-Shuraim",
+    "title_ar":  "الشيخ سعود الشريم",
+    "title_ur":  "شیخ سعود الشریم",
+    "type":  "ayah_by_ayah",
+    "full_pack":  {
+                      "file_name":  "saud-al-shuraim-full.zip",
+                      "size_bytes":  534607901,
+                      "sha256":  "b659a587640e6df7f0b95c3006616a40a55a817663cf82194e04e83325eefce8",
+                      "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-full.zip"
+                  },
+    "surahs":  [
+                   {
+                       "surah":  1,
+                       "file_name":  "saud-al-shuraim-001.zip",
+                       "size_bytes":  347070,
+                       "sha256":  "a622032fcc3b9479b5e1cba47b7b54aea5cf034ac49baf284c8b7925ccf9f7de",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-001.zip"
+                   },
+                   {
+                       "surah":  2,
+                       "file_name":  "saud-al-shuraim-002.zip",
+                       "size_bytes":  42171932,
+                       "sha256":  "6cd2b9a3de6440d90da5f0c6971b7450e0b73e2429e8d4afb19dd0112635ea33",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-002.zip"
+                   },
+                   {
+                       "surah":  3,
+                       "file_name":  "saud-al-shuraim-003.zip",
+                       "size_bytes":  22821038,
+                       "sha256":  "007747b02ca2ab77ba0bc909106aec08b2098c5096729829d9b8d0f283c1bf0c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-003.zip"
+                   },
+                   {
+                       "surah":  4,
+                       "file_name":  "saud-al-shuraim-004.zip",
+                       "size_bytes":  25261163,
+                       "sha256":  "6d837a14b0ae1b19242c0e7bfac31f78be754756a7760c22e335c15c0ecfa9a9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-004.zip"
+                   },
+                   {
+                       "surah":  5,
+                       "file_name":  "saud-al-shuraim-005.zip",
+                       "size_bytes":  19148002,
+                       "sha256":  "a859b1addb94782e3926a2edd1a0976dfdd703364e697b44030c2dc246b44919",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-005.zip"
+                   },
+                   {
+                       "surah":  6,
+                       "file_name":  "saud-al-shuraim-006.zip",
+                       "size_bytes":  20838654,
+                       "sha256":  "c3a0b04d55779ef65a792d3ceedd1ad077b1c945e23e42ae6b18c5273bab217f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-006.zip"
+                   },
+                   {
+                       "surah":  7,
+                       "file_name":  "saud-al-shuraim-007.zip",
+                       "size_bytes":  23344729,
+                       "sha256":  "9a060082041c1d75b594e8352a30ca3366b747471be6d853cf5440032f62c7f5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-007.zip"
+                   },
+                   {
+                       "surah":  8,
+                       "file_name":  "saud-al-shuraim-008.zip",
+                       "size_bytes":  8759757,
+                       "sha256":  "c1a544c29dd2ac7d90ebd9d680ad21eeeec165204517af0b7e6bfcb95d1dc941",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-008.zip"
+                   },
+                   {
+                       "surah":  9,
+                       "file_name":  "saud-al-shuraim-009.zip",
+                       "size_bytes":  17325166,
+                       "sha256":  "42c979e6e28dfadafc75f4c2ba852dddb769436bb337044c860668fa07a9c0c3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-009.zip"
+                   },
+                   {
+                       "surah":  10,
+                       "file_name":  "saud-al-shuraim-010.zip",
+                       "size_bytes":  11822575,
+                       "sha256":  "3eda8a784bd5f6e7d979c3bb109f55bf918393bcc570cb31905f9ab0a11e79ed",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-010.zip"
+                   },
+                   {
+                       "surah":  11,
+                       "file_name":  "saud-al-shuraim-011.zip",
+                       "size_bytes":  12955301,
+                       "sha256":  "950d47774fb0fe2aa58951fff9ce809a773126a7009c47aa5ef951d709b7016e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-011.zip"
+                   },
+                   {
+                       "surah":  12,
+                       "file_name":  "saud-al-shuraim-012.zip",
+                       "size_bytes":  13775110,
+                       "sha256":  "ec51ec75d975ceb2b7b7bb73a4ed658886234b97c619a5989e6472383fc22378",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-012.zip"
+                   },
+                   {
+                       "surah":  13,
+                       "file_name":  "saud-al-shuraim-013.zip",
+                       "size_bytes":  6097400,
+                       "sha256":  "053c701519dd6b861345ffb007418b98f642e5362d2c39660b67f9606b6c362f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-013.zip"
+                   },
+                   {
+                       "surah":  14,
+                       "file_name":  "saud-al-shuraim-014.zip",
+                       "size_bytes":  6180622,
+                       "sha256":  "8a27beb438e1f6904bbea8e8ed5b8e541979e7a837fbf87af29043cf21ecc4e0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-014.zip"
+                   },
+                   {
+                       "surah":  15,
+                       "file_name":  "saud-al-shuraim-015.zip",
+                       "size_bytes":  4652292,
+                       "sha256":  "76ad353a60cc50fe55b40fc976c19ebfd62e5812a774a43a4d18c1a6fb09b093",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-015.zip"
+                   },
+                   {
+                       "surah":  16,
+                       "file_name":  "saud-al-shuraim-016.zip",
+                       "size_bytes":  12388336,
+                       "sha256":  "c7d859360b40abb13b82063da00b410726211b813da6535f9ca69fb41df5f46b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-016.zip"
+                   },
+                   {
+                       "surah":  17,
+                       "file_name":  "saud-al-shuraim-017.zip",
+                       "size_bytes":  10376168,
+                       "sha256":  "cec1fe0b1ab6d49298daa47a7da987c013598a760436758217998d14568365c1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-017.zip"
+                   },
+                   {
+                       "surah":  18,
+                       "file_name":  "saud-al-shuraim-018.zip",
+                       "size_bytes":  10372149,
+                       "sha256":  "2615ac7f07ad58192fdb12a062d28227dcc7b21104d9657bbd71c4d93a164a8c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-018.zip"
+                   },
+                   {
+                       "surah":  19,
+                       "file_name":  "saud-al-shuraim-019.zip",
+                       "size_bytes":  6251534,
+                       "sha256":  "245967df936acd644ef8c3246916169fbf0b5f59a85e416765b608da8950a58b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-019.zip"
+                   },
+                   {
+                       "surah":  20,
+                       "file_name":  "saud-al-shuraim-020.zip",
+                       "size_bytes":  8307416,
+                       "sha256":  "3fa47129b003ae9fb31abed8b98dafccb360d40c29350820e6a05876e2db57fc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-020.zip"
+                   },
+                   {
+                       "surah":  21,
+                       "file_name":  "saud-al-shuraim-021.zip",
+                       "size_bytes":  8034086,
+                       "sha256":  "cc09bae00bfb0eb135daf025008ef9541384829c36765cdbe7cae9d75c84226b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-021.zip"
+                   },
+                   {
+                       "surah":  22,
+                       "file_name":  "saud-al-shuraim-022.zip",
+                       "size_bytes":  8032065,
+                       "sha256":  "fc8f40e421f5d3b74de21185c761aa3b50e93030d567da2a0cc3c5c580c5ab94",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-022.zip"
+                   },
+                   {
+                       "surah":  23,
+                       "file_name":  "saud-al-shuraim-023.zip",
+                       "size_bytes":  7270747,
+                       "sha256":  "0f4844d01db3122c4ddd73b2e2df7413faa1f80453169c7f85b0997c9610ac62",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-023.zip"
+                   },
+                   {
+                       "surah":  24,
+                       "file_name":  "saud-al-shuraim-024.zip",
+                       "size_bytes":  8940529,
+                       "sha256":  "2bbe1537d0147452a6aa5c08303fb7f934eb6097158afc13e5e49e82b2b87440",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-024.zip"
+                   },
+                   {
+                       "surah":  25,
+                       "file_name":  "saud-al-shuraim-025.zip",
+                       "size_bytes":  6215449,
+                       "sha256":  "b46ec48c1f2aaebcafe6edbd3ba86b0ebde42891fec4f0805d07398d42ecb278",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-025.zip"
+                   },
+                   {
+                       "surah":  26,
+                       "file_name":  "saud-al-shuraim-026.zip",
+                       "size_bytes":  9304302,
+                       "sha256":  "7dbce7667a76ec4b7dbaccc57d33cde31aa04aa6e99e2385d746104c96b16e7f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-026.zip"
+                   },
+                   {
+                       "surah":  27,
+                       "file_name":  "saud-al-shuraim-027.zip",
+                       "size_bytes":  7804654,
+                       "sha256":  "410f1ada3ee29baf9c1225c4c0c85d0c6bc3d8503818f41ae9fffcc3849d21ee",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-027.zip"
+                   },
+                   {
+                       "surah":  28,
+                       "file_name":  "saud-al-shuraim-028.zip",
+                       "size_bytes":  9614175,
+                       "sha256":  "48aac21c4250c610d011ccf093341033d2c36a078a87db8865f30b0e456d4d49",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-028.zip"
+                   },
+                   {
+                       "surah":  29,
+                       "file_name":  "saud-al-shuraim-029.zip",
+                       "size_bytes":  6654236,
+                       "sha256":  "54ef79c755a6db657bb478dbbf134d217663ce7c2c3da6f78587a662132c85e9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-029.zip"
+                   },
+                   {
+                       "surah":  30,
+                       "file_name":  "saud-al-shuraim-030.zip",
+                       "size_bytes":  5333860,
+                       "sha256":  "aae323f5a5c43ba8dc16e2426435b47bd5b200cf14c76e96f408cc9e9317a711",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-030.zip"
+                   },
+                   {
+                       "surah":  31,
+                       "file_name":  "saud-al-shuraim-031.zip",
+                       "size_bytes":  3460258,
+                       "sha256":  "24a9ea559021e57f85a903a7864b9562e875c7a1f4a66cac06c423dfcbd8cbea",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-031.zip"
+                   },
+                   {
+                       "surah":  32,
+                       "file_name":  "saud-al-shuraim-032.zip",
+                       "size_bytes":  2413134,
+                       "sha256":  "07908ee1237a320b0b43087dda11564d399920f8b16b5007d081f661158b5dd3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-032.zip"
+                   },
+                   {
+                       "surah":  33,
+                       "file_name":  "saud-al-shuraim-033.zip",
+                       "size_bytes":  8821834,
+                       "sha256":  "6e4005e1ac7dba961203d799a090d8d368620b63e76d67dea516f1b06241bdb2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-033.zip"
+                   },
+                   {
+                       "surah":  34,
+                       "file_name":  "saud-al-shuraim-034.zip",
+                       "size_bytes":  5934276,
+                       "sha256":  "4d0bb2096f5490cae4237da3ed12266142347fba992f9eff39c4cca14dc73812",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-034.zip"
+                   },
+                   {
+                       "surah":  35,
+                       "file_name":  "saud-al-shuraim-035.zip",
+                       "size_bytes":  5189439,
+                       "sha256":  "7e2cefb4086b56adad29f075fb411adf24f48e2726d978217e496fb51e814f84",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-035.zip"
+                   },
+                   {
+                       "surah":  36,
+                       "file_name":  "saud-al-shuraim-036.zip",
+                       "size_bytes":  5015661,
+                       "sha256":  "0a39a1f3c6dcbbbd4044a68d8c51eea7305990948224a815f498a3b095e5ea09",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-036.zip"
+                   },
+                   {
+                       "surah":  37,
+                       "file_name":  "saud-al-shuraim-037.zip",
+                       "size_bytes":  6297686,
+                       "sha256":  "f7b6cbb87d15a0aa36ded585d1944ff24ebf196f312d6bc36eaf8e7192cd2604",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-037.zip"
+                   },
+                   {
+                       "surah":  38,
+                       "file_name":  "saud-al-shuraim-038.zip",
+                       "size_bytes":  5168539,
+                       "sha256":  "db6bc536102704ff972151e88d9154377f38411675b8d0384f75f7875372d813",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-038.zip"
+                   },
+                   {
+                       "surah":  39,
+                       "file_name":  "saud-al-shuraim-039.zip",
+                       "size_bytes":  7900730,
+                       "sha256":  "d660213d3c583ff3ec1afbc62c72dd8ece885a4c69401ad6335cffe571e25377",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-039.zip"
+                   },
+                   {
+                       "surah":  40,
+                       "file_name":  "saud-al-shuraim-040.zip",
+                       "size_bytes":  8029825,
+                       "sha256":  "c35376d19f7ebfdd5a57b1ac0a22f0cca52d3b41de707d59a113d598d5551f20",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-040.zip"
+                   },
+                   {
+                       "surah":  41,
+                       "file_name":  "saud-al-shuraim-041.zip",
+                       "size_bytes":  5708231,
+                       "sha256":  "feb077912a7a71df40e2c54a9efae36cf6a57e2513c0d166efc09ba151902794",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-041.zip"
+                   },
+                   {
+                       "surah":  42,
+                       "file_name":  "saud-al-shuraim-042.zip",
+                       "size_bytes":  5536126,
+                       "sha256":  "3c48d670ce9bfbccb84d17db4e9162c15974339419613e8df793ba3353665529",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-042.zip"
+                   },
+                   {
+                       "surah":  43,
+                       "file_name":  "saud-al-shuraim-043.zip",
+                       "size_bytes":  6078633,
+                       "sha256":  "03a7b766be8aba693062748bf79bb3f7e210e707743906f6eacbd93b0ed8638c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-043.zip"
+                   },
+                   {
+                       "surah":  44,
+                       "file_name":  "saud-al-shuraim-044.zip",
+                       "size_bytes":  2824377,
+                       "sha256":  "ffb415d14cff119454d05fc339d205e756057d3fc43f305527e1324a5f665176",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-044.zip"
+                   },
+                   {
+                       "surah":  45,
+                       "file_name":  "saud-al-shuraim-045.zip",
+                       "size_bytes":  3328042,
+                       "sha256":  "8e66723468ab82f61d6e49babe5888d35e2d90921d30b5bf626facf9434123aa",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-045.zip"
+                   },
+                   {
+                       "surah":  46,
+                       "file_name":  "saud-al-shuraim-046.zip",
+                       "size_bytes":  4158679,
+                       "sha256":  "ae12c4455132414ea554d0791917017a1c77764776f46df786170a5df86d6167",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-046.zip"
+                   },
+                   {
+                       "surah":  47,
+                       "file_name":  "saud-al-shuraim-047.zip",
+                       "size_bytes":  3676335,
+                       "sha256":  "6cc66002f813ae772f95ffb4826a4a2773110bfca12056eb450b2f5754f5eda2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-047.zip"
+                   },
+                   {
+                       "surah":  48,
+                       "file_name":  "saud-al-shuraim-048.zip",
+                       "size_bytes":  4183597,
+                       "sha256":  "ef4271c0c83b4a55bf9a36d97e017e3af7ae318f448150e76eecacd0031bc3d9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-048.zip"
+                   },
+                   {
+                       "surah":  49,
+                       "file_name":  "saud-al-shuraim-049.zip",
+                       "size_bytes":  2645442,
+                       "sha256":  "52c22e68c0b72e4950ad9934035313b0732428120cb32c8dc9edebdbad1696dc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-049.zip"
+                   },
+                   {
+                       "surah":  50,
+                       "file_name":  "saud-al-shuraim-050.zip",
+                       "size_bytes":  2588289,
+                       "sha256":  "159d5110a419da1137e02b23de1bfe66944af914056e53ce0150881e5a172e8a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-050.zip"
+                   },
+                   {
+                       "surah":  51,
+                       "file_name":  "saud-al-shuraim-051.zip",
+                       "size_bytes":  2482935,
+                       "sha256":  "e31e5ba523b3849bce1af27fc29be4ec01ea4ea8d8ff06f839bb07e7524f390d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-051.zip"
+                   },
+                   {
+                       "surah":  52,
+                       "file_name":  "saud-al-shuraim-052.zip",
+                       "size_bytes":  2129266,
+                       "sha256":  "63a2219cf991dd897a4f4bbc3df48cb0426e9fcbb5f6e3e43aec6f24477de345",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-052.zip"
+                   },
+                   {
+                       "surah":  53,
+                       "file_name":  "saud-al-shuraim-053.zip",
+                       "size_bytes":  2370626,
+                       "sha256":  "1c92201d365f510feabff6452a622823c2f472c57d57014a0d9327a1dc01d349",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-053.zip"
+                   },
+                   {
+                       "surah":  54,
+                       "file_name":  "saud-al-shuraim-054.zip",
+                       "size_bytes":  2401766,
+                       "sha256":  "14962abf84023937958056cf6aa0968bd75094da4f977853c82080ca4d62ec2f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-054.zip"
+                   },
+                   {
+                       "surah":  55,
+                       "file_name":  "saud-al-shuraim-055.zip",
+                       "size_bytes":  3069961,
+                       "sha256":  "1f0abd1be53202a5735027a7cf21a5f96612b0f9df7339681908530e49967331",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-055.zip"
+                   },
+                   {
+                       "surah":  56,
+                       "file_name":  "saud-al-shuraim-056.zip",
+                       "size_bytes":  3259982,
+                       "sha256":  "5d0bee80acbc4026473646ad44949d641618b1c2564eaad30c475754b4b900d8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-056.zip"
+                   },
+                   {
+                       "surah":  57,
+                       "file_name":  "saud-al-shuraim-057.zip",
+                       "size_bytes":  3875702,
+                       "sha256":  "401c93bda79896178716f4b960171a4a118e53f55fa507125ff904eeca2d3d6d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-057.zip"
+                   },
+                   {
+                       "surah":  58,
+                       "file_name":  "saud-al-shuraim-058.zip",
+                       "size_bytes":  3396397,
+                       "sha256":  "bbe6e814505fa84bb649a0f12be82c2e0250fbdbc00ac0519df486a1689d8e47",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-058.zip"
+                   },
+                   {
+                       "surah":  59,
+                       "file_name":  "saud-al-shuraim-059.zip",
+                       "size_bytes":  2990498,
+                       "sha256":  "7867870235368529fab9a66b0c55285fffae859e00674cd6ab35f60a8c53f409",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-059.zip"
+                   },
+                   {
+                       "surah":  60,
+                       "file_name":  "saud-al-shuraim-060.zip",
+                       "size_bytes":  2258700,
+                       "sha256":  "934b1cb296833b415be5ad89b64fbec34493947499e70c7933c51d48ae0229f0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-060.zip"
+                   },
+                   {
+                       "surah":  61,
+                       "file_name":  "saud-al-shuraim-061.zip",
+                       "size_bytes":  1423801,
+                       "sha256":  "b45050903f2a442b9b903928481957a8efe0ecabc38006f4bc8e661ae01a22e8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-061.zip"
+                   },
+                   {
+                       "surah":  62,
+                       "file_name":  "saud-al-shuraim-062.zip",
+                       "size_bytes":  1184399,
+                       "sha256":  "591c998b9ba1e9d825bd511a833137bad8eeea2a5b39e2d171bb1af6fdbad8e8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-062.zip"
+                   },
+                   {
+                       "surah":  63,
+                       "file_name":  "saud-al-shuraim-063.zip",
+                       "size_bytes":  1481257,
+                       "sha256":  "6ad3263247fde100bbc611e879692a6dfffed7e83b22b0355599161437e069bc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-063.zip"
+                   },
+                   {
+                       "surah":  64,
+                       "file_name":  "saud-al-shuraim-064.zip",
+                       "size_bytes":  1659330,
+                       "sha256":  "59d4434e3144d75a73547914ea46811bad3397cbd9276aacfbd450beb9015a99",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-064.zip"
+                   },
+                   {
+                       "surah":  65,
+                       "file_name":  "saud-al-shuraim-065.zip",
+                       "size_bytes":  1963685,
+                       "sha256":  "eb091f2e3db0477a755e8e6b4783de157ce7e6756cdb1cbda0ba2eb0a142fede",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-065.zip"
+                   },
+                   {
+                       "surah":  66,
+                       "file_name":  "saud-al-shuraim-066.zip",
+                       "size_bytes":  1901440,
+                       "sha256":  "7a75bd9a7d5d0ce1b88a472990c5b820084e7e253647b529c9b2b1c6936c041f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-066.zip"
+                   },
+                   {
+                       "surah":  67,
+                       "file_name":  "saud-al-shuraim-067.zip",
+                       "size_bytes":  2210191,
+                       "sha256":  "3294c518bc61deccb3fcd607617575d41e0d6d82a12d98e758f968e8d57c33b4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-067.zip"
+                   },
+                   {
+                       "surah":  68,
+                       "file_name":  "saud-al-shuraim-068.zip",
+                       "size_bytes":  2206258,
+                       "sha256":  "695e097de30470ec920425c20bc63ed9027c9a10b3df26cdf5bf7c78cbe49786",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-068.zip"
+                   },
+                   {
+                       "surah":  69,
+                       "file_name":  "saud-al-shuraim-069.zip",
+                       "size_bytes":  2184742,
+                       "sha256":  "e46fe648e9c004b135608f87e587442b1ea1fcf7cad59e9d9cc65cd22acd8dd0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-069.zip"
+                   },
+                   {
+                       "surah":  70,
+                       "file_name":  "saud-al-shuraim-070.zip",
+                       "size_bytes":  1642389,
+                       "sha256":  "5f90f292035dfe7b2600941b14233500d92b0b71e9da86f26a02f52bf3880e22",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-070.zip"
+                   },
+                   {
+                       "surah":  71,
+                       "file_name":  "saud-al-shuraim-071.zip",
+                       "size_bytes":  1568130,
+                       "sha256":  "198beb2a5686fb5861ba2bb2609c959c8a19ce5ab522ee819bfe0f61eddcba49",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-071.zip"
+                   },
+                   {
+                       "surah":  72,
+                       "file_name":  "saud-al-shuraim-072.zip",
+                       "size_bytes":  1846110,
+                       "sha256":  "95a4330780a7e507de0ceb65ef1750a61bd5ed05dda68cb8a91446f499eccb26",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-072.zip"
+                   },
+                   {
+                       "surah":  73,
+                       "file_name":  "saud-al-shuraim-073.zip",
+                       "size_bytes":  1385508,
+                       "sha256":  "d1315927ac623d612ce5040fc2e89234023b9919a74138a09f7885487869216b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-073.zip"
+                   },
+                   {
+                       "surah":  74,
+                       "file_name":  "saud-al-shuraim-074.zip",
+                       "size_bytes":  1830612,
+                       "sha256":  "5e4dd3532f332e71da7f607ace912c96eed336bd2e5602aedb8dd31f392da31f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-074.zip"
+                   },
+                   {
+                       "surah":  75,
+                       "file_name":  "saud-al-shuraim-075.zip",
+                       "size_bytes":  1140996,
+                       "sha256":  "c0433976724e77180ffb70007d47577fa32d1dc63dfd2c524111b8aede059581",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-075.zip"
+                   },
+                   {
+                       "surah":  76,
+                       "file_name":  "saud-al-shuraim-076.zip",
+                       "size_bytes":  1790384,
+                       "sha256":  "60378ec5057531e9cd4ae804cfd52a5046f0db227390d50227ef0ea90ae42db9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-076.zip"
+                   },
+                   {
+                       "surah":  77,
+                       "file_name":  "saud-al-shuraim-077.zip",
+                       "size_bytes":  1454446,
+                       "sha256":  "a003b2ef65a1432dc522612150513c342618c37e152a46f3aa04fff6946e757e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-077.zip"
+                   },
+                   {
+                       "surah":  78,
+                       "file_name":  "saud-al-shuraim-078.zip",
+                       "size_bytes":  1533655,
+                       "sha256":  "d26da503dc87f64f8aa208dbb07af4b85c7bafa96ac117b1446152498e35204b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-078.zip"
+                   },
+                   {
+                       "surah":  79,
+                       "file_name":  "saud-al-shuraim-079.zip",
+                       "size_bytes":  1341604,
+                       "sha256":  "c0433e20153520867b76088226cb5278a5fa9d24be083c12b232ee8be0454f0b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-079.zip"
+                   },
+                   {
+                       "surah":  80,
+                       "file_name":  "saud-al-shuraim-080.zip",
+                       "size_bytes":  1092066,
+                       "sha256":  "97b372f1b5fc6017ba5a5d44e44aca13039a65fdbc271ffdec2bcaacda384b12",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-080.zip"
+                   },
+                   {
+                       "surah":  81,
+                       "file_name":  "saud-al-shuraim-081.zip",
+                       "size_bytes":  887740,
+                       "sha256":  "2a3aff86f29683089b03083ad8f9b2feccd9c4b87edd3ea3b64b2be817ff4c9d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-081.zip"
+                   },
+                   {
+                       "surah":  82,
+                       "file_name":  "saud-al-shuraim-082.zip",
+                       "size_bytes":  576307,
+                       "sha256":  "c8c87475267e85ecd64735b1d83779cac7e945ea47aa1f099f11687aa791a193",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-082.zip"
+                   },
+                   {
+                       "surah":  83,
+                       "file_name":  "saud-al-shuraim-083.zip",
+                       "size_bytes":  1244507,
+                       "sha256":  "4557bb03e3a6a822c7563f74405d586482d899430e43c7eac209d293aade82bb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-083.zip"
+                   },
+                   {
+                       "surah":  84,
+                       "file_name":  "saud-al-shuraim-084.zip",
+                       "size_bytes":  760196,
+                       "sha256":  "fdd2726f8facb268ed4dc70540e46594d49cc1e24acaa8215c2496c7e2c288fb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-084.zip"
+                   },
+                   {
+                       "surah":  85,
+                       "file_name":  "saud-al-shuraim-085.zip",
+                       "size_bytes":  744647,
+                       "sha256":  "d436b7e8fd77c53e470c14ef70b08ff14734a45363f4188e94834f4e92f13fe2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-085.zip"
+                   },
+                   {
+                       "surah":  86,
+                       "file_name":  "saud-al-shuraim-086.zip",
+                       "size_bytes":  454691,
+                       "sha256":  "0e92ffae2122ab6f7e59a16b58a4231f4bd976704c6d64d3cccfc4d9ca1a1779",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-086.zip"
+                   },
+                   {
+                       "surah":  87,
+                       "file_name":  "saud-al-shuraim-087.zip",
+                       "size_bytes":  510680,
+                       "sha256":  "62de254d338ad59de2c9d9018ea6560b8f13a15fe352ed6b35ff3d4b9c93f968",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-087.zip"
+                   },
+                   {
+                       "surah":  88,
+                       "file_name":  "saud-al-shuraim-088.zip",
+                       "size_bytes":  617532,
+                       "sha256":  "61295d388b323465a66570a6bffb368b9ad1f52c5826e88a45b29cd4aa9858f9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-088.zip"
+                   },
+                   {
+                       "surah":  89,
+                       "file_name":  "saud-al-shuraim-089.zip",
+                       "size_bytes":  1011704,
+                       "sha256":  "9cf12086ef6e53327b7bcdde7f11196c9125a51f71ef465daa09810908462393",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-089.zip"
+                   },
+                   {
+                       "surah":  90,
+                       "file_name":  "saud-al-shuraim-090.zip",
+                       "size_bytes":  524990,
+                       "sha256":  "fa13c950a6bc28aa731e92f1fbed5d8be2f22595453c841c79dd296731ba27f7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-090.zip"
+                   },
+                   {
+                       "surah":  91,
+                       "file_name":  "saud-al-shuraim-091.zip",
+                       "size_bytes":  443391,
+                       "sha256":  "fa001cd2208cca8b87cb46a707bcc8e57c738e0cf88c43f655531ba1961ee530",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-091.zip"
+                   },
+                   {
+                       "surah":  92,
+                       "file_name":  "saud-al-shuraim-092.zip",
+                       "size_bytes":  502519,
+                       "sha256":  "995be3da4bfbcfa872713ea947257d5745efd7446d9b916605bd91e752646287",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-092.zip"
+                   },
+                   {
+                       "surah":  93,
+                       "file_name":  "saud-al-shuraim-093.zip",
+                       "size_bytes":  301739,
+                       "sha256":  "3824bef2f05350344a32632e9872d798f49f0d720dd9a24141847faa34066a00",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-093.zip"
+                   },
+                   {
+                       "surah":  94,
+                       "file_name":  "saud-al-shuraim-094.zip",
+                       "size_bytes":  185029,
+                       "sha256":  "0eacf3d4415cf31689a34b05d1cfdc33b14240f049b7f6204929333511ad5aa4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-094.zip"
+                   },
+                   {
+                       "surah":  95,
+                       "file_name":  "saud-al-shuraim-095.zip",
+                       "size_bytes":  261322,
+                       "sha256":  "f2c34453323f9265c3d7434822b66c13f51ea0d1ab2eb6772edcd6e84d216b12",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-095.zip"
+                   },
+                   {
+                       "surah":  96,
+                       "file_name":  "saud-al-shuraim-096.zip",
+                       "size_bytes":  463240,
+                       "sha256":  "94051c99267fc7eb213e26beba2a8295bc9d4898a0a71a1bcde874bedb1fb1a6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-096.zip"
+                   },
+                   {
+                       "surah":  97,
+                       "file_name":  "saud-al-shuraim-097.zip",
+                       "size_bytes":  189124,
+                       "sha256":  "e977bf267b020654e570743cdb5aa3113b06b6e843740d3ac541ff72e5c569e2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-097.zip"
+                   },
+                   {
+                       "surah":  98,
+                       "file_name":  "saud-al-shuraim-098.zip",
+                       "size_bytes":  586335,
+                       "sha256":  "3a27c0cf1053cacb90c7b093af7a3e3cd9eb1f084ec5578267bd759abe71512b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-098.zip"
+                   },
+                   {
+                       "surah":  99,
+                       "file_name":  "saud-al-shuraim-099.zip",
+                       "size_bytes":  289534,
+                       "sha256":  "ef80d0ebb603a2a0f4fa9108f4cab5ec6caba7b065a9052624dbc08f03dd0b78",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-099.zip"
+                   },
+                   {
+                       "surah":  100,
+                       "file_name":  "saud-al-shuraim-100.zip",
+                       "size_bytes":  333514,
+                       "sha256":  "cf99a50562d4e782e7635bdeb95a978de51eacbe9d98c14144f6a971be3651b4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-100.zip"
+                   },
+                   {
+                       "surah":  101,
+                       "file_name":  "saud-al-shuraim-101.zip",
+                       "size_bytes":  286693,
+                       "sha256":  "ea16ef851d625dde76857bf1680c3435ee1c2401581f8949d19c4f33fe8fe399",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-101.zip"
+                   },
+                   {
+                       "surah":  102,
+                       "file_name":  "saud-al-shuraim-102.zip",
+                       "size_bytes":  237070,
+                       "sha256":  "cdcd4f53285f20452ad8a714d13cb1aa070b0098a69302525b4452e5d8554b61",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-102.zip"
+                   },
+                   {
+                       "surah":  103,
+                       "file_name":  "saud-al-shuraim-103.zip",
+                       "size_bytes":  122265,
+                       "sha256":  "582f4109d7a1b322f6df1cb215d214899ba1f3e9d76b6875ad91785cf77ecdfb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-103.zip"
+                   },
+                   {
+                       "surah":  104,
+                       "file_name":  "saud-al-shuraim-104.zip",
+                       "size_bytes":  261410,
+                       "sha256":  "3e0b60bda0d71752584272f2a9af81c11b260eb1a5e85538f8362c9f7dbe0c6c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-104.zip"
+                   },
+                   {
+                       "surah":  105,
+                       "file_name":  "saud-al-shuraim-105.zip",
+                       "size_bytes":  193940,
+                       "sha256":  "632e1ef8f4a87e1077ac79ffca95996d143fb0ce81e2b9212167c94e3b23c150",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-105.zip"
+                   },
+                   {
+                       "surah":  106,
+                       "file_name":  "saud-al-shuraim-106.zip",
+                       "size_bytes":  158309,
+                       "sha256":  "11875567d8af56f614a6a47d296b21bb489b01ea60abafbb67a37be67f0e5236",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-106.zip"
+                   },
+                   {
+                       "surah":  107,
+                       "file_name":  "saud-al-shuraim-107.zip",
+                       "size_bytes":  215237,
+                       "sha256":  "a2af20a79c7550172157d256896c17f06d6a394a893b9b4417e0df974abc8b7c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-107.zip"
+                   },
+                   {
+                       "surah":  108,
+                       "file_name":  "saud-al-shuraim-108.zip",
+                       "size_bytes":  98013,
+                       "sha256":  "62431be7322b07c83b1a9fb3bb4c0a903d39d45f81adc6c68c6cec789050f057",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-108.zip"
+                   },
+                   {
+                       "surah":  109,
+                       "file_name":  "saud-al-shuraim-109.zip",
+                       "size_bytes":  190895,
+                       "sha256":  "4891e7c5b07c5e6d96d8791b0e8a64313da4e4ff31c3131513741789d958218b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-109.zip"
+                   },
+                   {
+                       "surah":  110,
+                       "file_name":  "saud-al-shuraim-110.zip",
+                       "size_bytes":  150895,
+                       "sha256":  "9e7cc1fa5b1cc99f03ebe53ad9880d776ab919367e94ecdd508cee0994d0b6a6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-110.zip"
+                   },
+                   {
+                       "surah":  111,
+                       "file_name":  "saud-al-shuraim-111.zip",
+                       "size_bytes":  174288,
+                       "sha256":  "8a10d09b204e44ff19ae71e75a8ae9812a3c4cb578dc0a52ade00d9d06982f9e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-111.zip"
+                   },
+                   {
+                       "surah":  112,
+                       "file_name":  "saud-al-shuraim-112.zip",
+                       "size_bytes":  99994,
+                       "sha256":  "fb543bd1ce90a82c31c2219847449230423ed837eae7a58bee20ebde531fe423",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-112.zip"
+                   },
+                   {
+                       "surah":  113,
+                       "file_name":  "saud-al-shuraim-113.zip",
+                       "size_bytes":  151294,
+                       "sha256":  "e70efaa7f65802be87ee457717e1fd83e3954a20ceb71aebd4f0f65ec49a845d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-113.zip"
+                   },
+                   {
+                       "surah":  114,
+                       "file_name":  "saud-al-shuraim-114.zip",
+                       "size_bytes":  185671,
+                       "sha256":  "ee35c1818f9e3cb703a8bec55d2f7a92760f020878cac9cd42a8bfc96e0ee456",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-shuraim-v1/saud-al-shuraim-114.zip"
+                   }
+               ]
+}

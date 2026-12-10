@@ -1,0 +1,813 @@
+﻿{
+    "id":  "abdul-basit",
+    "title_en":  "Sheikh Abdul Basit Abdus Samad",
+    "title_ar":  "الشيخ عبد الباسط عبد الصمد",
+    "title_ur":  "شیخ عبد الباسط عبد الصمد",
+    "type":  "ayah_by_ayah",
+    "full_pack":  {
+                      "file_name":  "abdul-basit-full.zip",
+                      "size_bytes":  905549749,
+                      "sha256":  "0c184da30452c06671be8ffde9599423cf3f4255b08992b37c335beeeac20c2f",
+                      "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-full.zip"
+                  },
+    "surahs":  [
+                   {
+                       "surah":  1,
+                       "file_name":  "abdul-basit-001.zip",
+                       "size_bytes":  378076,
+                       "sha256":  "afdd58ff197f88279a3de00ceb040f9e0d2c893e047632566aa791f6806645ae",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-001.zip"
+                   },
+                   {
+                       "surah":  2,
+                       "file_name":  "abdul-basit-002.zip",
+                       "size_bytes":  78898569,
+                       "sha256":  "b130d0a4a78b366b7ca9b8f746ef6b86863908f1f7adcdbffbdfae1bb888c9ca",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-002.zip"
+                   },
+                   {
+                       "surah":  3,
+                       "file_name":  "abdul-basit-003.zip",
+                       "size_bytes":  42339535,
+                       "sha256":  "c6e5682906d964888d13c909646cc48d4a786fa467a8d953d7d18a4d78c8b6ce",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-003.zip"
+                   },
+                   {
+                       "surah":  4,
+                       "file_name":  "abdul-basit-004.zip",
+                       "size_bytes":  43326868,
+                       "sha256":  "b560fd04a08c88d68c97f5224961959d1127e9da21094012b5d0618815a84d80",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-004.zip"
+                   },
+                   {
+                       "surah":  5,
+                       "file_name":  "abdul-basit-005.zip",
+                       "size_bytes":  32981759,
+                       "sha256":  "cec5c15314e5d7a1370c4bc78a708876a2b9996761f37437529681cfffc9143e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-005.zip"
+                   },
+                   {
+                       "surah":  6,
+                       "file_name":  "abdul-basit-006.zip",
+                       "size_bytes":  39316640,
+                       "sha256":  "fd27dccc3e66de7bd25f4ee172c6b5b530d4787a68c3952e3c75bd9c65ceb7ec",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-006.zip"
+                   },
+                   {
+                       "surah":  7,
+                       "file_name":  "abdul-basit-007.zip",
+                       "size_bytes":  45821660,
+                       "sha256":  "44eec2378aa777fa733708c1877c42a2cd222926bcb3d9a032be21b01e59f3a5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-007.zip"
+                   },
+                   {
+                       "surah":  8,
+                       "file_name":  "abdul-basit-008.zip",
+                       "size_bytes":  13407956,
+                       "sha256":  "d5189b142799685f96c1f05c04a33cacfad28c4df306e2ad697c6a57fdbba412",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-008.zip"
+                   },
+                   {
+                       "surah":  9,
+                       "file_name":  "abdul-basit-009.zip",
+                       "size_bytes":  26916788,
+                       "sha256":  "eb4719f02004a731cc540189c5ee5773fae1266851e21983b9e262d9e4e5fbe3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-009.zip"
+                   },
+                   {
+                       "surah":  10,
+                       "file_name":  "abdul-basit-010.zip",
+                       "size_bytes":  19136077,
+                       "sha256":  "130845a3b115eb3544493c97475d6dc61f0bc15335986aeb07492339bc639583",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-010.zip"
+                   },
+                   {
+                       "surah":  11,
+                       "file_name":  "abdul-basit-011.zip",
+                       "size_bytes":  19643681,
+                       "sha256":  "95fd4e7b910feaaf56c03c9a36f5505f0d0f31a94463b812fe576d13b83e7f8a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-011.zip"
+                   },
+                   {
+                       "surah":  12,
+                       "file_name":  "abdul-basit-012.zip",
+                       "size_bytes":  17751163,
+                       "sha256":  "aa72a9bba566316f1a471f894777d74cbcd0e548dcfa10513e50c53f91b8cee1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-012.zip"
+                   },
+                   {
+                       "surah":  13,
+                       "file_name":  "abdul-basit-013.zip",
+                       "size_bytes":  8570200,
+                       "sha256":  "1b789a67cf86ce41affcf6f4981bda5ba68f1dc9074b99cd32a8ee36b0c27678",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-013.zip"
+                   },
+                   {
+                       "surah":  14,
+                       "file_name":  "abdul-basit-014.zip",
+                       "size_bytes":  8160995,
+                       "sha256":  "fe472498f61d986d691ebc7068aa3e150f59cfb7cb29086845fcd36260caf282",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-014.zip"
+                   },
+                   {
+                       "surah":  15,
+                       "file_name":  "abdul-basit-015.zip",
+                       "size_bytes":  6767905,
+                       "sha256":  "a0aaf0c6660f7007975aede29cc2eccf8461537630ddbd682c2a865981041978",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-015.zip"
+                   },
+                   {
+                       "surah":  16,
+                       "file_name":  "abdul-basit-016.zip",
+                       "size_bytes":  19851510,
+                       "sha256":  "363fdb4b275f189c0b49897e0044f4cd563e906a0e194549e4e8303e7114898c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-016.zip"
+                   },
+                   {
+                       "surah":  17,
+                       "file_name":  "abdul-basit-017.zip",
+                       "size_bytes":  18161059,
+                       "sha256":  "f9c46108a9cd5c56acf30b311ea0ec48832f4055cde6df521332f47671fdee75",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-017.zip"
+                   },
+                   {
+                       "surah":  18,
+                       "file_name":  "abdul-basit-018.zip",
+                       "size_bytes":  18721833,
+                       "sha256":  "79097908a6e32b6609f681b3bef160190318fe27b982c9e8492b09741455d70c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-018.zip"
+                   },
+                   {
+                       "surah":  19,
+                       "file_name":  "abdul-basit-019.zip",
+                       "size_bytes":  11319765,
+                       "sha256":  "d89ed62384aad5718e0ac26ad64c34b130b574144f78a0611ffdd93c4c34285c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-019.zip"
+                   },
+                   {
+                       "surah":  20,
+                       "file_name":  "abdul-basit-020.zip",
+                       "size_bytes":  15373622,
+                       "sha256":  "d9160adf95a7a3e74e17f54a56199d62045e72527f75b17977fd3f3609ded24a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-020.zip"
+                   },
+                   {
+                       "surah":  21,
+                       "file_name":  "abdul-basit-021.zip",
+                       "size_bytes":  14903078,
+                       "sha256":  "da2653002de0debedfdb0a182c8a07794423897906ee9bbd5661671ee22bcc04",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-021.zip"
+                   },
+                   {
+                       "surah":  22,
+                       "file_name":  "abdul-basit-022.zip",
+                       "size_bytes":  14990589,
+                       "sha256":  "fd01cd4e132221e0273454a87cf2ff60b9c6c0c50fd1c4b052458ac5a1d962c4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-022.zip"
+                   },
+                   {
+                       "surah":  23,
+                       "file_name":  "abdul-basit-023.zip",
+                       "size_bytes":  12372608,
+                       "sha256":  "e173fe776e1728120540b4a769001c8aa65557aa2455da05afb2a23a79dbf74d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-023.zip"
+                   },
+                   {
+                       "surah":  24,
+                       "file_name":  "abdul-basit-024.zip",
+                       "size_bytes":  13269455,
+                       "sha256":  "70229891e566488b2f33ea02e3c3f105ec53a4ea5e8fb94d5b9748d72c1ab4a4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-024.zip"
+                   },
+                   {
+                       "surah":  25,
+                       "file_name":  "abdul-basit-025.zip",
+                       "size_bytes":  8512895,
+                       "sha256":  "dfd34bd4515ad448db5f2cd97d3d41dc2dabaded16bf2baca81c46de68d59a17",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-025.zip"
+                   },
+                   {
+                       "surah":  26,
+                       "file_name":  "abdul-basit-026.zip",
+                       "size_bytes":  15002302,
+                       "sha256":  "7afb59514a903564f683f40208e619b116ee272bb6202b8da246fab67c0c99bb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-026.zip"
+                   },
+                   {
+                       "surah":  27,
+                       "file_name":  "abdul-basit-027.zip",
+                       "size_bytes":  15148497,
+                       "sha256":  "7744e55f7d02428ddfdbffef8818fdb91a11a2faab590cc334c688c25adeb2e8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-027.zip"
+                   },
+                   {
+                       "surah":  28,
+                       "file_name":  "abdul-basit-028.zip",
+                       "size_bytes":  18041038,
+                       "sha256":  "b6579b1c478205d5622cac2b3bf9000076968b8729657cfafce4e8ba4e3adae6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-028.zip"
+                   },
+                   {
+                       "surah":  29,
+                       "file_name":  "abdul-basit-029.zip",
+                       "size_bytes":  11928302,
+                       "sha256":  "83e93175296ad34ee0621331e6d45720ab294671f9d35343c3dc898215dc08d0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-029.zip"
+                   },
+                   {
+                       "surah":  30,
+                       "file_name":  "abdul-basit-030.zip",
+                       "size_bytes":  9399860,
+                       "sha256":  "b05479fbcef3a997a859be74ab1374537ac97ee8d4e118b5b3fb9c5cef731bdd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-030.zip"
+                   },
+                   {
+                       "surah":  31,
+                       "file_name":  "abdul-basit-031.zip",
+                       "size_bytes":  4926191,
+                       "sha256":  "2a12093ab7a2510bbbc59060425e6c5d0868adf860113695cb8e9be699590651",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-031.zip"
+                   },
+                   {
+                       "surah":  32,
+                       "file_name":  "abdul-basit-032.zip",
+                       "size_bytes":  3587474,
+                       "sha256":  "b6d9634f8de11a8756aeb3df5e652a3a5312f0c73df8577c11c27ed74cded76d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-032.zip"
+                   },
+                   {
+                       "surah":  33,
+                       "file_name":  "abdul-basit-033.zip",
+                       "size_bytes":  12788378,
+                       "sha256":  "a567c29964226bc8755af393ee9a16285eb91fd29489550ebd3e3b30d1695258",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-033.zip"
+                   },
+                   {
+                       "surah":  34,
+                       "file_name":  "abdul-basit-034.zip",
+                       "size_bytes":  8232767,
+                       "sha256":  "deb11aa9d54cffaef3ba6c60d8a4058d0ca8d253c9e11d97e351cee39c69d55b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-034.zip"
+                   },
+                   {
+                       "surah":  35,
+                       "file_name":  "abdul-basit-035.zip",
+                       "size_bytes":  7781696,
+                       "sha256":  "104370d33c1284eeb5e56fa4e2eae911522d231ee2f3000f7eb8e84fe85c6284",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-035.zip"
+                   },
+                   {
+                       "surah":  36,
+                       "file_name":  "abdul-basit-036.zip",
+                       "size_bytes":  7018548,
+                       "sha256":  "df8dbe76b2f8a86cbf6debc0089113436b87ef2971591fbed9a4ce74b3d7a3c1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-036.zip"
+                   },
+                   {
+                       "surah":  37,
+                       "file_name":  "abdul-basit-037.zip",
+                       "size_bytes":  9266485,
+                       "sha256":  "e6eca0949f88d82c5e2aa1abfc3b8f086340455f85ca46f9f3e3b3c7a23b2809",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-037.zip"
+                   },
+                   {
+                       "surah":  38,
+                       "file_name":  "abdul-basit-038.zip",
+                       "size_bytes":  7971910,
+                       "sha256":  "9ac5e672655f31bddc232299476269c42107d435e6c1a7c32d3fd957f02a6433",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-038.zip"
+                   },
+                   {
+                       "surah":  39,
+                       "file_name":  "abdul-basit-039.zip",
+                       "size_bytes":  13761491,
+                       "sha256":  "23e844c44bba6b6752c7ef5a197af90a98c5032439bda6fb86fbfcb0ff9467c4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-039.zip"
+                   },
+                   {
+                       "surah":  40,
+                       "file_name":  "abdul-basit-040.zip",
+                       "size_bytes":  14669197,
+                       "sha256":  "a0bee875daf808c714fa7fc947aca47da907769639d6bb4037bbda4af59e6dea",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-040.zip"
+                   },
+                   {
+                       "surah":  41,
+                       "file_name":  "abdul-basit-041.zip",
+                       "size_bytes":  9655734,
+                       "sha256":  "7ac0653f59a7783eae5173f14769481c39f299b78f3646c5133185b89cf96888",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-041.zip"
+                   },
+                   {
+                       "surah":  42,
+                       "file_name":  "abdul-basit-042.zip",
+                       "size_bytes":  10377762,
+                       "sha256":  "c5c4018b5491c56f12c9ef40a79f20087f0a6aa3980c13ece2d765a93625ba2e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-042.zip"
+                   },
+                   {
+                       "surah":  43,
+                       "file_name":  "abdul-basit-043.zip",
+                       "size_bytes":  10668450,
+                       "sha256":  "b9d5f2960144206fd73db9263453cd8c029b908341bf655ce3ebc492c408fff9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-043.zip"
+                   },
+                   {
+                       "surah":  44,
+                       "file_name":  "abdul-basit-044.zip",
+                       "size_bytes":  4570644,
+                       "sha256":  "9f40ca8e7d06d1d800a44a10b3f31b3d092d82a57989927a0e7051ba93d84898",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-044.zip"
+                   },
+                   {
+                       "surah":  45,
+                       "file_name":  "abdul-basit-045.zip",
+                       "size_bytes":  6013315,
+                       "sha256":  "6719edadd08aba8c09da192df68cffa94c869fa68e210c79715edebbd6904e56",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-045.zip"
+                   },
+                   {
+                       "surah":  46,
+                       "file_name":  "abdul-basit-046.zip",
+                       "size_bytes":  8112415,
+                       "sha256":  "c615e53c32090c6fa5ea8b497fa496f2bf9121c05bb0452dde7658205aa13484",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-046.zip"
+                   },
+                   {
+                       "surah":  47,
+                       "file_name":  "abdul-basit-047.zip",
+                       "size_bytes":  6757925,
+                       "sha256":  "d9c0d993f97d85c664c3ee778abbd8e6f5603abf2c516e974cc6293979d58304",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-047.zip"
+                   },
+                   {
+                       "surah":  48,
+                       "file_name":  "abdul-basit-048.zip",
+                       "size_bytes":  6439338,
+                       "sha256":  "09d87d18449bc2bd237ed129fe60723c65df20a7b3b37598b81eecfed34c79c1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-048.zip"
+                   },
+                   {
+                       "surah":  49,
+                       "file_name":  "abdul-basit-049.zip",
+                       "size_bytes":  4018554,
+                       "sha256":  "ba96c0ade835175bbefbf6dae2f952a4281f0ffa7c06c49d22e03921775650a7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-049.zip"
+                   },
+                   {
+                       "surah":  50,
+                       "file_name":  "abdul-basit-050.zip",
+                       "size_bytes":  3966181,
+                       "sha256":  "bf4b7402b87350a08f9f2c6ca19d80b850c69fa8c2cf59aad4d9f36345614346",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-050.zip"
+                   },
+                   {
+                       "surah":  51,
+                       "file_name":  "abdul-basit-051.zip",
+                       "size_bytes":  4287654,
+                       "sha256":  "e4649e4332bed9ceaccb25d44389d8171924f9823568e119c48f903877b30038",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-051.zip"
+                   },
+                   {
+                       "surah":  52,
+                       "file_name":  "abdul-basit-052.zip",
+                       "size_bytes":  3710550,
+                       "sha256":  "6d3018540473e8d7de9a5e592f2429a2fbc34849cdc587c14a7004671b9098d6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-052.zip"
+                   },
+                   {
+                       "surah":  53,
+                       "file_name":  "abdul-basit-053.zip",
+                       "size_bytes":  4107286,
+                       "sha256":  "653636b9a19ef8e3b116ade7c98e9a124149d19e262c93629734c1259aa85c47",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-053.zip"
+                   },
+                   {
+                       "surah":  54,
+                       "file_name":  "abdul-basit-054.zip",
+                       "size_bytes":  4344852,
+                       "sha256":  "71eeb3a1aae283a13fea5a40518c9500b6a4c7e87b3158d709418d83a806abb4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-054.zip"
+                   },
+                   {
+                       "surah":  55,
+                       "file_name":  "abdul-basit-055.zip",
+                       "size_bytes":  4979528,
+                       "sha256":  "0cd062cf707404ff9bb78c587641b7cc6528d12ffdc8269b9ed059067daf6298",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-055.zip"
+                   },
+                   {
+                       "surah":  56,
+                       "file_name":  "abdul-basit-056.zip",
+                       "size_bytes":  5022058,
+                       "sha256":  "f844ff6e1c30588af1d0fa1f3351f8876ed76d2e2a8ef1cac6e8c08deb8a160e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-056.zip"
+                   },
+                   {
+                       "surah":  57,
+                       "file_name":  "abdul-basit-057.zip",
+                       "size_bytes":  6416562,
+                       "sha256":  "9c03b503449b1b39082d39b6d4139b510439187483f5bc6c3fe215f760bcebd6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-057.zip"
+                   },
+                   {
+                       "surah":  58,
+                       "file_name":  "abdul-basit-058.zip",
+                       "size_bytes":  5371654,
+                       "sha256":  "e44a20509ea42467c47f6b9c331df0461df6f29995f5c0baea43516aa22e82c8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-058.zip"
+                   },
+                   {
+                       "surah":  59,
+                       "file_name":  "abdul-basit-059.zip",
+                       "size_bytes":  5515247,
+                       "sha256":  "633fbc379f9bf12c5fea7b1442ac3f0ff7b497a2c0c1a4d3cd8d26e75737b046",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-059.zip"
+                   },
+                   {
+                       "surah":  60,
+                       "file_name":  "abdul-basit-060.zip",
+                       "size_bytes":  4634441,
+                       "sha256":  "00a4cd63e44853ce484ee4677db0eb717624528b4456c8fa08ac538867d6c29f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-060.zip"
+                   },
+                   {
+                       "surah":  61,
+                       "file_name":  "abdul-basit-061.zip",
+                       "size_bytes":  2506388,
+                       "sha256":  "6f3e20a3700a270356da887ed3f95846b536c2a5dd8223378f59132223f7b942",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-061.zip"
+                   },
+                   {
+                       "surah":  62,
+                       "file_name":  "abdul-basit-062.zip",
+                       "size_bytes":  1989837,
+                       "sha256":  "abbb04fa7a2ea4975f3381c622d16b6d9a3e5b6688e99c8317944f71bb2c0f5d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-062.zip"
+                   },
+                   {
+                       "surah":  63,
+                       "file_name":  "abdul-basit-063.zip",
+                       "size_bytes":  2168338,
+                       "sha256":  "2fdfddc67de9ed0b925cbe6f7b08d66ff647c0e06089638f73b29f52a8902551",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-063.zip"
+                   },
+                   {
+                       "surah":  64,
+                       "file_name":  "abdul-basit-064.zip",
+                       "size_bytes":  2804826,
+                       "sha256":  "010a2e1c4202460b62023956bac042627022156b12efeb402e5934501136b093",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-064.zip"
+                   },
+                   {
+                       "surah":  65,
+                       "file_name":  "abdul-basit-065.zip",
+                       "size_bytes":  3417065,
+                       "sha256":  "4b2a72ff3dd8fd7b02a3f43ee2b6df4d03706055566c240e64a9ec35f2dec886",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-065.zip"
+                   },
+                   {
+                       "surah":  66,
+                       "file_name":  "abdul-basit-066.zip",
+                       "size_bytes":  3409740,
+                       "sha256":  "93313f1c29325692ce448e6cf94a02c031034d3cdab82edb737bcca1dd4fdc3f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-066.zip"
+                   },
+                   {
+                       "surah":  67,
+                       "file_name":  "abdul-basit-067.zip",
+                       "size_bytes":  3898700,
+                       "sha256":  "16214df9a1cf44189ed4ddc7395a3fd37f1fda23b1b0e25cfa430a6998d945b8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-067.zip"
+                   },
+                   {
+                       "surah":  68,
+                       "file_name":  "abdul-basit-068.zip",
+                       "size_bytes":  3748258,
+                       "sha256":  "193436717e5700137029801343daad46e9070c8532298f46ae82ae278d393d6d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-068.zip"
+                   },
+                   {
+                       "surah":  69,
+                       "file_name":  "abdul-basit-069.zip",
+                       "size_bytes":  3367849,
+                       "sha256":  "13083a858f9c29ce69c4156f801ae214637d378313afb8d7202f6f2675a7e9c7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-069.zip"
+                   },
+                   {
+                       "surah":  70,
+                       "file_name":  "abdul-basit-070.zip",
+                       "size_bytes":  2812783,
+                       "sha256":  "776bbc8ac7d73b0f2a71f522a10fa22d0c5b33bbff5dbe29f75881f7825418ef",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-070.zip"
+                   },
+                   {
+                       "surah":  71,
+                       "file_name":  "abdul-basit-071.zip",
+                       "size_bytes":  2833368,
+                       "sha256":  "bbb4a39c4f439f212c869828b5d629e563d149f72883ba088301cebb1408dbf7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-071.zip"
+                   },
+                   {
+                       "surah":  72,
+                       "file_name":  "abdul-basit-072.zip",
+                       "size_bytes":  3307431,
+                       "sha256":  "0ed6299f2e2d467ea61e349232504771851362dfd8eeb111b31f49b0374b4117",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-072.zip"
+                   },
+                   {
+                       "surah":  73,
+                       "file_name":  "abdul-basit-073.zip",
+                       "size_bytes":  2361697,
+                       "sha256":  "2c929465f0b478974339fc48b3a2f282a9ee726e7f27ae98f5bcbfcc908b530c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-073.zip"
+                   },
+                   {
+                       "surah":  74,
+                       "file_name":  "abdul-basit-074.zip",
+                       "size_bytes":  3272090,
+                       "sha256":  "0222fde99ac459d7d375fe07f2347c3ba3ec4e1865530a8865c44bcda859ff18",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-074.zip"
+                   },
+                   {
+                       "surah":  75,
+                       "file_name":  "abdul-basit-075.zip",
+                       "size_bytes":  2021697,
+                       "sha256":  "fb090e7a4f97d8ad4434d9c0621f9cc2c4eea6a9b8274d8eedf44c0856b17cc9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-075.zip"
+                   },
+                   {
+                       "surah":  76,
+                       "file_name":  "abdul-basit-076.zip",
+                       "size_bytes":  2929204,
+                       "sha256":  "c2dee402c9a1178118b7277a6c7ab2e27d56403505b3d6ee1abdcf45ed48e002",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-076.zip"
+                   },
+                   {
+                       "surah":  77,
+                       "file_name":  "abdul-basit-077.zip",
+                       "size_bytes":  2302963,
+                       "sha256":  "fa276051f04c16e8b80c82f3071dd455714d935fc9db014b9c9d0d6ce587e192",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-077.zip"
+                   },
+                   {
+                       "surah":  78,
+                       "file_name":  "abdul-basit-078.zip",
+                       "size_bytes":  2208147,
+                       "sha256":  "bf09af7d201916d648fe0662f7f0792ae698dc89e0fa89c37c26fd852a12658f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-078.zip"
+                   },
+                   {
+                       "surah":  79,
+                       "file_name":  "abdul-basit-079.zip",
+                       "size_bytes":  2083528,
+                       "sha256":  "a8249cbb87d55f175c4c7893c084f1893d5d0471a421a96cb18f76909b78c5e4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-079.zip"
+                   },
+                   {
+                       "surah":  80,
+                       "file_name":  "abdul-basit-080.zip",
+                       "size_bytes":  1713623,
+                       "sha256":  "b18c94b71d77419b85e8ec6a6f1562f21c244bc2d38734b613b4a8377357d168",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-080.zip"
+                   },
+                   {
+                       "surah":  81,
+                       "file_name":  "abdul-basit-081.zip",
+                       "size_bytes":  1180194,
+                       "sha256":  "cf4f874f3e5b84c8b4935c5e68bcd8c7049fdebebcaae658e97df2173683b6fc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-081.zip"
+                   },
+                   {
+                       "surah":  82,
+                       "file_name":  "abdul-basit-082.zip",
+                       "size_bytes":  928621,
+                       "sha256":  "a402990d33cec8471a76dedcf8b0e8eeafff2fad747a551895f0fa1bdb6043f6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-082.zip"
+                   },
+                   {
+                       "surah":  83,
+                       "file_name":  "abdul-basit-083.zip",
+                       "size_bytes":  2032599,
+                       "sha256":  "34062820c76379b7be7babbad1eff6c87e715a2f77a874fd9c65f376a30c6a06",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-083.zip"
+                   },
+                   {
+                       "surah":  84,
+                       "file_name":  "abdul-basit-084.zip",
+                       "size_bytes":  1174798,
+                       "sha256":  "8ed536e90623c1c535b2290fbe724e33529d0fb937e0b0e7b7bc49c0e171d81c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-084.zip"
+                   },
+                   {
+                       "surah":  85,
+                       "file_name":  "abdul-basit-085.zip",
+                       "size_bytes":  1147333,
+                       "sha256":  "8dc908a8d30e0e3c0a39dc0ea2ff754106653ce6d4b0e867ce514459e1f1e51b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-085.zip"
+                   },
+                   {
+                       "surah":  86,
+                       "file_name":  "abdul-basit-086.zip",
+                       "size_bytes":  718788,
+                       "sha256":  "a314fbaecae42c018e8f1b1c00fdc1bc0dedab4bd76a67d9d1e34b0393e1221d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-086.zip"
+                   },
+                   {
+                       "surah":  87,
+                       "file_name":  "abdul-basit-087.zip",
+                       "size_bytes":  823094,
+                       "sha256":  "0c40493dec4327d1654a31290679a25f8b59d88d0430b5078e4643c25c46d19d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-087.zip"
+                   },
+                   {
+                       "surah":  88,
+                       "file_name":  "abdul-basit-088.zip",
+                       "size_bytes":  1030472,
+                       "sha256":  "31e8af54080065a24951bb060bb99687ec72a18785d9171161d4ca5bb5810a5a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-088.zip"
+                   },
+                   {
+                       "surah":  89,
+                       "file_name":  "abdul-basit-089.zip",
+                       "size_bytes":  1533313,
+                       "sha256":  "2ab488abd977135576aef8ecc6cd1b4c46b4d55ad7b1af1f3b1b75c77dd29cd1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-089.zip"
+                   },
+                   {
+                       "surah":  90,
+                       "file_name":  "abdul-basit-090.zip",
+                       "size_bytes":  891945,
+                       "sha256":  "a28ac238d692c0b7cc34ccb55cfdc76ea5693018928dc7cfd596e15ca0789afd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-090.zip"
+                   },
+                   {
+                       "surah":  91,
+                       "file_name":  "abdul-basit-091.zip",
+                       "size_bytes":  658412,
+                       "sha256":  "e9c1aa8e8a9cd40f02882be51204b15ed8354dbbc1b61522e017ec65b9117cd3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-091.zip"
+                   },
+                   {
+                       "surah":  92,
+                       "file_name":  "abdul-basit-092.zip",
+                       "size_bytes":  888068,
+                       "sha256":  "8fbdf112c5ada587756cc04c381893dbcfaf29d5036ff8d6ed0e84faf8b127a5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-092.zip"
+                   },
+                   {
+                       "surah":  93,
+                       "file_name":  "abdul-basit-093.zip",
+                       "size_bytes":  486622,
+                       "sha256":  "ac3ffb14152e57bda8e05071608173fdcd2114d6a25a8222d16e14bbab478dce",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-093.zip"
+                   },
+                   {
+                       "surah":  94,
+                       "file_name":  "abdul-basit-094.zip",
+                       "size_bytes":  283803,
+                       "sha256":  "5c7a5e7211e1bfe8981f616cc7ceb7841784e5668a28afa402d95204139f7272",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-094.zip"
+                   },
+                   {
+                       "surah":  95,
+                       "file_name":  "abdul-basit-095.zip",
+                       "size_bytes":  372420,
+                       "sha256":  "3f4c5841d3e8404ad022adcfab21e28a0e1af324cae3b64d0f2cf00ac6eb16df",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-095.zip"
+                   },
+                   {
+                       "surah":  96,
+                       "file_name":  "abdul-basit-096.zip",
+                       "size_bytes":  791082,
+                       "sha256":  "e648bed3574ce323ed0058ce5d1368c6bf0ee35088f4b0edc84065d9aed84c86",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-096.zip"
+                   },
+                   {
+                       "surah":  97,
+                       "file_name":  "abdul-basit-097.zip",
+                       "size_bytes":  295008,
+                       "sha256":  "b223936412e92d340084942d7d09610700e64a6288383ef52b657e81a8bb297e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-097.zip"
+                   },
+                   {
+                       "surah":  98,
+                       "file_name":  "abdul-basit-098.zip",
+                       "size_bytes":  960368,
+                       "sha256":  "b0cf1fbcf4d4ca741e7ef3eae81d9db55205bdb23bef1fb130e98cf127ed2f6f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-098.zip"
+                   },
+                   {
+                       "surah":  99,
+                       "file_name":  "abdul-basit-099.zip",
+                       "size_bytes":  408164,
+                       "sha256":  "a457b5600edf22526df2f6c85fc71db0942c181856c947b409493454d3fdd158",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-099.zip"
+                   },
+                   {
+                       "surah":  100,
+                       "file_name":  "abdul-basit-100.zip",
+                       "size_bytes":  438334,
+                       "sha256":  "811d6e87210ddf120e8b3f9a11bdd293803b924a46bb668d833010fd69211ef4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-100.zip"
+                   },
+                   {
+                       "surah":  101,
+                       "file_name":  "abdul-basit-101.zip",
+                       "size_bytes":  419528,
+                       "sha256":  "6549dcd0742cf6ed6d2868d8c95159593c9f3e96e0366092e45db603405769af",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-101.zip"
+                   },
+                   {
+                       "surah":  102,
+                       "file_name":  "abdul-basit-102.zip",
+                       "size_bytes":  335841,
+                       "sha256":  "3e4887c1308d0e5f71b053b036b15aa238f9058463ac99c605adc40b53aab47d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-102.zip"
+                   },
+                   {
+                       "surah":  103,
+                       "file_name":  "abdul-basit-103.zip",
+                       "size_bytes":  151637,
+                       "sha256":  "225c0cdbfb75ed0ae3baa70d67023735ea4d6eeae25e2355b8fb5ac6bda87c03",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-103.zip"
+                   },
+                   {
+                       "surah":  104,
+                       "file_name":  "abdul-basit-104.zip",
+                       "size_bytes":  376075,
+                       "sha256":  "2272ee2f9d330b228848c0c85dd24e58ed570358ea7295ae85e7779a9d2d506f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-104.zip"
+                   },
+                   {
+                       "surah":  105,
+                       "file_name":  "abdul-basit-105.zip",
+                       "size_bytes":  240453,
+                       "sha256":  "b5dd6387f50709772fa2804f0469ea99c01c90bc46f088c85f7d97e8387361ba",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-105.zip"
+                   },
+                   {
+                       "surah":  106,
+                       "file_name":  "abdul-basit-106.zip",
+                       "size_bytes":  210674,
+                       "sha256":  "ac2a4940317cbf6a25b4cde13a0882259f6d316259f7fb960a9d75f6d184faa3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-106.zip"
+                   },
+                   {
+                       "surah":  107,
+                       "file_name":  "abdul-basit-107.zip",
+                       "size_bytes":  284334,
+                       "sha256":  "83c416f8143a62c3467bc9c588d05b55af33c379e0eea6cb45e0eef8be3be9c6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-107.zip"
+                   },
+                   {
+                       "surah":  108,
+                       "file_name":  "abdul-basit-108.zip",
+                       "size_bytes":  115688,
+                       "sha256":  "2be5a3939fc08bae97b2d530b3f04a0319fde78f9fcd5af8f93bf54a6139e837",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-108.zip"
+                   },
+                   {
+                       "surah":  109,
+                       "file_name":  "abdul-basit-109.zip",
+                       "size_bytes":  295723,
+                       "sha256":  "bc21ce66aa8b68cc6f1743eaad8a66c74cee5df77931e7d9307f6c84ba9ba7b1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-109.zip"
+                   },
+                   {
+                       "surah":  110,
+                       "file_name":  "abdul-basit-110.zip",
+                       "size_bytes":  189049,
+                       "sha256":  "29888c2004b2e3e9e4e3dfd120dda0cb41672a5581d54c91adab43c474a78809",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-110.zip"
+                   },
+                   {
+                       "surah":  111,
+                       "file_name":  "abdul-basit-111.zip",
+                       "size_bytes":  233139,
+                       "sha256":  "d6558715ca7597a2eced4f8506a5e5d5192cfc7cf84a06c519240deaae6303ed",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-111.zip"
+                   },
+                   {
+                       "surah":  112,
+                       "file_name":  "abdul-basit-112.zip",
+                       "size_bytes":  113483,
+                       "sha256":  "227bac437d8d0726e2157f4b635cfa92be97021a7d7271ec7c1513301c7a089a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-112.zip"
+                   },
+                   {
+                       "surah":  113,
+                       "file_name":  "abdul-basit-113.zip",
+                       "size_bytes":  200533,
+                       "sha256":  "4b39c79bb66d757ee1fb6b74e108c73de72d4b5a99c32e733a4d55049aeb8a8a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-113.zip"
+                   },
+                   {
+                       "surah":  114,
+                       "file_name":  "abdul-basit-114.zip",
+                       "size_bytes":  244727,
+                       "sha256":  "cbcf6875419f58cf2e994f827f5fafb91c03a7f5916d3ba5760325c8cdf43bdb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-basit-v1/abdul-basit-114.zip"
+                   }
+               ]
+}

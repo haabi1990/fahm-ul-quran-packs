@@ -1,0 +1,813 @@
+﻿{
+    "id":  "mishary-alafasy",
+    "title_en":  "Sheikh Mishary Rashid Alafasy",
+    "title_ar":  "الشيخ مشاري راشد العفاسي",
+    "title_ur":  "شیخ مشاری راشد العفاسی",
+    "type":  "ayah_by_ayah",
+    "full_pack":  {
+                      "file_name":  "mishary-alafasy-full.zip",
+                      "size_bytes":  1707811817,
+                      "sha256":  "4eab7276116ab5a87b6885fbe89e3f6c86761aea573dfbdfc29b165512de3698",
+                      "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-full.zip"
+                  },
+    "surahs":  [
+                   {
+                       "surah":  1,
+                       "file_name":  "mishary-alafasy-001.zip",
+                       "size_bytes":  748603,
+                       "sha256":  "bddff967c176c821ba773bae526127d53563dd401c35f3fb1638194a790df5be",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-001.zip"
+                   },
+                   {
+                       "surah":  2,
+                       "file_name":  "mishary-alafasy-002.zip",
+                       "size_bytes":  116427276,
+                       "sha256":  "9623644611e73765a0cd0c22bf542b014810a3a686667c7001923b9345f05c94",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-002.zip"
+                   },
+                   {
+                       "surah":  3,
+                       "file_name":  "mishary-alafasy-003.zip",
+                       "size_bytes":  76811958,
+                       "sha256":  "ae55744888bdf23bea1a3f2a5bce52f28648734b09fec3bac43749764046bd16",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-003.zip"
+                   },
+                   {
+                       "surah":  4,
+                       "file_name":  "mishary-alafasy-004.zip",
+                       "size_bytes":  76432098,
+                       "sha256":  "547e552aed269ffc65989dbed8ff2405c5cb014e70e86a502866825a96cfc8f3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-004.zip"
+                   },
+                   {
+                       "surah":  5,
+                       "file_name":  "mishary-alafasy-005.zip",
+                       "size_bytes":  60203532,
+                       "sha256":  "7b5490a4226cd33b0cab19c1435c6987ee7ac64e5e9cc9c8b649054b36d6ee4f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-005.zip"
+                   },
+                   {
+                       "surah":  6,
+                       "file_name":  "mishary-alafasy-006.zip",
+                       "size_bytes":  69519680,
+                       "sha256":  "861ed73d809e422fba94cd48257458529aa1142db6c44cd9d81e20e84c1c4cf9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-006.zip"
+                   },
+                   {
+                       "surah":  7,
+                       "file_name":  "mishary-alafasy-007.zip",
+                       "size_bytes":  76829669,
+                       "sha256":  "4819dab03df30ad9abfaaaa82f1e94499c89259cee7c8fdd46bbdc47859ccc40",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-007.zip"
+                   },
+                   {
+                       "surah":  8,
+                       "file_name":  "mishary-alafasy-008.zip",
+                       "size_bytes":  29189896,
+                       "sha256":  "471f733d7ffa043d9dd8c20e7bbe17acc80a598eae3ba2318ab4dbf19d20ad13",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-008.zip"
+                   },
+                   {
+                       "surah":  9,
+                       "file_name":  "mishary-alafasy-009.zip",
+                       "size_bytes":  58085348,
+                       "sha256":  "cd0e5237cd05fb6489742fec063c144fb8c12daa12eb1fa972e827c2d6040f7e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-009.zip"
+                   },
+                   {
+                       "surah":  10,
+                       "file_name":  "mishary-alafasy-010.zip",
+                       "size_bytes":  43100139,
+                       "sha256":  "65bb7b34abb0ac7fc20b83db7d977d906936e345307e61abaac22c8c6f45d30a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-010.zip"
+                   },
+                   {
+                       "surah":  11,
+                       "file_name":  "mishary-alafasy-011.zip",
+                       "size_bytes":  44420503,
+                       "sha256":  "813ed26f478971d04b916275fdc585871067700543f698fe8431ace96361db43",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-011.zip"
+                   },
+                   {
+                       "surah":  12,
+                       "file_name":  "mishary-alafasy-012.zip",
+                       "size_bytes":  40332895,
+                       "sha256":  "823567c47bca10ae617aec0595cd1e6ccf57843ae4cd8fc55b4b4568fa071bc8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-012.zip"
+                   },
+                   {
+                       "surah":  13,
+                       "file_name":  "mishary-alafasy-013.zip",
+                       "size_bytes":  19435239,
+                       "sha256":  "cbe751bc3a425d1aee1dd88904dad82b2736721edf0874fbaef713db4cd2c1a8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-013.zip"
+                   },
+                   {
+                       "surah":  14,
+                       "file_name":  "mishary-alafasy-014.zip",
+                       "size_bytes":  19500373,
+                       "sha256":  "1bbe46f0db4869ce6ea2119d6e9ff75aa2557c730ba2553244c6b2e735b578c7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-014.zip"
+                   },
+                   {
+                       "surah":  15,
+                       "file_name":  "mishary-alafasy-015.zip",
+                       "size_bytes":  15336999,
+                       "sha256":  "f919628207250f8894797f888d21fa317cd20694002aa6727f7c58b250e0cea7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-015.zip"
+                   },
+                   {
+                       "surah":  16,
+                       "file_name":  "mishary-alafasy-016.zip",
+                       "size_bytes":  40570772,
+                       "sha256":  "b328e199cbf75d2fb8950d1d3e582dd693522c5738a69f3805add95c03603262",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-016.zip"
+                   },
+                   {
+                       "surah":  17,
+                       "file_name":  "mishary-alafasy-017.zip",
+                       "size_bytes":  31997431,
+                       "sha256":  "534926d1aa1664f05db275c9aba1e6580d01928241e9000e06f0e8c054ed656c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-017.zip"
+                   },
+                   {
+                       "surah":  18,
+                       "file_name":  "mishary-alafasy-018.zip",
+                       "size_bytes":  32011895,
+                       "sha256":  "bdd2f7f7467ee09529e3156ada2b047b89cdbb3abe29e4c045b2fdcb51cc090f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-018.zip"
+                   },
+                   {
+                       "surah":  19,
+                       "file_name":  "mishary-alafasy-019.zip",
+                       "size_bytes":  20426615,
+                       "sha256":  "785494e5475d7e235f3ee0e698bf221b00e1e75c2f2fe65e4c5a1d673d2fb56f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-019.zip"
+                   },
+                   {
+                       "surah":  20,
+                       "file_name":  "mishary-alafasy-020.zip",
+                       "size_bytes":  26122572,
+                       "sha256":  "1c26da29722b9eae893152835a9f201f871268a84e844ac6a2598c17058cdaa3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-020.zip"
+                   },
+                   {
+                       "surah":  21,
+                       "file_name":  "mishary-alafasy-021.zip",
+                       "size_bytes":  25184781,
+                       "sha256":  "66b3dd8e65d549cc37878d64548ca470e7b66392f7df440bbdd06c4be864041e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-021.zip"
+                   },
+                   {
+                       "surah":  22,
+                       "file_name":  "mishary-alafasy-022.zip",
+                       "size_bytes":  28315200,
+                       "sha256":  "7f07d4806468367844e3f885eb0558d8c932c857758a58d3613bad6b988a9fd7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-022.zip"
+                   },
+                   {
+                       "surah":  23,
+                       "file_name":  "mishary-alafasy-023.zip",
+                       "size_bytes":  23863078,
+                       "sha256":  "66d5cd113368b45494a716bcf57543f3b4c582fd0541c79bef106d7ea9fa2ed4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-023.zip"
+                   },
+                   {
+                       "surah":  24,
+                       "file_name":  "mishary-alafasy-024.zip",
+                       "size_bytes":  31377441,
+                       "sha256":  "0e9a755037c563611c83a4b1fe3c49c262ec245343445a2b468a0113011906c1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-024.zip"
+                   },
+                   {
+                       "surah":  25,
+                       "file_name":  "mishary-alafasy-025.zip",
+                       "size_bytes":  18883567,
+                       "sha256":  "eb6e296f90571e392032bb75c616857639bffefbc80b5a671b027623ce90145e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-025.zip"
+                   },
+                   {
+                       "surah":  26,
+                       "file_name":  "mishary-alafasy-026.zip",
+                       "size_bytes":  31618111,
+                       "sha256":  "68259ee9b55de037ce7da4a64acda47d21088f4451f907b20776ad61a96a3053",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-026.zip"
+                   },
+                   {
+                       "surah":  27,
+                       "file_name":  "mishary-alafasy-027.zip",
+                       "size_bytes":  26815415,
+                       "sha256":  "2e88fa3748b0173a4ac7373e2e5879c15d066b16f8010a11db7036bd3e1437b6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-027.zip"
+                   },
+                   {
+                       "surah":  28,
+                       "file_name":  "mishary-alafasy-028.zip",
+                       "size_bytes":  32588405,
+                       "sha256":  "c1107ee0dffe8ca47732c0197f965227953c1a3855d34262d742846295dbbe9c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-028.zip"
+                   },
+                   {
+                       "surah":  29,
+                       "file_name":  "mishary-alafasy-029.zip",
+                       "size_bytes":  21764881,
+                       "sha256":  "b6f4b937a7c1ddf1c4754a256de6f6532a8f199a1c49b7efc5a10e54b4a84255",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-029.zip"
+                   },
+                   {
+                       "surah":  30,
+                       "file_name":  "mishary-alafasy-030.zip",
+                       "size_bytes":  18602593,
+                       "sha256":  "df3f0177490fb13d7675fd150489020a5e4bd08aa3619a9fcc74fb1fada7c036",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-030.zip"
+                   },
+                   {
+                       "surah":  31,
+                       "file_name":  "mishary-alafasy-031.zip",
+                       "size_bytes":  10462012,
+                       "sha256":  "4f8017b3f870dfaa5e49cba45e72422e2faef05583e05531ee5a2967f2c95596",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-031.zip"
+                   },
+                   {
+                       "surah":  32,
+                       "file_name":  "mishary-alafasy-032.zip",
+                       "size_bytes":  7644889,
+                       "sha256":  "7e5b725ac7768cd60b3927e85579ebc433fa307cde0170ba84dded08bc1378b2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-032.zip"
+                   },
+                   {
+                       "surah":  33,
+                       "file_name":  "mishary-alafasy-033.zip",
+                       "size_bytes":  25580659,
+                       "sha256":  "65f5ce3164cc4ff6ed133385927e16ccc19845e4ab495fbd2f166f0105f1a477",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-033.zip"
+                   },
+                   {
+                       "surah":  34,
+                       "file_name":  "mishary-alafasy-034.zip",
+                       "size_bytes":  16666629,
+                       "sha256":  "24a83192d884c9c9048d2c4a75cabc68126b9645ab7ccaafa23b7adc63ea1452",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-034.zip"
+                   },
+                   {
+                       "surah":  35,
+                       "file_name":  "mishary-alafasy-035.zip",
+                       "size_bytes":  15479095,
+                       "sha256":  "0bcb16fd974e4d5d8bdcd61cd1158dd487ac189409e2e2c52ca8425bd91c2e2d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-035.zip"
+                   },
+                   {
+                       "surah":  36,
+                       "file_name":  "mishary-alafasy-036.zip",
+                       "size_bytes":  16958258,
+                       "sha256":  "9d7e572def5e5c55b19cf6ead5f1b9daa6fdc27efb5140923b32746e7adf7a70",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-036.zip"
+                   },
+                   {
+                       "surah":  37,
+                       "file_name":  "mishary-alafasy-037.zip",
+                       "size_bytes":  23519668,
+                       "sha256":  "9d28b15257552938b1cec73ba1715fdbec1309e0352b7e5bae43eb7964c8b977",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-037.zip"
+                   },
+                   {
+                       "surah":  38,
+                       "file_name":  "mishary-alafasy-038.zip",
+                       "size_bytes":  17002847,
+                       "sha256":  "58452e9470bf8c14484d918a99614103b702810bbe407632ab263404f41f3932",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-038.zip"
+                   },
+                   {
+                       "surah":  39,
+                       "file_name":  "mishary-alafasy-039.zip",
+                       "size_bytes":  26097755,
+                       "sha256":  "bfb4138c151889223b32b9fbe9d67732baa1b6d387cb6ab83534a26e52f50ffc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-039.zip"
+                   },
+                   {
+                       "surah":  40,
+                       "file_name":  "mishary-alafasy-040.zip",
+                       "size_bytes":  25122267,
+                       "sha256":  "59f50c46543b20d26d4e90d9894ed11e3f52a6962ef212cfa458e2a396a4d716",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-040.zip"
+                   },
+                   {
+                       "surah":  41,
+                       "file_name":  "mishary-alafasy-041.zip",
+                       "size_bytes":  18410606,
+                       "sha256":  "fb6cc627df9976acb4d964a9f7287134050e9974c910a8438fea42d9d0285375",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-041.zip"
+                   },
+                   {
+                       "surah":  42,
+                       "file_name":  "mishary-alafasy-042.zip",
+                       "size_bytes":  18666646,
+                       "sha256":  "22925fc3e3a97b13ce6f926891968ef88f67c0521b9b410c11c01e6bea200a78",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-042.zip"
+                   },
+                   {
+                       "surah":  43,
+                       "file_name":  "mishary-alafasy-043.zip",
+                       "size_bytes":  19672152,
+                       "sha256":  "5277add2d07b12a6335be150c12c45e4476ccd11f85cec8cd0a85ea0c6467237",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-043.zip"
+                   },
+                   {
+                       "surah":  44,
+                       "file_name":  "mishary-alafasy-044.zip",
+                       "size_bytes":  9210646,
+                       "sha256":  "e00c7c4101400d4983b13e25690dc21ea50a25a5e52e0df5662195076e250b16",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-044.zip"
+                   },
+                   {
+                       "surah":  45,
+                       "file_name":  "mishary-alafasy-045.zip",
+                       "size_bytes":  10231098,
+                       "sha256":  "a2fcdde1db11a9f041468dfa3e5834b32ec4ad45c4e2c48038b36bac1ad55a5d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-045.zip"
+                   },
+                   {
+                       "surah":  46,
+                       "file_name":  "mishary-alafasy-046.zip",
+                       "size_bytes":  15242325,
+                       "sha256":  "5f5047355eb01ac9be80e8d980b74647eb2cd6bef3232aa2bf14def6d008c47e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-046.zip"
+                   },
+                   {
+                       "surah":  47,
+                       "file_name":  "mishary-alafasy-047.zip",
+                       "size_bytes":  11741647,
+                       "sha256":  "77d4b5768bc1a64e1615756fce5f7418c1a2a4026bc3ea4dfb7ac5294388f386",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-047.zip"
+                   },
+                   {
+                       "surah":  48,
+                       "file_name":  "mishary-alafasy-048.zip",
+                       "size_bytes":  11490890,
+                       "sha256":  "c8dcd14b6ea97cd4454187d03d3357638870bce50403ea1653bad25b27d5e25a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-048.zip"
+                   },
+                   {
+                       "surah":  49,
+                       "file_name":  "mishary-alafasy-049.zip",
+                       "size_bytes":  7946083,
+                       "sha256":  "fbaca12e8c90184e20d7505fbd55c8b89faaffabd7ead5eb5f6959bdeebabc17",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-049.zip"
+                   },
+                   {
+                       "surah":  50,
+                       "file_name":  "mishary-alafasy-050.zip",
+                       "size_bytes":  8971298,
+                       "sha256":  "5ef9450ecbf58edf1c93dbf67fee96f5d0d7d83dc50edf9f32d8750ba85cc939",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-050.zip"
+                   },
+                   {
+                       "surah":  51,
+                       "file_name":  "mishary-alafasy-051.zip",
+                       "size_bytes":  8845935,
+                       "sha256":  "de152f054278f06611d3a0a58c443834ca95fcadd184ea63da3bc4de5bb87a93",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-051.zip"
+                   },
+                   {
+                       "surah":  52,
+                       "file_name":  "mishary-alafasy-052.zip",
+                       "size_bytes":  7883662,
+                       "sha256":  "68a195a689f531a570956725316b7b8c27e179421722f4e384d7c2e29988a98a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-052.zip"
+                   },
+                   {
+                       "surah":  53,
+                       "file_name":  "mishary-alafasy-053.zip",
+                       "size_bytes":  7509135,
+                       "sha256":  "144f03a9c0e784ad5dad8b371cebf5ac69b38d8e9a0b561856711fc1aa13316e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-053.zip"
+                   },
+                   {
+                       "surah":  54,
+                       "file_name":  "mishary-alafasy-054.zip",
+                       "size_bytes":  7857441,
+                       "sha256":  "99aacb3bf4d4e5dc1d37d6dde8f1eb28e02b28e4d70dfe4d9740e29b17b2515a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-054.zip"
+                   },
+                   {
+                       "surah":  55,
+                       "file_name":  "mishary-alafasy-055.zip",
+                       "size_bytes":  11102313,
+                       "sha256":  "afed17520e7fbb65094a9d18dd558377c51ea033f998082a58fb5df45aa03423",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-055.zip"
+                   },
+                   {
+                       "surah":  56,
+                       "file_name":  "mishary-alafasy-056.zip",
+                       "size_bytes":  11745496,
+                       "sha256":  "a5eb9ed5940e00b2fadcff65f433d2bc15c814c84ec797d77130b7d747a958da",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-056.zip"
+                   },
+                   {
+                       "surah":  57,
+                       "file_name":  "mishary-alafasy-057.zip",
+                       "size_bytes":  13160054,
+                       "sha256":  "ab2795c9d21deb5c5204e4b3a424feb6f76a5a3509f909eae6c2152464b120b2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-057.zip"
+                   },
+                   {
+                       "surah":  58,
+                       "file_name":  "mishary-alafasy-058.zip",
+                       "size_bytes":  9696006,
+                       "sha256":  "c47c7731aa081e4ce02c432bf6b1f0d529e50656351f87c810520bae68351436",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-058.zip"
+                   },
+                   {
+                       "surah":  59,
+                       "file_name":  "mishary-alafasy-059.zip",
+                       "size_bytes":  10208403,
+                       "sha256":  "961afef91ff23c6d536b203ac90b349e8b5740b25090192615ac3495b903f859",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-059.zip"
+                   },
+                   {
+                       "surah":  60,
+                       "file_name":  "mishary-alafasy-060.zip",
+                       "size_bytes":  7153640,
+                       "sha256":  "698caa991450b53694effe97eb8153bbe8585d15c806af7a1619a42d707b6295",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-060.zip"
+                   },
+                   {
+                       "surah":  61,
+                       "file_name":  "mishary-alafasy-061.zip",
+                       "size_bytes":  4596832,
+                       "sha256":  "4f7a6c841a85106b5a420282b53d1765ed75b7d93d94167a3d5ebb2fdb481ee3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-061.zip"
+                   },
+                   {
+                       "surah":  62,
+                       "file_name":  "mishary-alafasy-062.zip",
+                       "size_bytes":  3342086,
+                       "sha256":  "572982d6e210b210a5f7cc6f6cb0baec8ec162f2cd94488eb4e9cde3daaf87ef",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-062.zip"
+                   },
+                   {
+                       "surah":  63,
+                       "file_name":  "mishary-alafasy-063.zip",
+                       "size_bytes":  4038511,
+                       "sha256":  "c581b6bdf8e88b5e1f54e2f60d6a054dd414360769dbe385321213d0de2ca10d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-063.zip"
+                   },
+                   {
+                       "surah":  64,
+                       "file_name":  "mishary-alafasy-064.zip",
+                       "size_bytes":  5120268,
+                       "sha256":  "001387519e5f0dfbc79e9a88d1c9c27186be2a54f73ef0a4308d519c4af6ebec",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-064.zip"
+                   },
+                   {
+                       "surah":  65,
+                       "file_name":  "mishary-alafasy-065.zip",
+                       "size_bytes":  5712498,
+                       "sha256":  "44887d04a069fdf759aab4c8a32e611922c630e01ffd5457f06177fb183b8908",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-065.zip"
+                   },
+                   {
+                       "surah":  66,
+                       "file_name":  "mishary-alafasy-066.zip",
+                       "size_bytes":  5659411,
+                       "sha256":  "c2e6fabe7cf40a6c97562be2941b5086b0148aeee2f45f8874b47b442f09eeae",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-066.zip"
+                   },
+                   {
+                       "surah":  67,
+                       "file_name":  "mishary-alafasy-067.zip",
+                       "size_bytes":  7127378,
+                       "sha256":  "6ae3c0529aa82278e18d2b6081c40b034ba8125874508ec7f2b30cc8190b2f1e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-067.zip"
+                   },
+                   {
+                       "surah":  68,
+                       "file_name":  "mishary-alafasy-068.zip",
+                       "size_bytes":  7263610,
+                       "sha256":  "715fb77c2bc5b688dd8f440fb0a8b49b9e1ee4b9e1b06029f3a38796ed2dfe0b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-068.zip"
+                   },
+                   {
+                       "surah":  69,
+                       "file_name":  "mishary-alafasy-069.zip",
+                       "size_bytes":  6452207,
+                       "sha256":  "1955ad762e88a72dd40779670e0e847903473712e2321b5dcbf3fdeb542f2f2c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-069.zip"
+                   },
+                   {
+                       "surah":  70,
+                       "file_name":  "mishary-alafasy-070.zip",
+                       "size_bytes":  5054617,
+                       "sha256":  "0ce3295f3c81ed26bc868a3aeb59b254909808a09d812267882ced93692b078f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-070.zip"
+                   },
+                   {
+                       "surah":  71,
+                       "file_name":  "mishary-alafasy-071.zip",
+                       "size_bytes":  4457434,
+                       "sha256":  "f25e8320ab2a4888cc9cfcc193537bb2eae0bf275d427908f952e4dfbc44cec3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-071.zip"
+                   },
+                   {
+                       "surah":  72,
+                       "file_name":  "mishary-alafasy-072.zip",
+                       "size_bytes":  5307259,
+                       "sha256":  "433b9b53a8fc4cbdf5c609355a5329ab653baaae0ad627b74c750fb9bacaa9f0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-072.zip"
+                   },
+                   {
+                       "surah":  73,
+                       "file_name":  "mishary-alafasy-073.zip",
+                       "size_bytes":  3837372,
+                       "sha256":  "bb7e9cabbe338179e9b7959b902e7d812cba879f7472dc36d16cb1ec95fe2a68",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-073.zip"
+                   },
+                   {
+                       "surah":  74,
+                       "file_name":  "mishary-alafasy-074.zip",
+                       "size_bytes":  5188226,
+                       "sha256":  "a5634c0e8c4674686500bb3380f2806a2a268e4cc1a9faa2866e7181eff60c0c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-074.zip"
+                   },
+                   {
+                       "surah":  75,
+                       "file_name":  "mishary-alafasy-075.zip",
+                       "size_bytes":  3353638,
+                       "sha256":  "7d3c0e797dbd868ae6fe481a5ce28e2a8d8f13aed9517eba05f3d01752291b89",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-075.zip"
+                   },
+                   {
+                       "surah":  76,
+                       "file_name":  "mishary-alafasy-076.zip",
+                       "size_bytes":  5006962,
+                       "sha256":  "96ecc892cffc312c6bebdb5e563d5f187ecae201cfa7ae151997ee489fac2978",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-076.zip"
+                   },
+                   {
+                       "surah":  77,
+                       "file_name":  "mishary-alafasy-077.zip",
+                       "size_bytes":  4562288,
+                       "sha256":  "77c30fbe6640d96d3af8d320602efa953fb44d48a63c6b190b8594193685e156",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-077.zip"
+                   },
+                   {
+                       "surah":  78,
+                       "file_name":  "mishary-alafasy-078.zip",
+                       "size_bytes":  4346841,
+                       "sha256":  "ed5cbae5b1b320326238bc1699fc3fc4db61607a7de2692832cba1e7d3f4662c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-078.zip"
+                   },
+                   {
+                       "surah":  79,
+                       "file_name":  "mishary-alafasy-079.zip",
+                       "size_bytes":  3829012,
+                       "sha256":  "ddb74b9fd3f664f9987e8899a223ab1a44414fb5b499526f2ed6d3b9d740e816",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-079.zip"
+                   },
+                   {
+                       "surah":  80,
+                       "file_name":  "mishary-alafasy-080.zip",
+                       "size_bytes":  3267966,
+                       "sha256":  "819172874abdc669990cdf61944c4c9e1b6155fdd6fb5961987a03f789c9b260",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-080.zip"
+                   },
+                   {
+                       "surah":  81,
+                       "file_name":  "mishary-alafasy-081.zip",
+                       "size_bytes":  2039811,
+                       "sha256":  "a09321dc9dcb9831198c9e6c0d60aa28f4992b791186ff49de38d61eb007bced",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-081.zip"
+                   },
+                   {
+                       "surah":  82,
+                       "file_name":  "mishary-alafasy-082.zip",
+                       "size_bytes":  1798457,
+                       "sha256":  "e36cbc08463d9e5431a137247ba88f54c29390499a3f431c8fee887440bc379c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-082.zip"
+                   },
+                   {
+                       "surah":  83,
+                       "file_name":  "mishary-alafasy-083.zip",
+                       "size_bytes":  4623933,
+                       "sha256":  "98d4c167ddf7c1e0368c55da2b4caa70969ffbca8ba58a4b28e0e0c2da671c22",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-083.zip"
+                   },
+                   {
+                       "surah":  84,
+                       "file_name":  "mishary-alafasy-084.zip",
+                       "size_bytes":  2342805,
+                       "sha256":  "e74d413d2549ef6b5f3d906a435cf0c6686ef39d49c88d7e66d5f360b819735f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-084.zip"
+                   },
+                   {
+                       "surah":  85,
+                       "file_name":  "mishary-alafasy-085.zip",
+                       "size_bytes":  2900201,
+                       "sha256":  "5cb7335e4b169aeeb2b1cf7ad3c574aa754c78795e39462889daeac797b482f3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-085.zip"
+                   },
+                   {
+                       "surah":  86,
+                       "file_name":  "mishary-alafasy-086.zip",
+                       "size_bytes":  1419699,
+                       "sha256":  "aae2b0a970e1c701a640efb4a9f16ff720afe1a7a3e40f445512bc14c071f7a8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-086.zip"
+                   },
+                   {
+                       "surah":  87,
+                       "file_name":  "mishary-alafasy-087.zip",
+                       "size_bytes":  1543879,
+                       "sha256":  "77ebc5d1ed73397e1a92c540104d7b4c22125a83521c471c2f7359ef9f856939",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-087.zip"
+                   },
+                   {
+                       "surah":  88,
+                       "file_name":  "mishary-alafasy-088.zip",
+                       "size_bytes":  1962209,
+                       "sha256":  "b715ac6ff332ff4ce0ce14fda5c5ff7b93bc6e0352964b2229ffb06443d589c4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-088.zip"
+                   },
+                   {
+                       "surah":  89,
+                       "file_name":  "mishary-alafasy-089.zip",
+                       "size_bytes":  3144461,
+                       "sha256":  "8168f5e55cdbbac05dbf9c78407b746fdfbd1ad4baeafed4887b06987e52caad",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-089.zip"
+                   },
+                   {
+                       "surah":  90,
+                       "file_name":  "mishary-alafasy-090.zip",
+                       "size_bytes":  1713810,
+                       "sha256":  "79f69dd1de9ade08fbd74c19f90e7dc5be32366c1abbe0cc0fbc52f8a4807881",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-090.zip"
+                   },
+                   {
+                       "surah":  91,
+                       "file_name":  "mishary-alafasy-091.zip",
+                       "size_bytes":  1179295,
+                       "sha256":  "bd4642d72e4e44c2ca67f335b7ec63e7728ce57ee971a2018938707f2034df37",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-091.zip"
+                   },
+                   {
+                       "surah":  92,
+                       "file_name":  "mishary-alafasy-092.zip",
+                       "size_bytes":  1610369,
+                       "sha256":  "226bab82c3f873ea0ca263d06208fb6339c12f771d13e0632c764488b316392a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-092.zip"
+                   },
+                   {
+                       "surah":  93,
+                       "file_name":  "mishary-alafasy-093.zip",
+                       "size_bytes":  886619,
+                       "sha256":  "a3a551ec2deb998be15c153f2b1b34158e2b1704dd5921fac7b4de245c7c6940",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-093.zip"
+                   },
+                   {
+                       "surah":  94,
+                       "file_name":  "mishary-alafasy-094.zip",
+                       "size_bytes":  551112,
+                       "sha256":  "2be739d12c2f3fcc8ff65b78a278686f93d74137df51d64fbc9c3a4534248e43",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-094.zip"
+                   },
+                   {
+                       "surah":  95,
+                       "file_name":  "mishary-alafasy-095.zip",
+                       "size_bytes":  953248,
+                       "sha256":  "84b5a6c9750b30b5ba3032e788b39119bec96b3e3ac54e21ba8050613a6d8da9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-095.zip"
+                   },
+                   {
+                       "surah":  96,
+                       "file_name":  "mishary-alafasy-096.zip",
+                       "size_bytes":  1352012,
+                       "sha256":  "9231b7c3a71f37149548b5d9bea77c201933ee5e33919cc2b98a4daebb33b1a7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-096.zip"
+                   },
+                   {
+                       "surah":  97,
+                       "file_name":  "mishary-alafasy-097.zip",
+                       "size_bytes":  576341,
+                       "sha256":  "0c6b6b225d18dad166fc6976c913514670609894734d12bc56ae7335f84ca705",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-097.zip"
+                   },
+                   {
+                       "surah":  98,
+                       "file_name":  "mishary-alafasy-098.zip",
+                       "size_bytes":  1817298,
+                       "sha256":  "f3748d0dccb4ba30387d4036c117f8ed2fb2b3ba1402ee8ce3eca0d5a3c0aa0c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-098.zip"
+                   },
+                   {
+                       "surah":  99,
+                       "file_name":  "mishary-alafasy-099.zip",
+                       "size_bytes":  804012,
+                       "sha256":  "7f4bbc7839b6c234ae383b152566578e7ee6a5f3c28b8be8cbe6e9f7a741427f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-099.zip"
+                   },
+                   {
+                       "surah":  100,
+                       "file_name":  "mishary-alafasy-100.zip",
+                       "size_bytes":  969384,
+                       "sha256":  "b60c5bfba84c3a16f7a8589c27953102045a6a46a2c3cca5f6fedcbf93ba589b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-100.zip"
+                   },
+                   {
+                       "surah":  101,
+                       "file_name":  "mishary-alafasy-101.zip",
+                       "size_bytes":  859443,
+                       "sha256":  "106631e5b42a6956ceec54a3ec0956fc84cceb3a62f5331395774ed3ecbb7a44",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-101.zip"
+                   },
+                   {
+                       "surah":  102,
+                       "file_name":  "mishary-alafasy-102.zip",
+                       "size_bytes":  850404,
+                       "sha256":  "14eca4a6a5a7e136e00dc3784fae92a3f07cfbd1ba186ecc1db6a02da4036833",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-102.zip"
+                   },
+                   {
+                       "surah":  103,
+                       "file_name":  "mishary-alafasy-103.zip",
+                       "size_bytes":  323827,
+                       "sha256":  "48fe2aaa0018e4ed96be4dbc683e82229992e99ccb55c593cbededf05fa0da52",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-103.zip"
+                   },
+                   {
+                       "surah":  104,
+                       "file_name":  "mishary-alafasy-104.zip",
+                       "size_bytes":  768703,
+                       "sha256":  "9cf36ebbf2addb373e9fe1b6177f84de7bf0b2e323073bab66fe3c3f07234886",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-104.zip"
+                   },
+                   {
+                       "surah":  105,
+                       "file_name":  "mishary-alafasy-105.zip",
+                       "size_bytes":  634871,
+                       "sha256":  "2e3795ff3c1c7681a478a37111110127909646f4fb7d6d6facab9c7da925fbe2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-105.zip"
+                   },
+                   {
+                       "surah":  106,
+                       "file_name":  "mishary-alafasy-106.zip",
+                       "size_bytes":  530556,
+                       "sha256":  "2bb340416dc26303e0bf8c272237d2df2e96eed576e64f9545126a8cc91ae123",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-106.zip"
+                   },
+                   {
+                       "surah":  107,
+                       "file_name":  "mishary-alafasy-107.zip",
+                       "size_bytes":  775358,
+                       "sha256":  "2c6dd3c600e056be3ffea08fccd354dcd167b2cf1f2422f85b3908d8a2ed5a63",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-107.zip"
+                   },
+                   {
+                       "surah":  108,
+                       "file_name":  "mishary-alafasy-108.zip",
+                       "size_bytes":  250256,
+                       "sha256":  "ed13d9ce50a4c0cc65ad3af26dfd89e3c71273be50de015b23ae733daa9a7dfd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-108.zip"
+                   },
+                   {
+                       "surah":  109,
+                       "file_name":  "mishary-alafasy-109.zip",
+                       "size_bytes":  716616,
+                       "sha256":  "bfa59586345c8dd644aba210d3be0f8e170ceded23ad93e8b727ecad458cdace",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-109.zip"
+                   },
+                   {
+                       "surah":  110,
+                       "file_name":  "mishary-alafasy-110.zip",
+                       "size_bytes":  404509,
+                       "sha256":  "9a7f80970ac38c414928f90e9253af97b391620411f80a88ee3077a7910cdbcf",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-110.zip"
+                   },
+                   {
+                       "surah":  111,
+                       "file_name":  "mishary-alafasy-111.zip",
+                       "size_bytes":  511552,
+                       "sha256":  "960c11bf8f2ae2fbabe75efef192ea860ea83ec09d523bb89367a872e6062f87",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-111.zip"
+                   },
+                   {
+                       "surah":  112,
+                       "file_name":  "mishary-alafasy-112.zip",
+                       "size_bytes":  216207,
+                       "sha256":  "f3eca18a81c1e0fdff1d166e1e53fc1e6c92bf3856ea5e787ef62ec856482f41",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-112.zip"
+                   },
+                   {
+                       "surah":  113,
+                       "file_name":  "mishary-alafasy-113.zip",
+                       "size_bytes":  384469,
+                       "sha256":  "f4e8394243b46d81150b865f3d4abe71c18742b2f2111f014fcfb663a8aa8062",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-113.zip"
+                   },
+                   {
+                       "surah":  114,
+                       "file_name":  "mishary-alafasy-114.zip",
+                       "size_bytes":  658504,
+                       "sha256":  "90e0713ac0717457e30ee6c05ff434cb53677712c4e90a7d50934b9906a3c358",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-alafasy-v1/mishary-alafasy-114.zip"
+                   }
+               ]
+}

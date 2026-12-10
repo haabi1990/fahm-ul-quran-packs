@@ -1,0 +1,813 @@
+﻿{
+    "id":  "khalil-al-husary",
+    "title_en":  "Sheikh Mahmoud Khalil Al-Husary",
+    "title_ar":  "الشيخ محمود خليل الحصري",
+    "title_ur":  "شیخ محمود خلیل الحصری",
+    "type":  "ayah_by_ayah",
+    "full_pack":  {
+                      "file_name":  "khalil-al-husary-full.zip",
+                      "size_bytes":  1230965926,
+                      "sha256":  "dc66c7e17ad29a6812275c5291f1fa5a299780290511fa8586892e2f800d6005",
+                      "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-full.zip"
+                  },
+    "surahs":  [
+                   {
+                       "surah":  1,
+                       "file_name":  "khalil-al-husary-001.zip",
+                       "size_bytes":  431366,
+                       "sha256":  "86837f7123229bf072529b2a91431b3dedefa5c5e356aec70f950797e2768dec",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-001.zip"
+                   },
+                   {
+                       "surah":  2,
+                       "file_name":  "khalil-al-husary-002.zip",
+                       "size_bytes":  95880419,
+                       "sha256":  "1f0da903c2ec89de0e989e40dcf1539c446ecf6800aa6e22e176601d062b05f8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-002.zip"
+                   },
+                   {
+                       "surah":  3,
+                       "file_name":  "khalil-al-husary-003.zip",
+                       "size_bytes":  55253421,
+                       "sha256":  "9e77887125112b4cf46ba878435a5c1aabac2b8cac512a8e85e2668c2cb48c7b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-003.zip"
+                   },
+                   {
+                       "surah":  4,
+                       "file_name":  "khalil-al-husary-004.zip",
+                       "size_bytes":  55315901,
+                       "sha256":  "42b4ace70f186105d9fe3aea63f91811e3979781623fa9abf96db3a67103ddaa",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-004.zip"
+                   },
+                   {
+                       "surah":  5,
+                       "file_name":  "khalil-al-husary-005.zip",
+                       "size_bytes":  44512074,
+                       "sha256":  "40b22c1f093eb1c2d2be80b5255e45b0016d15dd51a57afb9a2c7d9032ca10d2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-005.zip"
+                   },
+                   {
+                       "surah":  6,
+                       "file_name":  "khalil-al-husary-006.zip",
+                       "size_bytes":  50995965,
+                       "sha256":  "d59cb6c06638bc39ec6f136f09b2b33c80b5f6bef8d32de618d0043a13430733",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-006.zip"
+                   },
+                   {
+                       "surah":  7,
+                       "file_name":  "khalil-al-husary-007.zip",
+                       "size_bytes":  51940965,
+                       "sha256":  "6778a11a4ee09fdccd2bd9bfe6a32f86c0d6f3bc6e0690a2494ee66ebdccd928",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-007.zip"
+                   },
+                   {
+                       "surah":  8,
+                       "file_name":  "khalil-al-husary-008.zip",
+                       "size_bytes":  19991110,
+                       "sha256":  "05e1a9881244276998ca7de0f9593e93d3b87679232867ea9d8be8e6ddc63586",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-008.zip"
+                   },
+                   {
+                       "surah":  9,
+                       "file_name":  "khalil-al-husary-009.zip",
+                       "size_bytes":  41555239,
+                       "sha256":  "e4956a390636b543871335b4313ce1ef569055a1fd324f0e127359b88c71011c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-009.zip"
+                   },
+                   {
+                       "surah":  10,
+                       "file_name":  "khalil-al-husary-010.zip",
+                       "size_bytes":  28509331,
+                       "sha256":  "50001097eb28e31cc94368db2e2f6cbcab9f266f753e9aaa653ff44e192aed56",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-010.zip"
+                   },
+                   {
+                       "surah":  11,
+                       "file_name":  "khalil-al-husary-011.zip",
+                       "size_bytes":  26404059,
+                       "sha256":  "a465aee996fd0fbf5bdad661c0ef5d02f29020fa221095ec9f4239ed40ca3cac",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-011.zip"
+                   },
+                   {
+                       "surah":  12,
+                       "file_name":  "khalil-al-husary-012.zip",
+                       "size_bytes":  27425821,
+                       "sha256":  "b8723caebfafcfc6eb78aa72ab383f2efde8b6d34d81f482ddbde16cb83d64d2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-012.zip"
+                   },
+                   {
+                       "surah":  13,
+                       "file_name":  "khalil-al-husary-013.zip",
+                       "size_bytes":  12973560,
+                       "sha256":  "0877b40cd884b94a6f080d9c32145c3ed1b383ca1476384caba2b1592b02970b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-013.zip"
+                   },
+                   {
+                       "surah":  14,
+                       "file_name":  "khalil-al-husary-014.zip",
+                       "size_bytes":  13228589,
+                       "sha256":  "c22ec074a7b619af5bc5c4f83014a8f049bc9cbafc8af544e76a5358d121a0d2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-014.zip"
+                   },
+                   {
+                       "surah":  15,
+                       "file_name":  "khalil-al-husary-015.zip",
+                       "size_bytes":  10845619,
+                       "sha256":  "2658452271012e6d7f5427c3bbc00e4ccb354ac9837bacde0ec3d3be2825ca29",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-015.zip"
+                   },
+                   {
+                       "surah":  16,
+                       "file_name":  "khalil-al-husary-016.zip",
+                       "size_bytes":  28025617,
+                       "sha256":  "ca766f5b605510c94824a17795020d1daf34d6a95259a70bcd72a952ac3c32df",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-016.zip"
+                   },
+                   {
+                       "surah":  17,
+                       "file_name":  "khalil-al-husary-017.zip",
+                       "size_bytes":  24197809,
+                       "sha256":  "d470ee6174d06393e0ce8fe646af3167cea0d347c76d6f5c9cc03cb4c6d5ebf9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-017.zip"
+                   },
+                   {
+                       "surah":  18,
+                       "file_name":  "khalil-al-husary-018.zip",
+                       "size_bytes":  22927776,
+                       "sha256":  "66f75ad3abdd776867c5093eb92f32c7813b3283d5b0e0a436cbd162cc9b378e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-018.zip"
+                   },
+                   {
+                       "surah":  19,
+                       "file_name":  "khalil-al-husary-019.zip",
+                       "size_bytes":  11903545,
+                       "sha256":  "db48490e23f5f3e42046370bdfaca6a60d2cf7fb185a2a76462ec30ef85a0b71",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-019.zip"
+                   },
+                   {
+                       "surah":  20,
+                       "file_name":  "khalil-al-husary-020.zip",
+                       "size_bytes":  18459620,
+                       "sha256":  "5592c1b3a9810d9d6f1c28ef04f1b43d571752fcada6692b51bf8ff147b87339",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-020.zip"
+                   },
+                   {
+                       "surah":  21,
+                       "file_name":  "khalil-al-husary-021.zip",
+                       "size_bytes":  17869443,
+                       "sha256":  "81dc628c6ac274bb345971e792f71884954d0d1176793c1144fea9ef8114aa72",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-021.zip"
+                   },
+                   {
+                       "surah":  22,
+                       "file_name":  "khalil-al-husary-022.zip",
+                       "size_bytes":  20239667,
+                       "sha256":  "a73119c6eaa79067cd50cab89ac0a5184a1e9b541592c37fedb78d20bb6b3e91",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-022.zip"
+                   },
+                   {
+                       "surah":  23,
+                       "file_name":  "khalil-al-husary-023.zip",
+                       "size_bytes":  17042157,
+                       "sha256":  "829a0a790b6fa9ddb61a2152ee0ca1e08ce7399e86f4014fd3dc50af2c845d13",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-023.zip"
+                   },
+                   {
+                       "surah":  24,
+                       "file_name":  "khalil-al-husary-024.zip",
+                       "size_bytes":  21408170,
+                       "sha256":  "c8e8527bf2cd4523baadeafa3b9a59131ed05e3e63600fb39f1abba85289cb62",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-024.zip"
+                   },
+                   {
+                       "surah":  25,
+                       "file_name":  "khalil-al-husary-025.zip",
+                       "size_bytes":  14058509,
+                       "sha256":  "f7dd6f5b16480b35dbc9061037b5584936321d7a7b22e9724dd3b2cfc09b2c21",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-025.zip"
+                   },
+                   {
+                       "surah":  26,
+                       "file_name":  "khalil-al-husary-026.zip",
+                       "size_bytes":  24251482,
+                       "sha256":  "1b1743f16fde1dd39c3fc81ade43cad369c5a24d73f17bf594810f29b537a13d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-026.zip"
+                   },
+                   {
+                       "surah":  27,
+                       "file_name":  "khalil-al-husary-027.zip",
+                       "size_bytes":  20493443,
+                       "sha256":  "f679f5d9a39e725c8a8fca02dbb28e8b259509147997aa702685e3e073d849b0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-027.zip"
+                   },
+                   {
+                       "surah":  28,
+                       "file_name":  "khalil-al-husary-028.zip",
+                       "size_bytes":  25134031,
+                       "sha256":  "91ba91ec7c85745c9c0ed43beb16cab07ce511a07ebdf5f595e83aecf8d42f31",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-028.zip"
+                   },
+                   {
+                       "surah":  29,
+                       "file_name":  "khalil-al-husary-029.zip",
+                       "size_bytes":  16325708,
+                       "sha256":  "11ac30e8c0dc2c1620ca7c5782062d87cd4bf37e87d6e234c70ee6efb7383ef3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-029.zip"
+                   },
+                   {
+                       "surah":  30,
+                       "file_name":  "khalil-al-husary-030.zip",
+                       "size_bytes":  13785551,
+                       "sha256":  "bde59674481166226dc02b790e938b32d556ab79bf5d773ab065c9e23b1f5d74",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-030.zip"
+                   },
+                   {
+                       "surah":  31,
+                       "file_name":  "khalil-al-husary-031.zip",
+                       "size_bytes":  8983514,
+                       "sha256":  "d497caafa0c4e8c04a59ab895f1eccc13a969b5acb63655424d5151ba25a74e4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-031.zip"
+                   },
+                   {
+                       "surah":  32,
+                       "file_name":  "khalil-al-husary-032.zip",
+                       "size_bytes":  6565885,
+                       "sha256":  "65efc45bb8514d474ea5147ff9c7f6f713fb70937078dc7f10b81fab35fecdc1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-032.zip"
+                   },
+                   {
+                       "surah":  33,
+                       "file_name":  "khalil-al-husary-033.zip",
+                       "size_bytes":  19450599,
+                       "sha256":  "0f118ddf341781e7785e1567e5bf7792867d12ce525b33e0bb656d74ae8003c4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-033.zip"
+                   },
+                   {
+                       "surah":  34,
+                       "file_name":  "khalil-al-husary-034.zip",
+                       "size_bytes":  11786839,
+                       "sha256":  "ea76091cb1d6824f1a7485409219480a95f2aaa2fba8b1f99194bbc3731004da",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-034.zip"
+                   },
+                   {
+                       "surah":  35,
+                       "file_name":  "khalil-al-husary-035.zip",
+                       "size_bytes":  11368348,
+                       "sha256":  "bdd58c34afd0a0936f944f47bf70ad23564e384efb8856d607a635b28ea0c888",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-035.zip"
+                   },
+                   {
+                       "surah":  36,
+                       "file_name":  "khalil-al-husary-036.zip",
+                       "size_bytes":  11448955,
+                       "sha256":  "df54a7c704863d80ce1e8fb856f5da395aaf221409ce343f9e320eecf7759b09",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-036.zip"
+                   },
+                   {
+                       "surah":  37,
+                       "file_name":  "khalil-al-husary-037.zip",
+                       "size_bytes":  16578118,
+                       "sha256":  "55405c2575559aeb09a21b809b64e87698173a6aaff80b67e4e85ca50cae5f1d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-037.zip"
+                   },
+                   {
+                       "surah":  38,
+                       "file_name":  "khalil-al-husary-038.zip",
+                       "size_bytes":  12142077,
+                       "sha256":  "b3c27c3c0da6000f8dba1830207ade55ac3d588c04f486802cda0661b3abfe55",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-038.zip"
+                   },
+                   {
+                       "surah":  39,
+                       "file_name":  "khalil-al-husary-039.zip",
+                       "size_bytes":  18563120,
+                       "sha256":  "c2469ba867f7f288fb742bf66e008098e7b6ce37de04cc263cf95ed8f02acf35",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-039.zip"
+                   },
+                   {
+                       "surah":  40,
+                       "file_name":  "khalil-al-husary-040.zip",
+                       "size_bytes":  18761822,
+                       "sha256":  "3e18fed118c7b743119edaab63befddadb28ae84f4001fae09302489f049a4fb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-040.zip"
+                   },
+                   {
+                       "surah":  41,
+                       "file_name":  "khalil-al-husary-041.zip",
+                       "size_bytes":  11891108,
+                       "sha256":  "d077d28445e2f1bbfa160f146315310993b9e05d7f9f9078f6efe149bdb8542e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-041.zip"
+                   },
+                   {
+                       "surah":  42,
+                       "file_name":  "khalil-al-husary-042.zip",
+                       "size_bytes":  13689152,
+                       "sha256":  "6fe245caa871c2084155013f3be7e4b3a0ccb29ec96b314f884da52eb2467ed2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-042.zip"
+                   },
+                   {
+                       "surah":  43,
+                       "file_name":  "khalil-al-husary-043.zip",
+                       "size_bytes":  14994367,
+                       "sha256":  "1e5704815935d38311bb66ea13a43bf74972278921491f00f1da8b13b689e1f0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-043.zip"
+                   },
+                   {
+                       "surah":  44,
+                       "file_name":  "khalil-al-husary-044.zip",
+                       "size_bytes":  6677797,
+                       "sha256":  "0c01d8a8c0e844a8b222ec6465e02cb22d37ed268719b3a288e288eecbd0833b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-044.zip"
+                   },
+                   {
+                       "surah":  45,
+                       "file_name":  "khalil-al-husary-045.zip",
+                       "size_bytes":  8504744,
+                       "sha256":  "ebf59e16080915730fc34da541eda9de1ca5e22734b60c47abe119f4aa3ffeb0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-045.zip"
+                   },
+                   {
+                       "surah":  46,
+                       "file_name":  "khalil-al-husary-046.zip",
+                       "size_bytes":  9197423,
+                       "sha256":  "8c2f3dfd2ea06791ad6768c41b06c093cf5ebb49cab409c62912396305ca24c9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-046.zip"
+                   },
+                   {
+                       "surah":  47,
+                       "file_name":  "khalil-al-husary-047.zip",
+                       "size_bytes":  8663452,
+                       "sha256":  "8c1658ff0b4f5485303305b6f2afd41c3a8782158ba1762499c4c7514a6fea5a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-047.zip"
+                   },
+                   {
+                       "surah":  48,
+                       "file_name":  "khalil-al-husary-048.zip",
+                       "size_bytes":  8140069,
+                       "sha256":  "53afed01da0313c0d3686b6419a9ba4752cb01522c8a50cfd6c1229e33368835",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-048.zip"
+                   },
+                   {
+                       "surah":  49,
+                       "file_name":  "khalil-al-husary-049.zip",
+                       "size_bytes":  6131656,
+                       "sha256":  "dc0875e18d7bc66c43449c7d0858fee38cd7f3c131e71393cec103f54534f3b3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-049.zip"
+                   },
+                   {
+                       "surah":  50,
+                       "file_name":  "khalil-al-husary-050.zip",
+                       "size_bytes":  6250689,
+                       "sha256":  "52df14d6be110da74fc0fc413f31151c1b6d0dd15347851096cf0bd5848b1583",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-050.zip"
+                   },
+                   {
+                       "surah":  51,
+                       "file_name":  "khalil-al-husary-051.zip",
+                       "size_bytes":  5485289,
+                       "sha256":  "2d1821a9fa44ab27143281aa685590b6a92d3f8f27dad23371a4ab4f89e7f05a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-051.zip"
+                   },
+                   {
+                       "surah":  52,
+                       "file_name":  "khalil-al-husary-052.zip",
+                       "size_bytes":  4830404,
+                       "sha256":  "92527c083743ea107b77a5f264068f7161a3616cbd45d4b7fa0a7e816ea73d28",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-052.zip"
+                   },
+                   {
+                       "surah":  53,
+                       "file_name":  "khalil-al-husary-053.zip",
+                       "size_bytes":  5457462,
+                       "sha256":  "8875cef4c1f7b2719f8d55f06a911deca7fd60eb4d9eb609964bddffba0d066e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-053.zip"
+                   },
+                   {
+                       "surah":  54,
+                       "file_name":  "khalil-al-husary-054.zip",
+                       "size_bytes":  5831969,
+                       "sha256":  "ee8f169ebf95f9edf8349679befbc34d9835fe387c1bcb1d6481d6efa584a2c9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-054.zip"
+                   },
+                   {
+                       "surah":  55,
+                       "file_name":  "khalil-al-husary-055.zip",
+                       "size_bytes":  8228031,
+                       "sha256":  "73415681ad9b81c06c9db924c40c9245b528f80b0a5e85e9edd14ea36423d4c7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-055.zip"
+                   },
+                   {
+                       "surah":  56,
+                       "file_name":  "khalil-al-husary-056.zip",
+                       "size_bytes":  7967442,
+                       "sha256":  "f0eb76116dd779232b4f17b7b59387ee428842aea191aaf9b2ed3c5cfd843d49",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-056.zip"
+                   },
+                   {
+                       "surah":  57,
+                       "file_name":  "khalil-al-husary-057.zip",
+                       "size_bytes":  8813304,
+                       "sha256":  "84e762f6eb75d7b590b3eb7ad4d0f8492c40def54a001416474e2933a1ed3112",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-057.zip"
+                   },
+                   {
+                       "surah":  58,
+                       "file_name":  "khalil-al-husary-058.zip",
+                       "size_bytes":  7913874,
+                       "sha256":  "3d9b3a2d543285352ff854e343c6c72c8933664c83d50060c77d421df38ed071",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-058.zip"
+                   },
+                   {
+                       "surah":  59,
+                       "file_name":  "khalil-al-husary-059.zip",
+                       "size_bytes":  6650382,
+                       "sha256":  "3e23efcfde5c7cc40e96a86f25e64c6f401fddc297d94dad2ff1d29b46d03a61",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-059.zip"
+                   },
+                   {
+                       "surah":  60,
+                       "file_name":  "khalil-al-husary-060.zip",
+                       "size_bytes":  4775731,
+                       "sha256":  "92948e865e10cbeac0e5a165e6417145129755ae582fcc382fd44317c8f432da",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-060.zip"
+                   },
+                   {
+                       "surah":  61,
+                       "file_name":  "khalil-al-husary-061.zip",
+                       "size_bytes":  3291840,
+                       "sha256":  "541187e8101c73a983869897736cbc108d85b582a64521dbafaca3d250f5d43d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-061.zip"
+                   },
+                   {
+                       "surah":  62,
+                       "file_name":  "khalil-al-husary-062.zip",
+                       "size_bytes":  2576933,
+                       "sha256":  "fe76f09fec12b4a731d6ed2bc716aadf12797dbb31b1fbdaf2a74d64dcf7beb5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-062.zip"
+                   },
+                   {
+                       "surah":  63,
+                       "file_name":  "khalil-al-husary-063.zip",
+                       "size_bytes":  3043244,
+                       "sha256":  "70f3bf59a92af5c9fb57edb6d1f52321da8fe883ce1c02af9d24dfe3de6a49d9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-063.zip"
+                   },
+                   {
+                       "surah":  64,
+                       "file_name":  "khalil-al-husary-064.zip",
+                       "size_bytes":  3983643,
+                       "sha256":  "707276c6ea1b8dc5103e71dd7317729e03347941b1d50d017a2346be32d40bc0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-064.zip"
+                   },
+                   {
+                       "surah":  65,
+                       "file_name":  "khalil-al-husary-065.zip",
+                       "size_bytes":  4277136,
+                       "sha256":  "6686119a3d4c67df7d8f2766a1595c8a3e3f0641421300e664116ca892cc3517",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-065.zip"
+                   },
+                   {
+                       "surah":  66,
+                       "file_name":  "khalil-al-husary-066.zip",
+                       "size_bytes":  4565159,
+                       "sha256":  "f95285e3e5362e4ee40d436b48b2923e4463d1f38d110d09e2db003adcb05504",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-066.zip"
+                   },
+                   {
+                       "surah":  67,
+                       "file_name":  "khalil-al-husary-067.zip",
+                       "size_bytes":  5312029,
+                       "sha256":  "2c0b7ed5e6c80c11e04e2e73ee520fc5107cd898cd671cecfb4f89b9d9450a40",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-067.zip"
+                   },
+                   {
+                       "surah":  68,
+                       "file_name":  "khalil-al-husary-068.zip",
+                       "size_bytes":  5401531,
+                       "sha256":  "38908dd31a13b657625863cfc92f52d867d8d6574b139b696e240dd026da1d4b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-068.zip"
+                   },
+                   {
+                       "surah":  69,
+                       "file_name":  "khalil-al-husary-069.zip",
+                       "size_bytes":  3789212,
+                       "sha256":  "5ea4db67f19a03b854de094210c2b77fc08d3a7a980fed7dd7b1c6b3cfa5baea",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-069.zip"
+                   },
+                   {
+                       "surah":  70,
+                       "file_name":  "khalil-al-husary-070.zip",
+                       "size_bytes":  3447337,
+                       "sha256":  "565813b589b3c9c4d09cfa66af94007b682e3fdb1aae4ec14d951494e4aa1033",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-070.zip"
+                   },
+                   {
+                       "surah":  71,
+                       "file_name":  "khalil-al-husary-071.zip",
+                       "size_bytes":  3298637,
+                       "sha256":  "1cb4127a1a32ef44e9a940b66ea87eca12e25fa253d5aa54f446025363d8c968",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-071.zip"
+                   },
+                   {
+                       "surah":  72,
+                       "file_name":  "khalil-al-husary-072.zip",
+                       "size_bytes":  4057976,
+                       "sha256":  "2adcdaa7646535e37990d039232c2edc157cdd1542141dbec64a83ba28d8a950",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-072.zip"
+                   },
+                   {
+                       "surah":  73,
+                       "file_name":  "khalil-al-husary-073.zip",
+                       "size_bytes":  2994383,
+                       "sha256":  "2a37af176acc4a85a7fa4f39d4db15210014f6614290489eb08e42102b7b5f86",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-073.zip"
+                   },
+                   {
+                       "surah":  74,
+                       "file_name":  "khalil-al-husary-074.zip",
+                       "size_bytes":  3513923,
+                       "sha256":  "295b48127c43e65886e171d2302782f1d5ce133c2c79dd647acc107a61fb64ea",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-074.zip"
+                   },
+                   {
+                       "surah":  75,
+                       "file_name":  "khalil-al-husary-075.zip",
+                       "size_bytes":  2391004,
+                       "sha256":  "9526fdf7a51c89f9b6abe9a81c93449920e6f71317c2d7998e3041040f17dda9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-075.zip"
+                   },
+                   {
+                       "surah":  76,
+                       "file_name":  "khalil-al-husary-076.zip",
+                       "size_bytes":  4133722,
+                       "sha256":  "ad0cd6e2655dcbdb1f3c1071891b81c80110b0db429416677026a4c6d9d67c7f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-076.zip"
+                   },
+                   {
+                       "surah":  77,
+                       "file_name":  "khalil-al-husary-077.zip",
+                       "size_bytes":  3535077,
+                       "sha256":  "7542720e073d79996bcb45ff3d342aeb538b7d36bf9b45a288ab96259e33c446",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-077.zip"
+                   },
+                   {
+                       "surah":  78,
+                       "file_name":  "khalil-al-husary-078.zip",
+                       "size_bytes":  3172524,
+                       "sha256":  "49fdeab8a09ffeaa3791998e089b64406b29cad1c3de82f3b3f2b211a65f6e2f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-078.zip"
+                   },
+                   {
+                       "surah":  79,
+                       "file_name":  "khalil-al-husary-079.zip",
+                       "size_bytes":  3165137,
+                       "sha256":  "334b432011162e052dfec873e02ea1a243ce6d2e6073dc459fb2e4b6d964d29e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-079.zip"
+                   },
+                   {
+                       "surah":  80,
+                       "file_name":  "khalil-al-husary-080.zip",
+                       "size_bytes":  2217340,
+                       "sha256":  "5153e0e2d9a19b8bb7bd032d4884f5c4477844663beec10fba53c6f84303569c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-080.zip"
+                   },
+                   {
+                       "surah":  81,
+                       "file_name":  "khalil-al-husary-081.zip",
+                       "size_bytes":  1679744,
+                       "sha256":  "07a44ad6fb3fb79f41a771b34a553329b05447e99658f106e2e5234157405ef6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-081.zip"
+                   },
+                   {
+                       "surah":  82,
+                       "file_name":  "khalil-al-husary-082.zip",
+                       "size_bytes":  1379886,
+                       "sha256":  "b50486dd711b0c0d3684fad7ff1b2aecf8009b8ed134f6fc378f456b38df8769",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-082.zip"
+                   },
+                   {
+                       "surah":  83,
+                       "file_name":  "khalil-al-husary-083.zip",
+                       "size_bytes":  3199723,
+                       "sha256":  "06e86319bd76c0e83ede10b1fd891d6aba27ba4f73315690b570acae3d296505",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-083.zip"
+                   },
+                   {
+                       "surah":  84,
+                       "file_name":  "khalil-al-husary-084.zip",
+                       "size_bytes":  1796387,
+                       "sha256":  "bdd2d2227995e458b45030eca247e00c9885da3059f92e972cf7b0c599540094",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-084.zip"
+                   },
+                   {
+                       "surah":  85,
+                       "file_name":  "khalil-al-husary-085.zip",
+                       "size_bytes":  1844382,
+                       "sha256":  "5072297a8f2910795ad476a1d8d71ec64a8fa6d77bfa390e87add99fcfe4a23c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-085.zip"
+                   },
+                   {
+                       "surah":  86,
+                       "file_name":  "khalil-al-husary-086.zip",
+                       "size_bytes":  1021438,
+                       "sha256":  "8831f706f0ae8b6a67a4f1c9ffdf6926d8b4b561646b334fe065540350cafa77",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-086.zip"
+                   },
+                   {
+                       "surah":  87,
+                       "file_name":  "khalil-al-husary-087.zip",
+                       "size_bytes":  1216836,
+                       "sha256":  "532f56ff039311367ea38624897fcec9234d06ed1d417f548139d78a2c2653a2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-087.zip"
+                   },
+                   {
+                       "surah":  88,
+                       "file_name":  "khalil-al-husary-088.zip",
+                       "size_bytes":  1695938,
+                       "sha256":  "905a38c3c5be110e967595cb743ffe7b19c344527276bdc7acdd26112c26e26e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-088.zip"
+                   },
+                   {
+                       "surah":  89,
+                       "file_name":  "khalil-al-husary-089.zip",
+                       "size_bytes":  2534272,
+                       "sha256":  "e2edab8ce7f1215df7d122d1c4173b7d27e5dc7e1bbe50118f15ba0af9c516ac",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-089.zip"
+                   },
+                   {
+                       "surah":  90,
+                       "file_name":  "khalil-al-husary-090.zip",
+                       "size_bytes":  1395230,
+                       "sha256":  "f44f78f9c6317f99523cafed8f6b5fcf4b085b670769693c808d501bb6b2df70",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-090.zip"
+                   },
+                   {
+                       "surah":  91,
+                       "file_name":  "khalil-al-husary-091.zip",
+                       "size_bytes":  943487,
+                       "sha256":  "942f15c1f41b47ddd6bdd61faced18036eaba0e2fb88b2de51ce868076127940",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-091.zip"
+                   },
+                   {
+                       "surah":  92,
+                       "file_name":  "khalil-al-husary-092.zip",
+                       "size_bytes":  1257170,
+                       "sha256":  "366aacf0cee26c7008dcf59bc07f589775641bc410d935def921c41fec41b454",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-092.zip"
+                   },
+                   {
+                       "surah":  93,
+                       "file_name":  "khalil-al-husary-093.zip",
+                       "size_bytes":  670141,
+                       "sha256":  "71cfd525a8aa8c58df0e197c1827cfaf9e0331396b74acee9c96259d541b84a0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-093.zip"
+                   },
+                   {
+                       "surah":  94,
+                       "file_name":  "khalil-al-husary-094.zip",
+                       "size_bytes":  417146,
+                       "sha256":  "c026fa75e140283504333fc97e9fe582c806cbcf37eae4bb1013074b72767e5b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-094.zip"
+                   },
+                   {
+                       "surah":  95,
+                       "file_name":  "khalil-al-husary-095.zip",
+                       "size_bytes":  591684,
+                       "sha256":  "db6f0df903609018d9390fa869aff7f1e4b99c4ee45e2525eb7e6fb82c07d099",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-095.zip"
+                   },
+                   {
+                       "surah":  96,
+                       "file_name":  "khalil-al-husary-096.zip",
+                       "size_bytes":  1169199,
+                       "sha256":  "3a86f57afd0ea9bae9efeaf65d540205c67a266555c43e96a748a444b099d807",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-096.zip"
+                   },
+                   {
+                       "surah":  97,
+                       "file_name":  "khalil-al-husary-097.zip",
+                       "size_bytes":  450299,
+                       "sha256":  "1268b5ac3aff3d3ef1117518c0997f212995b36305e6ceacfad9a8acd9ce2c5d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-097.zip"
+                   },
+                   {
+                       "surah":  98,
+                       "file_name":  "khalil-al-husary-098.zip",
+                       "size_bytes":  1405352,
+                       "sha256":  "00e9d8530a0ae0366e7408463105bde728b725cb2e4d7dfc5ae8b8c9cb8bc9f5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-098.zip"
+                   },
+                   {
+                       "surah":  99,
+                       "file_name":  "khalil-al-husary-099.zip",
+                       "size_bytes":  621559,
+                       "sha256":  "58ffd51c58911f72df6f90c1cb2132ae3fe7fa975391b9f0209090780e0d21fd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-099.zip"
+                   },
+                   {
+                       "surah":  100,
+                       "file_name":  "khalil-al-husary-100.zip",
+                       "size_bytes":  669722,
+                       "sha256":  "595f312e022a986cb95e6c2b8e5440fac3e85a217ffd66a9496ebdac77be87fd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-100.zip"
+                   },
+                   {
+                       "surah":  101,
+                       "file_name":  "khalil-al-husary-101.zip",
+                       "size_bytes":  638152,
+                       "sha256":  "0bccbb353fe32dd1a300f5a603879d9174368f272f468ce8346c2ac2f92e6fa8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-101.zip"
+                   },
+                   {
+                       "surah":  102,
+                       "file_name":  "khalil-al-husary-102.zip",
+                       "size_bytes":  513922,
+                       "sha256":  "7b7182dd78c77bbb8a520de5e93bfb6cddb0f549a524002e1f2b1baf589ad6d1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-102.zip"
+                   },
+                   {
+                       "surah":  103,
+                       "file_name":  "khalil-al-husary-103.zip",
+                       "size_bytes":  238582,
+                       "sha256":  "5cc0223dbbe2ec5c7dbaeaaf4a830df85475311a2a2d66f4ad413ec5a2765572",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-103.zip"
+                   },
+                   {
+                       "surah":  104,
+                       "file_name":  "khalil-al-husary-104.zip",
+                       "size_bytes":  547871,
+                       "sha256":  "eee9723a17f7089d6813880537c358bb80bf4f9d79ae126ae7fbcfb068b619b5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-104.zip"
+                   },
+                   {
+                       "surah":  105,
+                       "file_name":  "khalil-al-husary-105.zip",
+                       "size_bytes":  375897,
+                       "sha256":  "0c1ae31716654d1a9b49ec6697e7e30e27e4b3022314e9405f74ab0d7d7d0886",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-105.zip"
+                   },
+                   {
+                       "surah":  106,
+                       "file_name":  "khalil-al-husary-106.zip",
+                       "size_bytes":  324797,
+                       "sha256":  "1687d25a052da230d9d4830095dc4574023863b3fb55d2bec19bcaf7cce6018f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-106.zip"
+                   },
+                   {
+                       "surah":  107,
+                       "file_name":  "khalil-al-husary-107.zip",
+                       "size_bytes":  457389,
+                       "sha256":  "8a827601d84daed9dc9f123e497f978c5c05952e8bf009a18c977fceaa033cae",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-107.zip"
+                   },
+                   {
+                       "surah":  108,
+                       "file_name":  "khalil-al-husary-108.zip",
+                       "size_bytes":  183197,
+                       "sha256":  "217740e87bbf6bd4de0b4dd2f3e3feb8fe448f8b08fada390d36f0280a7cd5cf",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-108.zip"
+                   },
+                   {
+                       "surah":  109,
+                       "file_name":  "khalil-al-husary-109.zip",
+                       "size_bytes":  437855,
+                       "sha256":  "da5109888e62fcd3da09212e2a90e712373fc46f3f5355f053143de151469959",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-109.zip"
+                   },
+                   {
+                       "surah":  110,
+                       "file_name":  "khalil-al-husary-110.zip",
+                       "size_bytes":  308396,
+                       "sha256":  "d6b271eda3f091e6836ec172bdcc55ca4c2c27089335dd3205945500fc7427fa",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-110.zip"
+                   },
+                   {
+                       "surah":  111,
+                       "file_name":  "khalil-al-husary-111.zip",
+                       "size_bytes":  349759,
+                       "sha256":  "9d30c1cdea081a1c45e5fbb0190af1e6d81f899555e2a116035e584928466d24",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-111.zip"
+                   },
+                   {
+                       "surah":  112,
+                       "file_name":  "khalil-al-husary-112.zip",
+                       "size_bytes":  203156,
+                       "sha256":  "8763a5a63ee9de72cf94c9cf0acf5afc51cde10f04c841afaed8c0ffb40b7902",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-112.zip"
+                   },
+                   {
+                       "surah":  113,
+                       "file_name":  "khalil-al-husary-113.zip",
+                       "size_bytes":  295837,
+                       "sha256":  "8e772aa8cac6bfc3e5c7eb7ab998a8b7395643d467994003616dcc71971d7ec2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-113.zip"
+                   },
+                   {
+                       "surah":  114,
+                       "file_name":  "khalil-al-husary-114.zip",
+                       "size_bytes":  373484,
+                       "sha256":  "4cbe7ef748f00a04c8cee54292a7887b92f853043ba7a2c32f9b4133a7c795bf",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-husary-v1/khalil-al-husary-114.zip"
+                   }
+               ]
+}

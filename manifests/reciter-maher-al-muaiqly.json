@@ -1,0 +1,813 @@
+﻿{
+    "id":  "maher-al-muaiqly",
+    "title_en":  "Sheikh Maher Al-Muaiqly",
+    "title_ar":  "الشيخ ماهر المعيقلي",
+    "title_ur":  "شیخ ماہر المعیقلی",
+    "type":  "ayah_by_ayah",
+    "full_pack":  {
+                      "file_name":  "maher-al-muaiqly-full.zip",
+                      "size_bytes":  614339401,
+                      "sha256":  "bc534d72da5941d7297e58ae27c7e53cb0f1a2b0b8765d24f1f4d322e4dccf54",
+                      "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-full.zip"
+                  },
+    "surahs":  [
+                   {
+                       "surah":  1,
+                       "file_name":  "maher-al-muaiqly-001.zip",
+                       "size_bytes":  239801,
+                       "sha256":  "caefcdd6b77064d3f629bcdc501c0ca1154a3fb3dddcca3c3ebb4ac267f79f8f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-001.zip"
+                   },
+                   {
+                       "surah":  2,
+                       "file_name":  "maher-al-muaiqly-002.zip",
+                       "size_bytes":  48337088,
+                       "sha256":  "eab09300c1ce18e84260e1b6c4f7d9e7268a07b29482562153594d9dc672ccf0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-002.zip"
+                   },
+                   {
+                       "surah":  3,
+                       "file_name":  "maher-al-muaiqly-003.zip",
+                       "size_bytes":  27249100,
+                       "sha256":  "6fe4a5352610c5b12543d0adeb77a329a68bd7e5c8f43d6fcba8f052af8fba76",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-003.zip"
+                   },
+                   {
+                       "surah":  4,
+                       "file_name":  "maher-al-muaiqly-004.zip",
+                       "size_bytes":  29596104,
+                       "sha256":  "2829d27c855f1fa8195840f0de02914cdcbe42fc1c92a5221ebf2ce07c888ee6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-004.zip"
+                   },
+                   {
+                       "surah":  5,
+                       "file_name":  "maher-al-muaiqly-005.zip",
+                       "size_bytes":  22673213,
+                       "sha256":  "f5e396de543b77504381019934f25152f8d3acc4a1380ee897f14badb0b3640e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-005.zip"
+                   },
+                   {
+                       "surah":  6,
+                       "file_name":  "maher-al-muaiqly-006.zip",
+                       "size_bytes":  22381176,
+                       "sha256":  "84dfb2ff777eb136cd2e3885967bcbe61e9e9f16a8ff7892a231f948d9273d10",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-006.zip"
+                   },
+                   {
+                       "surah":  7,
+                       "file_name":  "maher-al-muaiqly-007.zip",
+                       "size_bytes":  27510983,
+                       "sha256":  "b980840e1ed717a2d46a3dfea66ddca000d93efcaa979ed059e77802aaf4bd3f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-007.zip"
+                   },
+                   {
+                       "surah":  8,
+                       "file_name":  "maher-al-muaiqly-008.zip",
+                       "size_bytes":  10245190,
+                       "sha256":  "7db41df00b52a155f07133999ab3e1a72e280b836354bbd598ba992345028ea4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-008.zip"
+                   },
+                   {
+                       "surah":  9,
+                       "file_name":  "maher-al-muaiqly-009.zip",
+                       "size_bytes":  22208961,
+                       "sha256":  "ff5e65d78a37fe44168755d9fca32f083695d0f65b90295cbd183e4db56c6181",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-009.zip"
+                   },
+                   {
+                       "surah":  10,
+                       "file_name":  "maher-al-muaiqly-010.zip",
+                       "size_bytes":  15433865,
+                       "sha256":  "c09d0e418eda04a5c688ff6d8e51f7f5c96dc517e1c2e9deed97af782f9d8b5d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-010.zip"
+                   },
+                   {
+                       "surah":  11,
+                       "file_name":  "maher-al-muaiqly-011.zip",
+                       "size_bytes":  15545358,
+                       "sha256":  "8c766886e0a11d721a811346e960d4d62ad0cd69e927b4c38ce59e2df11032f0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-011.zip"
+                   },
+                   {
+                       "surah":  12,
+                       "file_name":  "maher-al-muaiqly-012.zip",
+                       "size_bytes":  14875985,
+                       "sha256":  "69e484d81bec587a1746bec8cd3134dc353a250562c2189cf06637227aa5fdef",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-012.zip"
+                   },
+                   {
+                       "surah":  13,
+                       "file_name":  "maher-al-muaiqly-013.zip",
+                       "size_bytes":  7022074,
+                       "sha256":  "31f905ca6b27c7d4ee5798fc11bd7282b9a90749e957b5704596de4a36742080",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-013.zip"
+                   },
+                   {
+                       "surah":  14,
+                       "file_name":  "maher-al-muaiqly-014.zip",
+                       "size_bytes":  6610757,
+                       "sha256":  "3c2542d0bd916d62addc5c489c0efc5b31511a1e78ab9fd620befd45ad8b5d64",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-014.zip"
+                   },
+                   {
+                       "surah":  15,
+                       "file_name":  "maher-al-muaiqly-015.zip",
+                       "size_bytes":  5132829,
+                       "sha256":  "eb8b854f60fc87615703ab0eae7bdcce38b808ad9141e2cf4f06f4c9519e097c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-015.zip"
+                   },
+                   {
+                       "surah":  16,
+                       "file_name":  "maher-al-muaiqly-016.zip",
+                       "size_bytes":  14846491,
+                       "sha256":  "e37bf23867c697e1b3591aa31239674fd59d32d14d924b86ee3fe4cf01f856f5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-016.zip"
+                   },
+                   {
+                       "surah":  17,
+                       "file_name":  "maher-al-muaiqly-017.zip",
+                       "size_bytes":  11688764,
+                       "sha256":  "02b7e6a5d391422d974264a1b8b5ed55248309f686c668a2e137c5daae7a99b4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-017.zip"
+                   },
+                   {
+                       "surah":  18,
+                       "file_name":  "maher-al-muaiqly-018.zip",
+                       "size_bytes":  11655014,
+                       "sha256":  "8455ca188ffc6cbffb6da0701f4fc0e5799d592380827bb4dafd7b92b31712cd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-018.zip"
+                   },
+                   {
+                       "surah":  19,
+                       "file_name":  "maher-al-muaiqly-019.zip",
+                       "size_bytes":  7335467,
+                       "sha256":  "43da4c51cef27b19eb6870cbceeaa4937d600ef08644723b028784b6dac18438",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-019.zip"
+                   },
+                   {
+                       "surah":  20,
+                       "file_name":  "maher-al-muaiqly-020.zip",
+                       "size_bytes":  9871644,
+                       "sha256":  "03b630c50a36a86aa7a7a2014056465efefe81e60bd6c552ee034394f59a085d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-020.zip"
+                   },
+                   {
+                       "surah":  21,
+                       "file_name":  "maher-al-muaiqly-021.zip",
+                       "size_bytes":  8330872,
+                       "sha256":  "7858043ba19b8f6f7c51ab63cbdb44449c87d9b48e39110cd691ca89e0d23641",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-021.zip"
+                   },
+                   {
+                       "surah":  22,
+                       "file_name":  "maher-al-muaiqly-022.zip",
+                       "size_bytes":  10136817,
+                       "sha256":  "055b6d3b159857628150b83ebf47ca00d652d7e1032d9e73113a3c8149e9c700",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-022.zip"
+                   },
+                   {
+                       "surah":  23,
+                       "file_name":  "maher-al-muaiqly-023.zip",
+                       "size_bytes":  8402330,
+                       "sha256":  "ce65c99c5688515d58ca1cec201de20c51af1c2362e59a4933f191f6161f76d5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-023.zip"
+                   },
+                   {
+                       "surah":  24,
+                       "file_name":  "maher-al-muaiqly-024.zip",
+                       "size_bytes":  12479493,
+                       "sha256":  "fbc46ca328088e6500be33edf10fd68a5f0ebe188bea26d721597e07c5c92976",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-024.zip"
+                   },
+                   {
+                       "surah":  25,
+                       "file_name":  "maher-al-muaiqly-025.zip",
+                       "size_bytes":  6863587,
+                       "sha256":  "e917c4427e43da9fcfd37fee044b0a66ac6a94807ed21dd3b230991636f451c5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-025.zip"
+                   },
+                   {
+                       "surah":  26,
+                       "file_name":  "maher-al-muaiqly-026.zip",
+                       "size_bytes":  10197477,
+                       "sha256":  "c31289e7addb5a5e80bca6b7818ff98fbec68a2d1122f511c1b9ea7a20e465d4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-026.zip"
+                   },
+                   {
+                       "surah":  27,
+                       "file_name":  "maher-al-muaiqly-027.zip",
+                       "size_bytes":  8484120,
+                       "sha256":  "4edcd47b5cd3a98e44a8fe6d8b6ab16181dda1c8113f554a0525348801c563bd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-027.zip"
+                   },
+                   {
+                       "surah":  28,
+                       "file_name":  "maher-al-muaiqly-028.zip",
+                       "size_bytes":  10832316,
+                       "sha256":  "2dfb20a73d1f9f609e7a8d56bac854a9af6eb0e5c9ded6510ae404fb348512ed",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-028.zip"
+                   },
+                   {
+                       "surah":  29,
+                       "file_name":  "maher-al-muaiqly-029.zip",
+                       "size_bytes":  7878198,
+                       "sha256":  "c1d7d58f84c40c5e90e1688ce65b33516b10691847b56d3cfa8d55558429c1c4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-029.zip"
+                   },
+                   {
+                       "surah":  30,
+                       "file_name":  "maher-al-muaiqly-030.zip",
+                       "size_bytes":  6324142,
+                       "sha256":  "0977f049aeb505837284bfb6ca22d4eac5575e7e2c0012e71e960e00b22d0382",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-030.zip"
+                   },
+                   {
+                       "surah":  31,
+                       "file_name":  "maher-al-muaiqly-031.zip",
+                       "size_bytes":  3967518,
+                       "sha256":  "26905225eae192df786a3f0886dc5b910e2c29101ef72edd0bb6572b14ce10a0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-031.zip"
+                   },
+                   {
+                       "surah":  32,
+                       "file_name":  "maher-al-muaiqly-032.zip",
+                       "size_bytes":  3156608,
+                       "sha256":  "9aa622669ba935af4ffc25b728eed30f4f3bb448ec3c2a460bf79485dc62c790",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-032.zip"
+                   },
+                   {
+                       "surah":  33,
+                       "file_name":  "maher-al-muaiqly-033.zip",
+                       "size_bytes":  9394343,
+                       "sha256":  "57b856585e3928c9203ca569d0a3d84f9edeff49f2caf0e6bae5e6bead7b1e6d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-033.zip"
+                   },
+                   {
+                       "surah":  34,
+                       "file_name":  "maher-al-muaiqly-034.zip",
+                       "size_bytes":  6947027,
+                       "sha256":  "95ec916b92efc2c333f4af1ea3aa2279e9c8eb3ba4794d8852baec4823925413",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-034.zip"
+                   },
+                   {
+                       "surah":  35,
+                       "file_name":  "maher-al-muaiqly-035.zip",
+                       "size_bytes":  6704138,
+                       "sha256":  "f37016726aeaa6a0dc145cd2ed7e8553311be87a88a5a6513dea912abcfed721",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-035.zip"
+                   },
+                   {
+                       "surah":  36,
+                       "file_name":  "maher-al-muaiqly-036.zip",
+                       "size_bytes":  5354282,
+                       "sha256":  "e436b66e34e5139b3bc59ba092680bad96a09ea8d73d56cab7153e79ca086162",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-036.zip"
+                   },
+                   {
+                       "surah":  37,
+                       "file_name":  "maher-al-muaiqly-037.zip",
+                       "size_bytes":  7415333,
+                       "sha256":  "6f541969c243bd18afb5fcaf2f6aa7abe99951758c806d9631ef7b258299fc95",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-037.zip"
+                   },
+                   {
+                       "surah":  38,
+                       "file_name":  "maher-al-muaiqly-038.zip",
+                       "size_bytes":  5253618,
+                       "sha256":  "adb6466e962dfc69e90e5aa7e2142538125646f975e0d1be958c003b59402807",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-038.zip"
+                   },
+                   {
+                       "surah":  39,
+                       "file_name":  "maher-al-muaiqly-039.zip",
+                       "size_bytes":  8480939,
+                       "sha256":  "eb32152d2465c5c1a167d122ff29504c68d08108de737408e2704d6454dcbd8d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-039.zip"
+                   },
+                   {
+                       "surah":  40,
+                       "file_name":  "maher-al-muaiqly-040.zip",
+                       "size_bytes":  8965115,
+                       "sha256":  "2a17cd42085bee150b040e579522ce8f0e3d26273df2d77911d658aafc610457",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-040.zip"
+                   },
+                   {
+                       "surah":  41,
+                       "file_name":  "maher-al-muaiqly-041.zip",
+                       "size_bytes":  6853804,
+                       "sha256":  "9bf4193c3c9ffdcbd02fa34bba227d6212a5085e3c53758b4e7f33a30c5e91f4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-041.zip"
+                   },
+                   {
+                       "surah":  42,
+                       "file_name":  "maher-al-muaiqly-042.zip",
+                       "size_bytes":  7070482,
+                       "sha256":  "09b2191a28ec3dc2ac4ad4988e6493bc99cb4720936105438dfff2f5631211fc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-042.zip"
+                   },
+                   {
+                       "surah":  43,
+                       "file_name":  "maher-al-muaiqly-043.zip",
+                       "size_bytes":  6735572,
+                       "sha256":  "5ced01cb73235e586e3598857221a61903d0d7c6fccd84a080ba80c6b2303083",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-043.zip"
+                   },
+                   {
+                       "surah":  44,
+                       "file_name":  "maher-al-muaiqly-044.zip",
+                       "size_bytes":  2833573,
+                       "sha256":  "8890f00b7f2aa4a3b2d26c4d8ad56d003a0e0be704b0b806d39fd5e06539a4f7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-044.zip"
+                   },
+                   {
+                       "surah":  45,
+                       "file_name":  "maher-al-muaiqly-045.zip",
+                       "size_bytes":  3916620,
+                       "sha256":  "fa1205938a7deb66fd8efdfa65162219b100502a76e6a8500d8c509dfc6c09e5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-045.zip"
+                   },
+                   {
+                       "surah":  46,
+                       "file_name":  "maher-al-muaiqly-046.zip",
+                       "size_bytes":  4513782,
+                       "sha256":  "3860cfe95792e0a3d0a245c01fc6fd98b1415573f6d76069b83ce3ec3497ba66",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-046.zip"
+                   },
+                   {
+                       "surah":  47,
+                       "file_name":  "maher-al-muaiqly-047.zip",
+                       "size_bytes":  4190091,
+                       "sha256":  "dd09478fde9087f709f47154a6a010d6a2478dba03b93c48b927fa547a1a8dfa",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-047.zip"
+                   },
+                   {
+                       "surah":  48,
+                       "file_name":  "maher-al-muaiqly-048.zip",
+                       "size_bytes":  4292690,
+                       "sha256":  "24ce58459b871fb255d76ace48adae7da58391754b7f033a85dcf8396a270028",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-048.zip"
+                   },
+                   {
+                       "surah":  49,
+                       "file_name":  "maher-al-muaiqly-049.zip",
+                       "size_bytes":  2732800,
+                       "sha256":  "c20cf8c82eef8a24757f3d1214ba760e80501828e5c0370511155e5998d6b6be",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-049.zip"
+                   },
+                   {
+                       "surah":  50,
+                       "file_name":  "maher-al-muaiqly-050.zip",
+                       "size_bytes":  2833658,
+                       "sha256":  "83be3d3833b3f07173034e7359fea3260c9971eb1ca91b3359d09a4601936723",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-050.zip"
+                   },
+                   {
+                       "surah":  51,
+                       "file_name":  "maher-al-muaiqly-051.zip",
+                       "size_bytes":  2842024,
+                       "sha256":  "803b779a79e66d499400c1bee65c10ba0a59cf5584a36fa05ca6a3ff8f2916c2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-051.zip"
+                   },
+                   {
+                       "surah":  52,
+                       "file_name":  "maher-al-muaiqly-052.zip",
+                       "size_bytes":  2374235,
+                       "sha256":  "6602d6e3c785dc9efa018de22daeabb64ef1a196c99a6e8ef81858786ae68cb3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-052.zip"
+                   },
+                   {
+                       "surah":  53,
+                       "file_name":  "maher-al-muaiqly-053.zip",
+                       "size_bytes":  2749590,
+                       "sha256":  "8c9552bd474fd10040f3bf945d09d5dd2fea12edfcc0b6b8d92a07ec5c58b43f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-053.zip"
+                   },
+                   {
+                       "surah":  54,
+                       "file_name":  "maher-al-muaiqly-054.zip",
+                       "size_bytes":  2688960,
+                       "sha256":  "b382c95f6e943e3eb803617e3948ae5cb7c8d16564f00510ee2d15c68649a748",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-054.zip"
+                   },
+                   {
+                       "surah":  55,
+                       "file_name":  "maher-al-muaiqly-055.zip",
+                       "size_bytes":  3426716,
+                       "sha256":  "046a9300f5eeb296adbaef6779f371e4c11fc864e6409fc555cf758d8e93358c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-055.zip"
+                   },
+                   {
+                       "surah":  56,
+                       "file_name":  "maher-al-muaiqly-056.zip",
+                       "size_bytes":  3566801,
+                       "sha256":  "fae7ad1019c7d4eb1d68bbb14cb7d70b3eec2592494ef04c4640234d16e3a2f9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-056.zip"
+                   },
+                   {
+                       "surah":  57,
+                       "file_name":  "maher-al-muaiqly-057.zip",
+                       "size_bytes":  4612056,
+                       "sha256":  "cbfece7200d9fddf93a82b2432ecebf8aa6772f5e233fc93479156da34bc1e67",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-057.zip"
+                   },
+                   {
+                       "surah":  58,
+                       "file_name":  "maher-al-muaiqly-058.zip",
+                       "size_bytes":  3820281,
+                       "sha256":  "225ae66b2983c6c9d025048a24d1d350010fd6b52febfeb18c7a0b8dd789386f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-058.zip"
+                   },
+                   {
+                       "surah":  59,
+                       "file_name":  "maher-al-muaiqly-059.zip",
+                       "size_bytes":  3495031,
+                       "sha256":  "c60d139cfbd5698358873c37f9416a8314b743073e8ce951e99007572670bae6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-059.zip"
+                   },
+                   {
+                       "surah":  60,
+                       "file_name":  "maher-al-muaiqly-060.zip",
+                       "size_bytes":  2671500,
+                       "sha256":  "a98e8087826ab2fd78e0e590a7780479462a20304c3ed1bb1db0b3a1a3cc79c3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-060.zip"
+                   },
+                   {
+                       "surah":  61,
+                       "file_name":  "maher-al-muaiqly-061.zip",
+                       "size_bytes":  1702827,
+                       "sha256":  "f41152a911c12f1bf586e8f896e40151de0d43bfa50f97a505f4ba600a6b2031",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-061.zip"
+                   },
+                   {
+                       "surah":  62,
+                       "file_name":  "maher-al-muaiqly-062.zip",
+                       "size_bytes":  1273855,
+                       "sha256":  "de9973112f1ea3433edd0a73e02a1157ff3600d3911fc619bbe4dac6fd677eff",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-062.zip"
+                   },
+                   {
+                       "surah":  63,
+                       "file_name":  "maher-al-muaiqly-063.zip",
+                       "size_bytes":  1435210,
+                       "sha256":  "0e632685fe1656e088b34bec121ef6bc8aeb415e86bb5ce6879f516bb8526a77",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-063.zip"
+                   },
+                   {
+                       "surah":  64,
+                       "file_name":  "maher-al-muaiqly-064.zip",
+                       "size_bytes":  1926030,
+                       "sha256":  "cb33c3b6b48547b8fce453b7e9b66497d1e715077ee857fb199c50466c2ef210",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-064.zip"
+                   },
+                   {
+                       "surah":  65,
+                       "file_name":  "maher-al-muaiqly-065.zip",
+                       "size_bytes":  2008212,
+                       "sha256":  "dd052b3dd08f7da000468831329e19b6621a6d3f91c532d322ef3312f4b6aa28",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-065.zip"
+                   },
+                   {
+                       "surah":  66,
+                       "file_name":  "maher-al-muaiqly-066.zip",
+                       "size_bytes":  1950943,
+                       "sha256":  "1d4729c69c3f3e3fbd083894b73e99ce3dbc1d968302e1f33cc6f5f2ece7e9ff",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-066.zip"
+                   },
+                   {
+                       "surah":  67,
+                       "file_name":  "maher-al-muaiqly-067.zip",
+                       "size_bytes":  2278331,
+                       "sha256":  "2545ba2d7aba6fb89822ffcfbe281ebfce697c7c6b135cf53d150856e003d946",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-067.zip"
+                   },
+                   {
+                       "surah":  68,
+                       "file_name":  "maher-al-muaiqly-068.zip",
+                       "size_bytes":  2339391,
+                       "sha256":  "98de0d3e26d1cfab04ba39cdcd37e2e8fdc713980be1987453f74315a13d50b1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-068.zip"
+                   },
+                   {
+                       "surah":  69,
+                       "file_name":  "maher-al-muaiqly-069.zip",
+                       "size_bytes":  2112631,
+                       "sha256":  "17fbb2249a41e1a972ed0798cb5586d5b1955952d0da6d483c03df7f9824665c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-069.zip"
+                   },
+                   {
+                       "surah":  70,
+                       "file_name":  "maher-al-muaiqly-070.zip",
+                       "size_bytes":  1756747,
+                       "sha256":  "cf505f9ffef96cccd97aa2199717823c0b5047698effc9f0e76cde0fa8b940e3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-070.zip"
+                   },
+                   {
+                       "surah":  71,
+                       "file_name":  "maher-al-muaiqly-071.zip",
+                       "size_bytes":  1711304,
+                       "sha256":  "a03062e2148e3f4da2d6479e5eb3b7ff5c3e78df2ae9f65e3bd6209a1567e85e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-071.zip"
+                   },
+                   {
+                       "surah":  72,
+                       "file_name":  "maher-al-muaiqly-072.zip",
+                       "size_bytes":  1818722,
+                       "sha256":  "9cfa705fca6b8c7a7cba60a1f309e3d053a107493693152ef82e631828b6bf35",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-072.zip"
+                   },
+                   {
+                       "surah":  73,
+                       "file_name":  "maher-al-muaiqly-073.zip",
+                       "size_bytes":  1371506,
+                       "sha256":  "8fde85d2a59f0b0e36f87ed2e13ca66d9cc1eaafde61d94cfa0dea17cfdb91f4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-073.zip"
+                   },
+                   {
+                       "surah":  74,
+                       "file_name":  "maher-al-muaiqly-074.zip",
+                       "size_bytes":  1720888,
+                       "sha256":  "f0acc6570399f365157e38d78dace30d9cfb8c18a56f34ee0fc5926bca35fde1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-074.zip"
+                   },
+                   {
+                       "surah":  75,
+                       "file_name":  "maher-al-muaiqly-075.zip",
+                       "size_bytes":  1110694,
+                       "sha256":  "1525732fdf4335b152992bf78f8d34b622b427f16dfe56209b7585f84a755277",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-075.zip"
+                   },
+                   {
+                       "surah":  76,
+                       "file_name":  "maher-al-muaiqly-076.zip",
+                       "size_bytes":  1834702,
+                       "sha256":  "47e35c6358d714710b6fe17aa7b6a3ee806098389e220bbda92835d9e7949f8d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-076.zip"
+                   },
+                   {
+                       "surah":  77,
+                       "file_name":  "maher-al-muaiqly-077.zip",
+                       "size_bytes":  1423499,
+                       "sha256":  "e2526aa62cef72d0626143bd38bf9c2cf6d785e82ea9011bc4fb75bf102ad32d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-077.zip"
+                   },
+                   {
+                       "surah":  78,
+                       "file_name":  "maher-al-muaiqly-078.zip",
+                       "size_bytes":  1662907,
+                       "sha256":  "a25b3fb60d31eb1d7084e3125175238fe405a69fc782fac540b60d286ed07def",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-078.zip"
+                   },
+                   {
+                       "surah":  79,
+                       "file_name":  "maher-al-muaiqly-079.zip",
+                       "size_bytes":  1542471,
+                       "sha256":  "f58021e74acc1def6330a1e8ee0db8ff679b2fbd3a17e170ccc6b9f0534892ae",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-079.zip"
+                   },
+                   {
+                       "surah":  80,
+                       "file_name":  "maher-al-muaiqly-080.zip",
+                       "size_bytes":  1190322,
+                       "sha256":  "fcd8dd38ac9b001b8e9bd8cc339f577ca33446083bd5e13fb502f5bc6567ec05",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-080.zip"
+                   },
+                   {
+                       "surah":  81,
+                       "file_name":  "maher-al-muaiqly-081.zip",
+                       "size_bytes":  866563,
+                       "sha256":  "2b1f80fa8e77d7e89cc10418a484ee99643ded02f15793c36b8fc1d048c5eb98",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-081.zip"
+                   },
+                   {
+                       "surah":  82,
+                       "file_name":  "maher-al-muaiqly-082.zip",
+                       "size_bytes":  705687,
+                       "sha256":  "583e85d3238b3cf3e0846b7f601c3205a3643213fb7384a9143338e5cbba21f9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-082.zip"
+                   },
+                   {
+                       "surah":  83,
+                       "file_name":  "maher-al-muaiqly-083.zip",
+                       "size_bytes":  1526679,
+                       "sha256":  "b9b98e38168dcaa548553428e7d5b2d4b2f6b729623816f6c3fd2c114689c790",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-083.zip"
+                   },
+                   {
+                       "surah":  84,
+                       "file_name":  "maher-al-muaiqly-084.zip",
+                       "size_bytes":  920931,
+                       "sha256":  "bb6a1b5c025b2069cba4144f0c9688638c39d5d356362e758714d8c1c21d6009",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-084.zip"
+                   },
+                   {
+                       "surah":  85,
+                       "file_name":  "maher-al-muaiqly-085.zip",
+                       "size_bytes":  903073,
+                       "sha256":  "e3962630885d8a1743851806100714a994e791f4d610876b5ca195e9b91cc0a5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-085.zip"
+                   },
+                   {
+                       "surah":  86,
+                       "file_name":  "maher-al-muaiqly-086.zip",
+                       "size_bytes":  527224,
+                       "sha256":  "8ea4b34d5371ddd1e59c4ad44761a8ecb250d339751fd17d3b2549b6aad8eb3e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-086.zip"
+                   },
+                   {
+                       "surah":  87,
+                       "file_name":  "maher-al-muaiqly-087.zip",
+                       "size_bytes":  582791,
+                       "sha256":  "f739d7444ae89199009bc22b93c21961485cb3a7d107110e34561f6ae518f8f2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-087.zip"
+                   },
+                   {
+                       "surah":  88,
+                       "file_name":  "maher-al-muaiqly-088.zip",
+                       "size_bytes":  768444,
+                       "sha256":  "5ce58095f999284c6d34a2be66c30413715097a43c9ed4ed1ae2476ed6a1a971",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-088.zip"
+                   },
+                   {
+                       "surah":  89,
+                       "file_name":  "maher-al-muaiqly-089.zip",
+                       "size_bytes":  1179127,
+                       "sha256":  "cd0543a90f9c775358110bec18325187ef7b29bf357388b283f0a34b2507fa2e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-089.zip"
+                   },
+                   {
+                       "surah":  90,
+                       "file_name":  "maher-al-muaiqly-090.zip",
+                       "size_bytes":  647277,
+                       "sha256":  "9593d97ac3a4d7a3eaff8698cfc5a7033f61a9bf6fed7201e85b2f2c56aa7bc3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-090.zip"
+                   },
+                   {
+                       "surah":  91,
+                       "file_name":  "maher-al-muaiqly-091.zip",
+                       "size_bytes":  450312,
+                       "sha256":  "8e693774a7abac3ed3d1713c66075b69291dd20a02bbe8578ec120a8716c9548",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-091.zip"
+                   },
+                   {
+                       "surah":  92,
+                       "file_name":  "maher-al-muaiqly-092.zip",
+                       "size_bytes":  604097,
+                       "sha256":  "a81a99bff35cc0c21fbf9030d078fa14723ed9fa355ced87603dc1216716c744",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-092.zip"
+                   },
+                   {
+                       "surah":  93,
+                       "file_name":  "maher-al-muaiqly-093.zip",
+                       "size_bytes":  334351,
+                       "sha256":  "d7ea9e8040e2d5a8b90b1d6eb0281fe6c893e669d1a7bd11aacf7b129b8d7b95",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-093.zip"
+                   },
+                   {
+                       "surah":  94,
+                       "file_name":  "maher-al-muaiqly-094.zip",
+                       "size_bytes":  206136,
+                       "sha256":  "8fa118d71994107d60c733cf2a94b72c8f1321b640c217076db2118810111f12",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-094.zip"
+                   },
+                   {
+                       "surah":  95,
+                       "file_name":  "maher-al-muaiqly-095.zip",
+                       "size_bytes":  271136,
+                       "sha256":  "5e7fccb32d3d3456cf8c829b932550dd958366766dab3d4329043eed68a4cd4b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-095.zip"
+                   },
+                   {
+                       "surah":  96,
+                       "file_name":  "maher-al-muaiqly-096.zip",
+                       "size_bytes":  529294,
+                       "sha256":  "268427bebb04a2277e6857ac82318f968f7925fbf1c40b7ecdc9fffe825c357a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-096.zip"
+                   },
+                   {
+                       "surah":  97,
+                       "file_name":  "maher-al-muaiqly-097.zip",
+                       "size_bytes":  219431,
+                       "sha256":  "b650d23f74f892925aba3725c42ff7441d99673965fb68078c4ab23d7a464a24",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-097.zip"
+                   },
+                   {
+                       "surah":  98,
+                       "file_name":  "maher-al-muaiqly-098.zip",
+                       "size_bytes":  703388,
+                       "sha256":  "fd55bc6940f25a00e8f4819a0ead6d9f9fe485610ea65e1de9fcc55ac60f00f0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-098.zip"
+                   },
+                   {
+                       "surah":  99,
+                       "file_name":  "maher-al-muaiqly-099.zip",
+                       "size_bytes":  301654,
+                       "sha256":  "e992d4e000c843cbd52127f2216ad72c49733118b786164723e91b4959f4a2ad",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-099.zip"
+                   },
+                   {
+                       "surah":  100,
+                       "file_name":  "maher-al-muaiqly-100.zip",
+                       "size_bytes":  336024,
+                       "sha256":  "ce234a768aa278b237220ae09de948049a958bb70e5e32bd0ab6bcd12c8c796f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-100.zip"
+                   },
+                   {
+                       "surah":  101,
+                       "file_name":  "maher-al-muaiqly-101.zip",
+                       "size_bytes":  304047,
+                       "sha256":  "1378208e62538c74aa03e85d049aa5c37f71c77773e5c9e9fb86f330d6642700",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-101.zip"
+                   },
+                   {
+                       "surah":  102,
+                       "file_name":  "maher-al-muaiqly-102.zip",
+                       "size_bytes":  239582,
+                       "sha256":  "99e84dd8476dcd61a9837fb65487caf2242589e33d3f654c3a3724c3da2497a3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-102.zip"
+                   },
+                   {
+                       "surah":  103,
+                       "file_name":  "maher-al-muaiqly-103.zip",
+                       "size_bytes":  166365,
+                       "sha256":  "56728c91633e87fb74ff57f1d13e93687dda9754fe95fef1be72440274a88de9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-103.zip"
+                   },
+                   {
+                       "surah":  104,
+                       "file_name":  "maher-al-muaiqly-104.zip",
+                       "size_bytes":  275832,
+                       "sha256":  "7af375eeb1b241e32f8361890b40d0c648fb8bd1e02c6d363a1ede767f83ef74",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-104.zip"
+                   },
+                   {
+                       "surah":  105,
+                       "file_name":  "maher-al-muaiqly-105.zip",
+                       "size_bytes":  202514,
+                       "sha256":  "84fc2948f4e645fbad0a519daed07625a6d3f8076f321ef0bf45bd20f690c12a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-105.zip"
+                   },
+                   {
+                       "surah":  106,
+                       "file_name":  "maher-al-muaiqly-106.zip",
+                       "size_bytes":  162698,
+                       "sha256":  "a6193da38528254bfc81e9e7b0f518288a379cfea488d273f2464ea18166d486",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-106.zip"
+                   },
+                   {
+                       "surah":  107,
+                       "file_name":  "maher-al-muaiqly-107.zip",
+                       "size_bytes":  217116,
+                       "sha256":  "dd40a944bab7bf76350a210748a7405395e7b81da83559d1abe15161cb3c3b57",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-107.zip"
+                   },
+                   {
+                       "surah":  108,
+                       "file_name":  "maher-al-muaiqly-108.zip",
+                       "size_bytes":  107841,
+                       "sha256":  "1fc61b2201d1f67702386c69d29fa12b7af8cf711f1fbae33cb9e8d801e19f60",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-108.zip"
+                   },
+                   {
+                       "surah":  109,
+                       "file_name":  "maher-al-muaiqly-109.zip",
+                       "size_bytes":  222873,
+                       "sha256":  "54932900d8a6cac6a76743264dd7bd1ab613e2bb4235a48b7438bba6a891e0b3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-109.zip"
+                   },
+                   {
+                       "surah":  110,
+                       "file_name":  "maher-al-muaiqly-110.zip",
+                       "size_bytes":  157170,
+                       "sha256":  "90c76d3ab98243284cd1d4c32e50beea5a4c898372cb24dc1ec92f8a1dd3693b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-110.zip"
+                   },
+                   {
+                       "surah":  111,
+                       "file_name":  "maher-al-muaiqly-111.zip",
+                       "size_bytes":  182860,
+                       "sha256":  "6ede332aef7f66b4169577d7d7d5a94a73448c0291433a0b4c4f48a2ddf4c697",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-111.zip"
+                   },
+                   {
+                       "surah":  112,
+                       "file_name":  "maher-al-muaiqly-112.zip",
+                       "size_bytes":  96232,
+                       "sha256":  "63580696edcf5aa3dff33e5497b673717a98c32cc8215d53dc2145fd236eff3a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-112.zip"
+                   },
+                   {
+                       "surah":  113,
+                       "file_name":  "maher-al-muaiqly-113.zip",
+                       "size_bytes":  154427,
+                       "sha256":  "4a5174dc0016e433ea5263b672d9846902b77701a3da16c21f7e56010a246a8c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-113.zip"
+                   },
+                   {
+                       "surah":  114,
+                       "file_name":  "maher-al-muaiqly-114.zip",
+                       "size_bytes":  195711,
+                       "sha256":  "ab851616bbe670ff8ee67cac7e9fd4f5dc4bf6e220402b4bb31f8a67b6a52552",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-muaiqly-v1/maher-al-muaiqly-114.zip"
+                   }
+               ]
+}
