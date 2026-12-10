@@ -1,0 +1,812 @@
+﻿{
+    "id":  "urdu-shamshad-ali-khan",
+    "title_en":  "Shamshad Ali Khan (Urdu Translation)",
+    "title_ur":  "شمشاد علی خان (اردو ترجمہ)",
+    "type":  "ayah_by_ayah",
+    "full_pack":  {
+                      "file_name":  "urdu-shamshad-ali-khan-full.zip",
+                      "size_bytes":  509434262,
+                      "sha256":  "21f84d8c58121411cb6b41066f7aa6ee284f5ef6696f9b0a7197841db18dcd6f",
+                      "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-full.zip"
+                  },
+    "surahs":  [
+                   {
+                       "surah":  1,
+                       "file_name":  "urdu-shamshad-ali-khan-001.zip",
+                       "size_bytes":  252187,
+                       "sha256":  "8b58a465ffc6bfa4bf017b5a65c6214e127daa029a550e0e1aa6f4ab6a4dbb38",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-001.zip"
+                   },
+                   {
+                       "surah":  2,
+                       "file_name":  "urdu-shamshad-ali-khan-002.zip",
+                       "size_bytes":  41747051,
+                       "sha256":  "1121674a846d6b7d632d0d2cdcc042e1f83c0dfb6c2f4b2f91708bd7080c8f26",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-002.zip"
+                   },
+                   {
+                       "surah":  3,
+                       "file_name":  "urdu-shamshad-ali-khan-003.zip",
+                       "size_bytes":  22266402,
+                       "sha256":  "817d1c6e92ad6b7e70cda37d1867093267f53e4684713604f9acf240b4e60472",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-003.zip"
+                   },
+                   {
+                       "surah":  4,
+                       "file_name":  "urdu-shamshad-ali-khan-004.zip",
+                       "size_bytes":  25975359,
+                       "sha256":  "be3e06f050b3a6a16b62f4d463cb5fc91690718a5f102aa8edbdce72d13d643d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-004.zip"
+                   },
+                   {
+                       "surah":  5,
+                       "file_name":  "urdu-shamshad-ali-khan-005.zip",
+                       "size_bytes":  18986586,
+                       "sha256":  "d8c95c818188010c681729342c751231f3199149c659b8ffcc4c0a1b7c9a3c29",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-005.zip"
+                   },
+                   {
+                       "surah":  6,
+                       "file_name":  "urdu-shamshad-ali-khan-006.zip",
+                       "size_bytes":  20667050,
+                       "sha256":  "6e1138c8d562374c98efdd6e9efe333d47e6188988c94cfa1cab724a938837a6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-006.zip"
+                   },
+                   {
+                       "surah":  7,
+                       "file_name":  "urdu-shamshad-ali-khan-007.zip",
+                       "size_bytes":  23825831,
+                       "sha256":  "f0ba47d04b8c73beb6e391f50ceadfa7cdf9d5cdfc712342e505c0fddbe2709b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-007.zip"
+                   },
+                   {
+                       "surah":  8,
+                       "file_name":  "urdu-shamshad-ali-khan-008.zip",
+                       "size_bytes":  9293166,
+                       "sha256":  "1a7aee7d576765265aef8b935fb3262bc9152de659f4e8448d7d35ebe2447229",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-008.zip"
+                   },
+                   {
+                       "surah":  9,
+                       "file_name":  "urdu-shamshad-ali-khan-009.zip",
+                       "size_bytes":  16203898,
+                       "sha256":  "d8af5858f4e38b70d081bc891452b540767d0e78c9f373063efdf84dd633ef5d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-009.zip"
+                   },
+                   {
+                       "surah":  10,
+                       "file_name":  "urdu-shamshad-ali-khan-010.zip",
+                       "size_bytes":  12082600,
+                       "sha256":  "e372fba7f375cb40e323c0f04dac8ee91075d05441cdcc8191311befdb23b853",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-010.zip"
+                   },
+                   {
+                       "surah":  11,
+                       "file_name":  "urdu-shamshad-ali-khan-011.zip",
+                       "size_bytes":  13028357,
+                       "sha256":  "5392dc8e4c7f2cefdffcf80b3f2098f026673249fb57eb8464ec69cd54f1c4c4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-011.zip"
+                   },
+                   {
+                       "surah":  12,
+                       "file_name":  "urdu-shamshad-ali-khan-012.zip",
+                       "size_bytes":  11976261,
+                       "sha256":  "83c4021c3e11adef3ba3a27b8335dea9fb0296f28baf16cfa1fdb7e308c4ec48",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-012.zip"
+                   },
+                   {
+                       "surah":  13,
+                       "file_name":  "urdu-shamshad-ali-khan-013.zip",
+                       "size_bytes":  5825991,
+                       "sha256":  "960dfd51446460096e09aae74c2f93681cec175676854c6d7add4f9f05c78dc1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-013.zip"
+                   },
+                   {
+                       "surah":  14,
+                       "file_name":  "urdu-shamshad-ali-khan-014.zip",
+                       "size_bytes":  5564791,
+                       "sha256":  "d01d01d6b4190282adbba4df800c506e5a6cd792dc48b8afa7ddac0b79e25da7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-014.zip"
+                   },
+                   {
+                       "surah":  15,
+                       "file_name":  "urdu-shamshad-ali-khan-015.zip",
+                       "size_bytes":  4730078,
+                       "sha256":  "21ebbe418ac5e1ec75cdf6fdfc29d0e9d0674b24eaaef91be8958aeb55e1cd51",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-015.zip"
+                   },
+                   {
+                       "surah":  16,
+                       "file_name":  "urdu-shamshad-ali-khan-016.zip",
+                       "size_bytes":  11861402,
+                       "sha256":  "9d2be036229c8c6c405b23266b926194d9d6df4a5620f5432c23276e79666dc3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-016.zip"
+                   },
+                   {
+                       "surah":  17,
+                       "file_name":  "urdu-shamshad-ali-khan-017.zip",
+                       "size_bytes":  8905889,
+                       "sha256":  "125ea7704408e57900ec4f49883f488b1b719015f65d40165db55b2079222043",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-017.zip"
+                   },
+                   {
+                       "surah":  18,
+                       "file_name":  "urdu-shamshad-ali-khan-018.zip",
+                       "size_bytes":  10015914,
+                       "sha256":  "a8e867e660075aa1482a7799ec061c170fb0d5e82624ad7467b8a27940ad4a82",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-018.zip"
+                   },
+                   {
+                       "surah":  19,
+                       "file_name":  "urdu-shamshad-ali-khan-019.zip",
+                       "size_bytes":  5600537,
+                       "sha256":  "416da6ac0044784a8fdf2a1dcc216fff57adb013c085ceb74fe58d365644b667",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-019.zip"
+                   },
+                   {
+                       "surah":  20,
+                       "file_name":  "urdu-shamshad-ali-khan-020.zip",
+                       "size_bytes":  8435285,
+                       "sha256":  "d7ffff6851e21afc82e016ace0419ade2cbc89165ae672dd2f6fe99732137a96",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-020.zip"
+                   },
+                   {
+                       "surah":  21,
+                       "file_name":  "urdu-shamshad-ali-khan-021.zip",
+                       "size_bytes":  8582331,
+                       "sha256":  "fd9a98045d1a4239310e32272b07313dc97a34ba6fd27ac42f8768852cd70249",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-021.zip"
+                   },
+                   {
+                       "surah":  22,
+                       "file_name":  "urdu-shamshad-ali-khan-022.zip",
+                       "size_bytes":  9361093,
+                       "sha256":  "e2c981df18d2a5c269f379e81e07632273e0c0e65b078bf7ced5bf00839b4381",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-022.zip"
+                   },
+                   {
+                       "surah":  23,
+                       "file_name":  "urdu-shamshad-ali-khan-023.zip",
+                       "size_bytes":  7483011,
+                       "sha256":  "e10743b15867d8555b0eae80607975922f865d0adc73e54d50ca33e45fec003e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-023.zip"
+                   },
+                   {
+                       "surah":  24,
+                       "file_name":  "urdu-shamshad-ali-khan-024.zip",
+                       "size_bytes":  8716397,
+                       "sha256":  "0229bb747f59be13cc99f9802765d3ac5c43c890e23ed024d306f1dff5c7aa93",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-024.zip"
+                   },
+                   {
+                       "surah":  25,
+                       "file_name":  "urdu-shamshad-ali-khan-025.zip",
+                       "size_bytes":  6108263,
+                       "sha256":  "3d564fbcfa477c8facd9ebbb3c4cafa9dc4ed4390109c6d50dbcc5518d16782a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-025.zip"
+                   },
+                   {
+                       "surah":  26,
+                       "file_name":  "urdu-shamshad-ali-khan-026.zip",
+                       "size_bytes":  8437045,
+                       "sha256":  "5de630780df0225ceaae99d1a4b29a843f82262f7f4a7ceaa9dfbef84c8daa0b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-026.zip"
+                   },
+                   {
+                       "surah":  27,
+                       "file_name":  "urdu-shamshad-ali-khan-027.zip",
+                       "size_bytes":  7914562,
+                       "sha256":  "516c4d7953a3a9ae44c45f9f52126af482b40d2671e50a017f1acf2f2019c61a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-027.zip"
+                   },
+                   {
+                       "surah":  28,
+                       "file_name":  "urdu-shamshad-ali-khan-028.zip",
+                       "size_bytes":  8972983,
+                       "sha256":  "298f6fa959fbd30a5b3bb6af8db1293addd09c3ef1437a9e5591bc0ebc834cb6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-028.zip"
+                   },
+                   {
+                       "surah":  29,
+                       "file_name":  "urdu-shamshad-ali-khan-029.zip",
+                       "size_bytes":  6406428,
+                       "sha256":  "a2c94cbbfef7672ad51fc7567752edabcbc9056364f687ef15a7fd4d40b0b575",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-029.zip"
+                   },
+                   {
+                       "surah":  30,
+                       "file_name":  "urdu-shamshad-ali-khan-030.zip",
+                       "size_bytes":  4832345,
+                       "sha256":  "d85529cd148dca58b60e4be7e6b4f03e2ea96a8e84fd5960bdccdc09e5559d74",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-030.zip"
+                   },
+                   {
+                       "surah":  31,
+                       "file_name":  "urdu-shamshad-ali-khan-031.zip",
+                       "size_bytes":  3274877,
+                       "sha256":  "75fb957e538f0daae00df20dda555fa7a2124633334adbaebdd5f6de1b7bcb03",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-031.zip"
+                   },
+                   {
+                       "surah":  32,
+                       "file_name":  "urdu-shamshad-ali-khan-032.zip",
+                       "size_bytes":  2434633,
+                       "sha256":  "693680ec0b31935cbd8f61344e817b6be8e7dd7a7914c8f6de9ca9e192a22b51",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-032.zip"
+                   },
+                   {
+                       "surah":  33,
+                       "file_name":  "urdu-shamshad-ali-khan-033.zip",
+                       "size_bytes":  8604731,
+                       "sha256":  "87cadefd856fce2f4fe3429e36e3fee4b6a98af5da98aa8be4e7e3bc21debb80",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-033.zip"
+                   },
+                   {
+                       "surah":  34,
+                       "file_name":  "urdu-shamshad-ali-khan-034.zip",
+                       "size_bytes":  5515836,
+                       "sha256":  "4b6e3a2dc70e28f3f3c9c74330c000e41140fa4fceb33e6fc74386976c0dbe3f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-034.zip"
+                   },
+                   {
+                       "surah":  35,
+                       "file_name":  "urdu-shamshad-ali-khan-035.zip",
+                       "size_bytes":  4396509,
+                       "sha256":  "87cbb3ce614ec06025c5ae02a9598e8ba279aa8f1027d3c8e6c43be6fcbf635c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-035.zip"
+                   },
+                   {
+                       "surah":  36,
+                       "file_name":  "urdu-shamshad-ali-khan-036.zip",
+                       "size_bytes":  4419039,
+                       "sha256":  "51e66de5ad1ee585badfa5b043d85cc39abf093fa425d37eef89bac3ee7a9007",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-036.zip"
+                   },
+                   {
+                       "surah":  37,
+                       "file_name":  "urdu-shamshad-ali-khan-037.zip",
+                       "size_bytes":  5566533,
+                       "sha256":  "bc369e7ffad677df1384915cfd3fb48bc6e1058810397cdfa7ee1c6159f35ae9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-037.zip"
+                   },
+                   {
+                       "surah":  38,
+                       "file_name":  "urdu-shamshad-ali-khan-038.zip",
+                       "size_bytes":  4433915,
+                       "sha256":  "710355f412f4e899fbdc1e0677c1486186918bfdff9e494b50edae955c9c54e1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-038.zip"
+                   },
+                   {
+                       "surah":  39,
+                       "file_name":  "urdu-shamshad-ali-khan-039.zip",
+                       "size_bytes":  6892545,
+                       "sha256":  "2fd9010c230743e2bc0a54ed1a2697775ccba9f26304f230f478a8dce51d5251",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-039.zip"
+                   },
+                   {
+                       "surah":  40,
+                       "file_name":  "urdu-shamshad-ali-khan-040.zip",
+                       "size_bytes":  8096016,
+                       "sha256":  "72b898241516d5f212d48f7cdf5c73ed4c79bc1ee249ecfa182cca506a6c7442",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-040.zip"
+                   },
+                   {
+                       "surah":  41,
+                       "file_name":  "urdu-shamshad-ali-khan-041.zip",
+                       "size_bytes":  5306915,
+                       "sha256":  "3cbebe35d6c342cdaca68b6dbdc3848646300a738701be932615c31531457195",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-041.zip"
+                   },
+                   {
+                       "surah":  42,
+                       "file_name":  "urdu-shamshad-ali-khan-042.zip",
+                       "size_bytes":  5099926,
+                       "sha256":  "cecd74621b0fe84385e7a39a8f2227e3847f9e542e35a8585826fdde8cb04e06",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-042.zip"
+                   },
+                   {
+                       "surah":  43,
+                       "file_name":  "urdu-shamshad-ali-khan-043.zip",
+                       "size_bytes":  5200138,
+                       "sha256":  "dee634aebb3affaf3ef0f5060cc84e7f94901224566d7094998af0ba6452a3b7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-043.zip"
+                   },
+                   {
+                       "surah":  44,
+                       "file_name":  "urdu-shamshad-ali-khan-044.zip",
+                       "size_bytes":  2085486,
+                       "sha256":  "c2625f0797b368ae7a9746e09b975cbc1b47cba8084a01e7c3e020356972f011",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-044.zip"
+                   },
+                   {
+                       "surah":  45,
+                       "file_name":  "urdu-shamshad-ali-khan-045.zip",
+                       "size_bytes":  2756986,
+                       "sha256":  "aa2694ec3391538d9d311b7f57b4fede5f9573e00f10876f121e9cd989e52906",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-045.zip"
+                   },
+                   {
+                       "surah":  46,
+                       "file_name":  "urdu-shamshad-ali-khan-046.zip",
+                       "size_bytes":  3754280,
+                       "sha256":  "c1a0e22adca37ed3e9a24801b1be20eb05fd8ff4d22cd253b95ed3018efc3284",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-046.zip"
+                   },
+                   {
+                       "surah":  47,
+                       "file_name":  "urdu-shamshad-ali-khan-047.zip",
+                       "size_bytes":  3541581,
+                       "sha256":  "cc82353e246b8d64dcaab6dc05ec3d29618ff263a86d6e664bb7325f73f8867c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-047.zip"
+                   },
+                   {
+                       "surah":  48,
+                       "file_name":  "urdu-shamshad-ali-khan-048.zip",
+                       "size_bytes":  3450480,
+                       "sha256":  "b9fb3d8dcffc5482f86453b080be4d8a1fca8f98cc8596ce49efb5f647ab3544",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-048.zip"
+                   },
+                   {
+                       "surah":  49,
+                       "file_name":  "urdu-shamshad-ali-khan-049.zip",
+                       "size_bytes":  2013421,
+                       "sha256":  "f8d6f44b0ccf1520406113b5c7f5666d4b0a0dffde56df888306e129e405935b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-049.zip"
+                   },
+                   {
+                       "surah":  50,
+                       "file_name":  "urdu-shamshad-ali-khan-050.zip",
+                       "size_bytes":  2593974,
+                       "sha256":  "941c05181394403fe41d22050abf6188b302a113b957d88218df47e16d64da21",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-050.zip"
+                   },
+                   {
+                       "surah":  51,
+                       "file_name":  "urdu-shamshad-ali-khan-051.zip",
+                       "size_bytes":  2368241,
+                       "sha256":  "374ccbdb448dae8a0ce2ac9edbdacec9c0289dcfbe9a4e2e036cfc609809cddf",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-051.zip"
+                   },
+                   {
+                       "surah":  52,
+                       "file_name":  "urdu-shamshad-ali-khan-052.zip",
+                       "size_bytes":  1904127,
+                       "sha256":  "dab5089ddd51a21e833fcd6fb7e8a26557a7cac2e941c206614cc1870edd2781",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-052.zip"
+                   },
+                   {
+                       "surah":  53,
+                       "file_name":  "urdu-shamshad-ali-khan-053.zip",
+                       "size_bytes":  2179962,
+                       "sha256":  "55f8ef85367560abdff6d1c0ef683464d83f43486a5dd7245abe41a1b5b4f61f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-053.zip"
+                   },
+                   {
+                       "surah":  54,
+                       "file_name":  "urdu-shamshad-ali-khan-054.zip",
+                       "size_bytes":  2195639,
+                       "sha256":  "e9905aca2fef3b6b2166d403963ea77facec4b6cdf8f1e4d8145a78517bc6e86",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-054.zip"
+                   },
+                   {
+                       "surah":  55,
+                       "file_name":  "urdu-shamshad-ali-khan-055.zip",
+                       "size_bytes":  2519713,
+                       "sha256":  "385f6c7f73f0143f094010991ac35a1f53a61e86224c984d73f86da896b67461",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-055.zip"
+                   },
+                   {
+                       "surah":  56,
+                       "file_name":  "urdu-shamshad-ali-khan-056.zip",
+                       "size_bytes":  2316796,
+                       "sha256":  "7351337a6c893d055246df8b5814e8c3ceb8aabd6bca509ec8e44b04fb15193e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-056.zip"
+                   },
+                   {
+                       "surah":  57,
+                       "file_name":  "urdu-shamshad-ali-khan-057.zip",
+                       "size_bytes":  3495551,
+                       "sha256":  "4fb3a334feab17703cf4857b531684fb1b388ec6babea1afddfbfd795ebca2c1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-057.zip"
+                   },
+                   {
+                       "surah":  58,
+                       "file_name":  "urdu-shamshad-ali-khan-058.zip",
+                       "size_bytes":  2781960,
+                       "sha256":  "6495701e6c07d3e7859adc49a7b770c1c90ba0a2d068a2464c17edc2ae4c70fe",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-058.zip"
+                   },
+                   {
+                       "surah":  59,
+                       "file_name":  "urdu-shamshad-ali-khan-059.zip",
+                       "size_bytes":  2706396,
+                       "sha256":  "d5cac36c9263f2b9ce8b42ceddffe2958e125cabccd64b18b95fd4d53cbbab30",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-059.zip"
+                   },
+                   {
+                       "surah":  60,
+                       "file_name":  "urdu-shamshad-ali-khan-060.zip",
+                       "size_bytes":  1801897,
+                       "sha256":  "0adcfc92961dd28810424acdc6371a1e46491de0eec54de9672e5ba4086897a2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-060.zip"
+                   },
+                   {
+                       "surah":  61,
+                       "file_name":  "urdu-shamshad-ali-khan-061.zip",
+                       "size_bytes":  1189571,
+                       "sha256":  "ebaafe8d1fb40522c92a6207f5038230129e525bfd57082ccf86c49c0584d6a1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-061.zip"
+                   },
+                   {
+                       "surah":  62,
+                       "file_name":  "urdu-shamshad-ali-khan-062.zip",
+                       "size_bytes":  931150,
+                       "sha256":  "ed5a1a02ee10baac73f2c1f8536b7692730e3894b03c31997f8ddc9e2ed57d37",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-062.zip"
+                   },
+                   {
+                       "surah":  63,
+                       "file_name":  "urdu-shamshad-ali-khan-063.zip",
+                       "size_bytes":  1117548,
+                       "sha256":  "5bc0be2151970662b3475d8361a11c660217417d3d47b64249979e77b7e6f1cb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-063.zip"
+                   },
+                   {
+                       "surah":  64,
+                       "file_name":  "urdu-shamshad-ali-khan-064.zip",
+                       "size_bytes":  1564839,
+                       "sha256":  "dfac49160f946b0b429c25ad44c072c11d976fdac36478a0b5f0a4c5d081e89a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-064.zip"
+                   },
+                   {
+                       "surah":  65,
+                       "file_name":  "urdu-shamshad-ali-khan-065.zip",
+                       "size_bytes":  1824329,
+                       "sha256":  "8e1eb7847cb61860934e910961c2dcbe017266fcf39e7bfbc06ef8ddcad7ff59",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-065.zip"
+                   },
+                   {
+                       "surah":  66,
+                       "file_name":  "urdu-shamshad-ali-khan-066.zip",
+                       "size_bytes":  1777220,
+                       "sha256":  "56543a8191d05345f37fe20971e9cfecd491bea44522f52fb48f20243c6b0f49",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-066.zip"
+                   },
+                   {
+                       "surah":  67,
+                       "file_name":  "urdu-shamshad-ali-khan-067.zip",
+                       "size_bytes":  1934836,
+                       "sha256":  "90ac21a9a873b54733e420ef698b06e2ba50fb451a4eb05e29320786f5c2f44c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-067.zip"
+                   },
+                   {
+                       "surah":  68,
+                       "file_name":  "urdu-shamshad-ali-khan-068.zip",
+                       "size_bytes":  1933102,
+                       "sha256":  "489d7eb762afe4ead561964bf3db0b3892079200e957733a26ea630e763c47e7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-068.zip"
+                   },
+                   {
+                       "surah":  69,
+                       "file_name":  "urdu-shamshad-ali-khan-069.zip",
+                       "size_bytes":  1683206,
+                       "sha256":  "e65b1cf622f7889c901114947aa16ad460128be3897cdd6016f03cb51961bc12",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-069.zip"
+                   },
+                   {
+                       "surah":  70,
+                       "file_name":  "urdu-shamshad-ali-khan-070.zip",
+                       "size_bytes":  1381252,
+                       "sha256":  "7b3b93cee22deef761623241ebb7191c794a074fa5e7e5066b273add72d0c0b2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-070.zip"
+                   },
+                   {
+                       "surah":  71,
+                       "file_name":  "urdu-shamshad-ali-khan-071.zip",
+                       "size_bytes":  1240237,
+                       "sha256":  "fffab7a43ce3cc7bb35f380099e755fd389d7cb50c4e8c9741cdf10ccae2f73a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-071.zip"
+                   },
+                   {
+                       "surah":  72,
+                       "file_name":  "urdu-shamshad-ali-khan-072.zip",
+                       "size_bytes":  1584366,
+                       "sha256":  "7d6153f3aadeb4627af10b4b1bcbc0287534f73cd365186a43efa1ad1968819b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-072.zip"
+                   },
+                   {
+                       "surah":  73,
+                       "file_name":  "urdu-shamshad-ali-khan-073.zip",
+                       "size_bytes":  1190207,
+                       "sha256":  "ad58f62fa65b5ceec8938527c8cce41dbccaee0f12cb7fcad19d367b30f1802c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-073.zip"
+                   },
+                   {
+                       "surah":  74,
+                       "file_name":  "urdu-shamshad-ali-khan-074.zip",
+                       "size_bytes":  1648824,
+                       "sha256":  "1a2b3e03cb31c15d94861ba1518c66cf2a853799a67de939e05c3b25ebddc238",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-074.zip"
+                   },
+                   {
+                       "surah":  75,
+                       "file_name":  "urdu-shamshad-ali-khan-075.zip",
+                       "size_bytes":  1102240,
+                       "sha256":  "93a24697a439c6bc417234168703cd7da9cbed2bc599687adf5c4170cccf638d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-075.zip"
+                   },
+                   {
+                       "surah":  76,
+                       "file_name":  "urdu-shamshad-ali-khan-076.zip",
+                       "size_bytes":  1484317,
+                       "sha256":  "96b40b5c22297bd966bdff01fe1131b1b51d6b158b39129b5fdc98ae02f35826",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-076.zip"
+                   },
+                   {
+                       "surah":  77,
+                       "file_name":  "urdu-shamshad-ali-khan-077.zip",
+                       "size_bytes":  1111517,
+                       "sha256":  "89ad63bd1c97939410379c465ab62cda4def744fc20e63d15c889929d63d7e04",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-077.zip"
+                   },
+                   {
+                       "surah":  78,
+                       "file_name":  "urdu-shamshad-ali-khan-078.zip",
+                       "size_bytes":  1157536,
+                       "sha256":  "528f37fba47307bcfccc7a22f5f935a7c7479f9788e342b1c80b41ba1b0f458a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-078.zip"
+                   },
+                   {
+                       "surah":  79,
+                       "file_name":  "urdu-shamshad-ali-khan-079.zip",
+                       "size_bytes":  1252410,
+                       "sha256":  "d1f0b80a73c825eca41c138145daf51ccce711d9e9089247716dfcdcf5246a0b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-079.zip"
+                   },
+                   {
+                       "surah":  80,
+                       "file_name":  "urdu-shamshad-ali-khan-080.zip",
+                       "size_bytes":  944731,
+                       "sha256":  "2d231b96096f086d846186440ae6a85da645b5b06e0f74db15af6959f8744b94",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-080.zip"
+                   },
+                   {
+                       "surah":  81,
+                       "file_name":  "urdu-shamshad-ali-khan-081.zip",
+                       "size_bytes":  777415,
+                       "sha256":  "d404866669fc83b1bc9fb68a7e067062487b091ec7445a09a2b3994a87e13a94",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-081.zip"
+                   },
+                   {
+                       "surah":  82,
+                       "file_name":  "urdu-shamshad-ali-khan-082.zip",
+                       "size_bytes":  532588,
+                       "sha256":  "78efda5717aedc7e26d8446b11f151355351603f16a620797824449b386ca25a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-082.zip"
+                   },
+                   {
+                       "surah":  83,
+                       "file_name":  "urdu-shamshad-ali-khan-083.zip",
+                       "size_bytes":  1042409,
+                       "sha256":  "171b817c0327358b861775e4cd3bf44a418f5be7a5685f17e1a8a9002aa20428",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-083.zip"
+                   },
+                   {
+                       "surah":  84,
+                       "file_name":  "urdu-shamshad-ali-khan-084.zip",
+                       "size_bytes":  772885,
+                       "sha256":  "e9fe052d9c8a6f3885de560d47166ce279cce0439cc5677b681d45146e1cb114",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-084.zip"
+                   },
+                   {
+                       "surah":  85,
+                       "file_name":  "urdu-shamshad-ali-khan-085.zip",
+                       "size_bytes":  721367,
+                       "sha256":  "02c0267f05e291a2f7e86f77b9ab36454ff48eafde7d2dd2be840ef37a34834d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-085.zip"
+                   },
+                   {
+                       "surah":  86,
+                       "file_name":  "urdu-shamshad-ali-khan-086.zip",
+                       "size_bytes":  458633,
+                       "sha256":  "69772aa4802fa8f269b62b3511e5b40915f91a5c2738602d156fb6a1a3d3f66d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-086.zip"
+                   },
+                   {
+                       "surah":  87,
+                       "file_name":  "urdu-shamshad-ali-khan-087.zip",
+                       "size_bytes":  544871,
+                       "sha256":  "1ad460d2c37cedca3717e2b56901c5297f92d9ab7f402ad99b88db905cf2541e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-087.zip"
+                   },
+                   {
+                       "surah":  88,
+                       "file_name":  "urdu-shamshad-ali-khan-088.zip",
+                       "size_bytes":  627563,
+                       "sha256":  "461f18e89482b7bc2607b878be7d18b061e2d3ecbea78a77f974f1fb84749afb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-088.zip"
+                   },
+                   {
+                       "surah":  89,
+                       "file_name":  "urdu-shamshad-ali-khan-089.zip",
+                       "size_bytes":  1035629,
+                       "sha256":  "382127f96b2b136458a545afb4fb745c9c049115d810cc5106d22da7e6814a8d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-089.zip"
+                   },
+                   {
+                       "surah":  90,
+                       "file_name":  "urdu-shamshad-ali-khan-090.zip",
+                       "size_bytes":  506060,
+                       "sha256":  "e65bb5f2188f50b8ed937b293e19f1a7079ea9a5d96c300ccf104047a43ed720",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-090.zip"
+                   },
+                   {
+                       "surah":  91,
+                       "file_name":  "urdu-shamshad-ali-khan-091.zip",
+                       "size_bytes":  505530,
+                       "sha256":  "58ababbc65049867bce022bcd2f62c5cd49238fa6e9af94709615a6cb23852b0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-091.zip"
+                   },
+                   {
+                       "surah":  92,
+                       "file_name":  "urdu-shamshad-ali-khan-092.zip",
+                       "size_bytes":  545088,
+                       "sha256":  "4895f1cd3a5b0fa8ed2b64ce33a55a8d891f874e2d67c1efd0fa842dbd19b842",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-092.zip"
+                   },
+                   {
+                       "surah":  93,
+                       "file_name":  "urdu-shamshad-ali-khan-093.zip",
+                       "size_bytes":  347380,
+                       "sha256":  "3caa3e42475603922216d3966a09d89ff618dcc0e99c4bb2e14f5f4a885922fa",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-093.zip"
+                   },
+                   {
+                       "surah":  94,
+                       "file_name":  "urdu-shamshad-ali-khan-094.zip",
+                       "size_bytes":  228243,
+                       "sha256":  "1053a4b0963a57c4977536cdd856ce8f8149006e24b62f70fd9e7d425f40a4fb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-094.zip"
+                   },
+                   {
+                       "surah":  95,
+                       "file_name":  "urdu-shamshad-ali-khan-095.zip",
+                       "size_bytes":  211864,
+                       "sha256":  "d4a49d208ddec11a15796ed3ca9ccdd3a349454dfd69190037c308191f9b3e30",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-095.zip"
+                   },
+                   {
+                       "surah":  96,
+                       "file_name":  "urdu-shamshad-ali-khan-096.zip",
+                       "size_bytes":  596086,
+                       "sha256":  "fc31f88fb788fc1e9dd4e30795aefecbb544379386f2841aeba3c0b8a0ea0a1e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-096.zip"
+                   },
+                   {
+                       "surah":  97,
+                       "file_name":  "urdu-shamshad-ali-khan-097.zip",
+                       "size_bytes":  170576,
+                       "sha256":  "d1d58c4c5513800699db1af6bd81f04fb38ab0d361db40481ec2816377403333",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-097.zip"
+                   },
+                   {
+                       "surah":  98,
+                       "file_name":  "urdu-shamshad-ali-khan-098.zip",
+                       "size_bytes":  500677,
+                       "sha256":  "f1c69dfdee8b9cd4f3b8d21b8a219ace72029f2fc90cf99ba787631e2ada3f32",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-098.zip"
+                   },
+                   {
+                       "surah":  99,
+                       "file_name":  "urdu-shamshad-ali-khan-099.zip",
+                       "size_bytes":  242584,
+                       "sha256":  "289662d71c012ab6d82eff04210bbe7363132b0d4db8f7ab2bddd4be9aa09ec0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-099.zip"
+                   },
+                   {
+                       "surah":  100,
+                       "file_name":  "urdu-shamshad-ali-khan-100.zip",
+                       "size_bytes":  304357,
+                       "sha256":  "484cef482519b10d60d5921fdbee19458aafa8b3b4d3e906c18cffe576450b0c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-100.zip"
+                   },
+                   {
+                       "surah":  101,
+                       "file_name":  "urdu-shamshad-ali-khan-101.zip",
+                       "size_bytes":  265445,
+                       "sha256":  "fd405a4704ffe002261f09143c34f2d2dfb9179d1f9d68ad17dd4b3e969f1dc5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-101.zip"
+                   },
+                   {
+                       "surah":  102,
+                       "file_name":  "urdu-shamshad-ali-khan-102.zip",
+                       "size_bytes":  228253,
+                       "sha256":  "2c4cfaf6ebcb17a3aa1c5fdae360446c990df882ec0a3282051f6852b986d1ee",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-102.zip"
+                   },
+                   {
+                       "surah":  103,
+                       "file_name":  "urdu-shamshad-ali-khan-103.zip",
+                       "size_bytes":  98669,
+                       "sha256":  "bb5f3fb47d7ca4dffaa400a09f77c0e854242e78bdd771542d399cf7d2c66e12",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-103.zip"
+                   },
+                   {
+                       "surah":  104,
+                       "file_name":  "urdu-shamshad-ali-khan-104.zip",
+                       "size_bytes":  228359,
+                       "sha256":  "835479023639028ad8458c52f05b2fd0749d33ab7de049eb29796939eeecfcab",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-104.zip"
+                   },
+                   {
+                       "surah":  105,
+                       "file_name":  "urdu-shamshad-ali-khan-105.zip",
+                       "size_bytes":  145990,
+                       "sha256":  "5bfe1b1c5b27230b800022f32012d0ce19364131d10780fbf245c6116735642f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-105.zip"
+                   },
+                   {
+                       "surah":  106,
+                       "file_name":  "urdu-shamshad-ali-khan-106.zip",
+                       "size_bytes":  127457,
+                       "sha256":  "c853eb82aa1b80f8747e2a671d7538b3bfeaae127f474f8ebd68f686923a4adc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-106.zip"
+                   },
+                   {
+                       "surah":  107,
+                       "file_name":  "urdu-shamshad-ali-khan-107.zip",
+                       "size_bytes":  181033,
+                       "sha256":  "a03aecfba3b1523e57fb2b066205d53a579f8d27dee186665a89842650953c6f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-107.zip"
+                   },
+                   {
+                       "surah":  108,
+                       "file_name":  "urdu-shamshad-ali-khan-108.zip",
+                       "size_bytes":  129394,
+                       "sha256":  "5f099281b368431ff6dbcf4c94c1248a8e1a9995864ebbd171937ed912b8273f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-108.zip"
+                   },
+                   {
+                       "surah":  109,
+                       "file_name":  "urdu-shamshad-ali-khan-109.zip",
+                       "size_bytes":  262857,
+                       "sha256":  "fa0cdd7087bb063529e26e1bc4dea2c2e41efa34002b68452dc2c80e0db27492",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-109.zip"
+                   },
+                   {
+                       "surah":  110,
+                       "file_name":  "urdu-shamshad-ali-khan-110.zip",
+                       "size_bytes":  143735,
+                       "sha256":  "2863e594ae389e29ccc10b128e385deb62d2c5774b5751d007e6c14e28c33195",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-110.zip"
+                   },
+                   {
+                       "surah":  111,
+                       "file_name":  "urdu-shamshad-ali-khan-111.zip",
+                       "size_bytes":  148038,
+                       "sha256":  "9ecbfdad1d632543d376b2a5e22caa4feeb86e8c6780dd53b257016e7c5574d3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-111.zip"
+                   },
+                   {
+                       "surah":  112,
+                       "file_name":  "urdu-shamshad-ali-khan-112.zip",
+                       "size_bytes":  117207,
+                       "sha256":  "5f36be66127ea4d3400dcc94af2659adc292c96452f48b5c29b9ecc0d798d40a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-112.zip"
+                   },
+                   {
+                       "surah":  113,
+                       "file_name":  "urdu-shamshad-ali-khan-113.zip",
+                       "size_bytes":  164432,
+                       "sha256":  "bddba3258766f2721d55869e78516829a6ae376d0ef1af4606514924947c3a88",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-113.zip"
+                   },
+                   {
+                       "surah":  114,
+                       "file_name":  "urdu-shamshad-ali-khan-114.zip",
+                       "size_bytes":  191162,
+                       "sha256":  "0caea33f80a12de137e4f6558daf6015f53cdefa9ac7ea02819094d4e69f2da4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-shamshad-v1/urdu-shamshad-ali-khan-114.zip"
+                   }
+               ]
+}

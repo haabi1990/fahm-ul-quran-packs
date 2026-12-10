@@ -1,0 +1,812 @@
+﻿{
+    "id":  "urdu-farhat-hashmi",
+    "title_en":  "Dr. Farhat Hashmi (Word-for-Word Urdu)",
+    "title_ur":  "ڈاکٹر فرحت ہاشمی (لفظی ترجمہ)",
+    "type":  "ayah_by_ayah",
+    "full_pack":  {
+                      "file_name":  "urdu-farhat-hashmi-full.zip",
+                      "size_bytes":  1503303893,
+                      "sha256":  "cdc02d6a86b2624e4da1a8f544d0e6d94861cbfccc62c6c3ff5dd1e16f7e3aa5",
+                      "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-full.zip"
+                  },
+    "surahs":  [
+                   {
+                       "surah":  1,
+                       "file_name":  "urdu-farhat-hashmi-001.zip",
+                       "size_bytes":  2092828,
+                       "sha256":  "69ab99f6974c110d033065e61ccf90bab9fb67a0c6f579859777fb1f32c637a0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-001.zip"
+                   },
+                   {
+                       "surah":  2,
+                       "file_name":  "urdu-farhat-hashmi-002.zip",
+                       "size_bytes":  194597759,
+                       "sha256":  "dce26f7cc8a558b7c63bcf4a125267a25ab3ca7138764540f332f4c7d04f483c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-002.zip"
+                   },
+                   {
+                       "surah":  3,
+                       "file_name":  "urdu-farhat-hashmi-003.zip",
+                       "size_bytes":  68080852,
+                       "sha256":  "f2c9cec2b84a2a8400a992f390f1427a34671b38ff5247bca33c41faacbf885f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-003.zip"
+                   },
+                   {
+                       "surah":  4,
+                       "file_name":  "urdu-farhat-hashmi-004.zip",
+                       "size_bytes":  65151701,
+                       "sha256":  "4fa7e718c0c0779caf7d31bdd29bf3fd30aabbf8eb4cfb1ec0f531b137ff64a9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-004.zip"
+                   },
+                   {
+                       "surah":  5,
+                       "file_name":  "urdu-farhat-hashmi-005.zip",
+                       "size_bytes":  48612101,
+                       "sha256":  "3242a55b048bf0de3307a0df7276fed388b94c0188b0806e72bd3c1de76dcbf5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-005.zip"
+                   },
+                   {
+                       "surah":  6,
+                       "file_name":  "urdu-farhat-hashmi-006.zip",
+                       "size_bytes":  65056462,
+                       "sha256":  "bc63c3473f95cb7540739ae3c0ce76102986c5da99ba2437b3adb13ac08630fe",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-006.zip"
+                   },
+                   {
+                       "surah":  7,
+                       "file_name":  "urdu-farhat-hashmi-007.zip",
+                       "size_bytes":  71482679,
+                       "sha256":  "e3708832c262f50d9dfa04d53044caf9400f9b59cc14559f8cf9a9f52cab0e6b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-007.zip"
+                   },
+                   {
+                       "surah":  8,
+                       "file_name":  "urdu-farhat-hashmi-008.zip",
+                       "size_bytes":  33288434,
+                       "sha256":  "5abac8c9cad444ad9f2873587f087d1a5a6a179189cc3efbb667f063cbaf2cea",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-008.zip"
+                   },
+                   {
+                       "surah":  9,
+                       "file_name":  "urdu-farhat-hashmi-009.zip",
+                       "size_bytes":  38966301,
+                       "sha256":  "7194c110677b62ede6950ee1d7bd6b7e7b9026730191709ec80af4dc73efcf57",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-009.zip"
+                   },
+                   {
+                       "surah":  10,
+                       "file_name":  "urdu-farhat-hashmi-010.zip",
+                       "size_bytes":  46051384,
+                       "sha256":  "852e960f045009c7542a6431088a6af2fc1d5dafdd64f291e32e3ac850a8d119",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-010.zip"
+                   },
+                   {
+                       "surah":  11,
+                       "file_name":  "urdu-farhat-hashmi-011.zip",
+                       "size_bytes":  45300671,
+                       "sha256":  "8e3ac53738d17d02727b5f7459f2cc19b9d4097495097b035a09d5dcf1245ea9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-011.zip"
+                   },
+                   {
+                       "surah":  12,
+                       "file_name":  "urdu-farhat-hashmi-012.zip",
+                       "size_bytes":  38162532,
+                       "sha256":  "d60f2c6fad7935180b01010b3894550eee2bd7e968e64b3fc0c42aa82140c1f3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-012.zip"
+                   },
+                   {
+                       "surah":  13,
+                       "file_name":  "urdu-farhat-hashmi-013.zip",
+                       "size_bytes":  29939931,
+                       "sha256":  "f3d2332f45bdd03e3e6f7513fdf3a8f9db7edd4a02f0b9e0231bc77a7d84c3f9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-013.zip"
+                   },
+                   {
+                       "surah":  14,
+                       "file_name":  "urdu-farhat-hashmi-014.zip",
+                       "size_bytes":  25039479,
+                       "sha256":  "795588c08140046ca5b5cd3ae0c2a5472354be4ca7c4d9cc05e9a2daff4594dc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-014.zip"
+                   },
+                   {
+                       "surah":  15,
+                       "file_name":  "urdu-farhat-hashmi-015.zip",
+                       "size_bytes":  27426688,
+                       "sha256":  "a54ceee6fc0e5515bf7c086d0a91861a27e6761a088345b54b826dc36ad2ab86",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-015.zip"
+                   },
+                   {
+                       "surah":  16,
+                       "file_name":  "urdu-farhat-hashmi-016.zip",
+                       "size_bytes":  35001231,
+                       "sha256":  "6c0fdbf0e893002fc1cca9f6000851b02fff6466839f0d1ba930f0d77c993d52",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-016.zip"
+                   },
+                   {
+                       "surah":  17,
+                       "file_name":  "urdu-farhat-hashmi-017.zip",
+                       "size_bytes":  29441850,
+                       "sha256":  "a1a5b0b5e73f3f69fddffca68d77fb93700d999ce7d08a97241d6f335a9e507d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-017.zip"
+                   },
+                   {
+                       "surah":  18,
+                       "file_name":  "urdu-farhat-hashmi-018.zip",
+                       "size_bytes":  26058431,
+                       "sha256":  "012beb50c5fef45d5983a65fb3e9c697fd9fe86a08f5e2cf7822808f9489738b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-018.zip"
+                   },
+                   {
+                       "surah":  19,
+                       "file_name":  "urdu-farhat-hashmi-019.zip",
+                       "size_bytes":  27323743,
+                       "sha256":  "40602f1771679b5a0beced57177bafaae09a62cbe93ec4ccb780e24813c25557",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-019.zip"
+                   },
+                   {
+                       "surah":  20,
+                       "file_name":  "urdu-farhat-hashmi-020.zip",
+                       "size_bytes":  18670407,
+                       "sha256":  "23deab3c0a702098d861061a6e4209e3cd23b86aa992e70b8319dbff355744d1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-020.zip"
+                   },
+                   {
+                       "surah":  21,
+                       "file_name":  "urdu-farhat-hashmi-021.zip",
+                       "size_bytes":  16160572,
+                       "sha256":  "700be7c91b2ca1cb6d692db4de805045f4b223455817c12f2647d2a00f38bc1b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-021.zip"
+                   },
+                   {
+                       "surah":  22,
+                       "file_name":  "urdu-farhat-hashmi-022.zip",
+                       "size_bytes":  16017623,
+                       "sha256":  "852051cc0c4773c1e9847e009f2c4bb8eae5e547c177012cb05c800cc5310982",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-022.zip"
+                   },
+                   {
+                       "surah":  23,
+                       "file_name":  "urdu-farhat-hashmi-023.zip",
+                       "size_bytes":  14457430,
+                       "sha256":  "45d97b62fee053ad62725668c5bd85c18bfee0e49b2c5b01b811b5f1dbfbe255",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-023.zip"
+                   },
+                   {
+                       "surah":  24,
+                       "file_name":  "urdu-farhat-hashmi-024.zip",
+                       "size_bytes":  17415970,
+                       "sha256":  "e3af25492aa9d7afcc37ead6743745a77a8265a087af87b6a797e80a7fb60945",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-024.zip"
+                   },
+                   {
+                       "surah":  25,
+                       "file_name":  "urdu-farhat-hashmi-025.zip",
+                       "size_bytes":  13803569,
+                       "sha256":  "4df221f248ff99aba34acbf78e8686d05fa834c24c2aff088e7b66d840d200c8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-025.zip"
+                   },
+                   {
+                       "surah":  26,
+                       "file_name":  "urdu-farhat-hashmi-026.zip",
+                       "size_bytes":  17684289,
+                       "sha256":  "1007523657c134a74346dd473d52fe915a7d2fd67c87b0a636e684e4a9d2ab5a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-026.zip"
+                   },
+                   {
+                       "surah":  27,
+                       "file_name":  "urdu-farhat-hashmi-027.zip",
+                       "size_bytes":  15436281,
+                       "sha256":  "fac47a5cbd2e630600030ecfc58bb4b3aba125de9e12fce0896eca0fadaf572c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-027.zip"
+                   },
+                   {
+                       "surah":  28,
+                       "file_name":  "urdu-farhat-hashmi-028.zip",
+                       "size_bytes":  19277809,
+                       "sha256":  "569e5f3ce8d249b595e8716d9e66c1a38cd5833d96f39de4ddc270478db23af5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-028.zip"
+                   },
+                   {
+                       "surah":  29,
+                       "file_name":  "urdu-farhat-hashmi-029.zip",
+                       "size_bytes":  14787744,
+                       "sha256":  "8ec83afd1fc4ef7d71af6b7d5fbf4d895dc78c558aa963383b41e482795c072f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-029.zip"
+                   },
+                   {
+                       "surah":  30,
+                       "file_name":  "urdu-farhat-hashmi-030.zip",
+                       "size_bytes":  11748623,
+                       "sha256":  "9b6f91e4d544f143e9ae57fdd570ae7ac8c87109beb729e0085c2b3d28a57a9b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-030.zip"
+                   },
+                   {
+                       "surah":  31,
+                       "file_name":  "urdu-farhat-hashmi-031.zip",
+                       "size_bytes":  7142374,
+                       "sha256":  "6d97d21f85c82f6a60b974355354c72eb886efd596f6d0b32cd28dbf486957db",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-031.zip"
+                   },
+                   {
+                       "surah":  32,
+                       "file_name":  "urdu-farhat-hashmi-032.zip",
+                       "size_bytes":  5971291,
+                       "sha256":  "40faac287f53c8cd3333e34546f0065293f83441c6b4d1c6d965eb8d0ac95d09",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-032.zip"
+                   },
+                   {
+                       "surah":  33,
+                       "file_name":  "urdu-farhat-hashmi-033.zip",
+                       "size_bytes":  17699773,
+                       "sha256":  "4667a7bc293b854eee34721e709b06c388109d53893f188d1513b3392fe4e423",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-033.zip"
+                   },
+                   {
+                       "surah":  34,
+                       "file_name":  "urdu-farhat-hashmi-034.zip",
+                       "size_bytes":  11396333,
+                       "sha256":  "f568c80b897066a7fa356773850c8ea0e91e56aeb4868a4f5a61cc3900f27dda",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-034.zip"
+                   },
+                   {
+                       "surah":  35,
+                       "file_name":  "urdu-farhat-hashmi-035.zip",
+                       "size_bytes":  10155363,
+                       "sha256":  "d57532a58d8d98c3bda3ee82487562426b9ae8d260b22bc95e35c51271932fa1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-035.zip"
+                   },
+                   {
+                       "surah":  36,
+                       "file_name":  "urdu-farhat-hashmi-036.zip",
+                       "size_bytes":  11630494,
+                       "sha256":  "a06d3fe3cda319634ce13339bddc248dccf5c92d72d04280fb9b044d37bd7191",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-036.zip"
+                   },
+                   {
+                       "surah":  37,
+                       "file_name":  "urdu-farhat-hashmi-037.zip",
+                       "size_bytes":  13486527,
+                       "sha256":  "65182b636b67faf1e10a8879855712ac5ce1216f0da615d702adb61f9377a1dc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-037.zip"
+                   },
+                   {
+                       "surah":  38,
+                       "file_name":  "urdu-farhat-hashmi-038.zip",
+                       "size_bytes":  12509672,
+                       "sha256":  "9ffbb1d8a19c9c450712428e6b8910b8d3f1c73e827b2a5992b9985924737379",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-038.zip"
+                   },
+                   {
+                       "surah":  39,
+                       "file_name":  "urdu-farhat-hashmi-039.zip",
+                       "size_bytes":  17560727,
+                       "sha256":  "2202defd70a0dad506c695a6f6a7dcca31c001d15c69f5b76e24652e40a48429",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-039.zip"
+                   },
+                   {
+                       "surah":  40,
+                       "file_name":  "urdu-farhat-hashmi-040.zip",
+                       "size_bytes":  17439048,
+                       "sha256":  "d236006cf715ecc358a2b45346a29176da1e68ab3ce5d58c9ecc0a9e24406a5a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-040.zip"
+                   },
+                   {
+                       "surah":  41,
+                       "file_name":  "urdu-farhat-hashmi-041.zip",
+                       "size_bytes":  13027047,
+                       "sha256":  "4741fa6da2f0c8a6a2054241573c911985a83c51a71260dc6566ff4f37f2c0d7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-041.zip"
+                   },
+                   {
+                       "surah":  42,
+                       "file_name":  "urdu-farhat-hashmi-042.zip",
+                       "size_bytes":  12449742,
+                       "sha256":  "20ae6fb20feead92fa9a54125fce4594fe8922bc538d5c14a92be9b000788eac",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-042.zip"
+                   },
+                   {
+                       "surah":  43,
+                       "file_name":  "urdu-farhat-hashmi-043.zip",
+                       "size_bytes":  13976776,
+                       "sha256":  "1c5b72ea679722db53f1e65d555d2342fe4df409f7b99779d0979ec5196fa5ee",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-043.zip"
+                   },
+                   {
+                       "surah":  44,
+                       "file_name":  "urdu-farhat-hashmi-044.zip",
+                       "size_bytes":  5466665,
+                       "sha256":  "87a622ede917bd9171ba4f9ad67467331e0f5e5d657c06d8b461af0c6db31dc3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-044.zip"
+                   },
+                   {
+                       "surah":  45,
+                       "file_name":  "urdu-farhat-hashmi-045.zip",
+                       "size_bytes":  7073219,
+                       "sha256":  "19ee88000a65903c80494f0043029e07bc0b2aff169ff08ca3f1fc02501675cb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-045.zip"
+                   },
+                   {
+                       "surah":  46,
+                       "file_name":  "urdu-farhat-hashmi-046.zip",
+                       "size_bytes":  9533339,
+                       "sha256":  "26acc1cc5b26f15374c8510344fb5e0d28d28b639b913797bf39dbc9ec2c7cd9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-046.zip"
+                   },
+                   {
+                       "surah":  47,
+                       "file_name":  "urdu-farhat-hashmi-047.zip",
+                       "size_bytes":  9008478,
+                       "sha256":  "519a174b51a44ede13db29050899dbe85d8fb9d5db3c5fda95196920f6abad6a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-047.zip"
+                   },
+                   {
+                       "surah":  48,
+                       "file_name":  "urdu-farhat-hashmi-048.zip",
+                       "size_bytes":  8668152,
+                       "sha256":  "87f36cbfd92045f944a84535c645f91ef3fe8251a4c4f3f267bd0a9c2e1f9a53",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-048.zip"
+                   },
+                   {
+                       "surah":  49,
+                       "file_name":  "urdu-farhat-hashmi-049.zip",
+                       "size_bytes":  5821401,
+                       "sha256":  "cbcafe5f2c986f2a042de93e7e047ede1f70c10e11bc357771da484a89150632",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-049.zip"
+                   },
+                   {
+                       "surah":  50,
+                       "file_name":  "urdu-farhat-hashmi-050.zip",
+                       "size_bytes":  6464860,
+                       "sha256":  "46618a1c48ad6ed34ba58127f7f7e6e9e411829d2edbc0f79f60ccb066e67a10",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-050.zip"
+                   },
+                   {
+                       "surah":  51,
+                       "file_name":  "urdu-farhat-hashmi-051.zip",
+                       "size_bytes":  5941071,
+                       "sha256":  "3c35adea313c54a77483d4ac3cc9cefed48914fa4ed83cead0c1fc265647c02a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-051.zip"
+                   },
+                   {
+                       "surah":  52,
+                       "file_name":  "urdu-farhat-hashmi-052.zip",
+                       "size_bytes":  5685541,
+                       "sha256":  "f447664b4e2dcc0d0a2b11a2baea4babd76bd89787cf194de22a02b160174a31",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-052.zip"
+                   },
+                   {
+                       "surah":  53,
+                       "file_name":  "urdu-farhat-hashmi-053.zip",
+                       "size_bytes":  5909755,
+                       "sha256":  "205862a356d93e4ab79a2c78020156f3ea00c6a45ea8304aa0cc2e4b6b7f6e63",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-053.zip"
+                   },
+                   {
+                       "surah":  54,
+                       "file_name":  "urdu-farhat-hashmi-054.zip",
+                       "size_bytes":  7006721,
+                       "sha256":  "561f130a910da6e5be39d9bc281633d954d933bf0ccffcd109c0556d63244a47",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-054.zip"
+                   },
+                   {
+                       "surah":  55,
+                       "file_name":  "urdu-farhat-hashmi-055.zip",
+                       "size_bytes":  5647601,
+                       "sha256":  "978d004f5bf5550315c4639392a48dba4e1000e7267e33c114846fa80ab5b774",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-055.zip"
+                   },
+                   {
+                       "surah":  56,
+                       "file_name":  "urdu-farhat-hashmi-056.zip",
+                       "size_bytes":  6980884,
+                       "sha256":  "a1edf71689a1164ebb749302d85f2a4e313801f05875a19fbcbce7cb5db0ebfd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-056.zip"
+                   },
+                   {
+                       "surah":  57,
+                       "file_name":  "urdu-farhat-hashmi-057.zip",
+                       "size_bytes":  8339471,
+                       "sha256":  "a646fa3e4ba2d5f40bfe19996e64b6731ae80548c8e13e63a1ed0f446edb45c3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-057.zip"
+                   },
+                   {
+                       "surah":  58,
+                       "file_name":  "urdu-farhat-hashmi-058.zip",
+                       "size_bytes":  7357184,
+                       "sha256":  "915e5f09e08749ed379e03b19403eabaf71653a952d3a6a50db8b9e6313ca5f8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-058.zip"
+                   },
+                   {
+                       "surah":  59,
+                       "file_name":  "urdu-farhat-hashmi-059.zip",
+                       "size_bytes":  7142159,
+                       "sha256":  "950710dc50b8d400bb2fd99966643220435e2b5973c50069b1ca6f689361ce60",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-059.zip"
+                   },
+                   {
+                       "surah":  60,
+                       "file_name":  "urdu-farhat-hashmi-060.zip",
+                       "size_bytes":  5352895,
+                       "sha256":  "3996678066d88b7785059dae2083916bce770c0b915b44ea16412be9f8a0ab96",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-060.zip"
+                   },
+                   {
+                       "surah":  61,
+                       "file_name":  "urdu-farhat-hashmi-061.zip",
+                       "size_bytes":  3602021,
+                       "sha256":  "4de0f0644903021511df3687806edee3b7554e09992b2d0d51a530637631799a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-061.zip"
+                   },
+                   {
+                       "surah":  62,
+                       "file_name":  "urdu-farhat-hashmi-062.zip",
+                       "size_bytes":  2899279,
+                       "sha256":  "a5db27463ba58089b7188b2b8d442cbda91104badedf01239905b387b4c41d57",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-062.zip"
+                   },
+                   {
+                       "surah":  63,
+                       "file_name":  "urdu-farhat-hashmi-063.zip",
+                       "size_bytes":  3073484,
+                       "sha256":  "71ef87c4e703d085b8c47294af0ff0f23df42a35dbf6f1ec4536d8708491fc4f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-063.zip"
+                   },
+                   {
+                       "surah":  64,
+                       "file_name":  "urdu-farhat-hashmi-064.zip",
+                       "size_bytes":  4174487,
+                       "sha256":  "7012f73e568d03c7f8d9db09485068ccb2c92ebafbaabc36af7e09298dabbc09",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-064.zip"
+                   },
+                   {
+                       "surah":  65,
+                       "file_name":  "urdu-farhat-hashmi-065.zip",
+                       "size_bytes":  4822507,
+                       "sha256":  "94548a24392d2ff157d87ce154a2c2e982f5b48fb080126dc7b1f7867f1eb32c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-065.zip"
+                   },
+                   {
+                       "surah":  66,
+                       "file_name":  "urdu-farhat-hashmi-066.zip",
+                       "size_bytes":  3267078,
+                       "sha256":  "f97a052cfd65875f884fddc4aebcf3270f15ff3765a3aa48c45c4a353d119463",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-066.zip"
+                   },
+                   {
+                       "surah":  67,
+                       "file_name":  "urdu-farhat-hashmi-067.zip",
+                       "size_bytes":  5741154,
+                       "sha256":  "e82e3e5190de25d00ed6d373870de7a70d121ce0f1538822e16cfb4696a037ed",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-067.zip"
+                   },
+                   {
+                       "surah":  68,
+                       "file_name":  "urdu-farhat-hashmi-068.zip",
+                       "size_bytes":  5512742,
+                       "sha256":  "bc30c6f77514a216a4089ccaae672f3c0c822b5e148899e75765fe2da4e4a421",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-068.zip"
+                   },
+                   {
+                       "surah":  69,
+                       "file_name":  "urdu-farhat-hashmi-069.zip",
+                       "size_bytes":  5228260,
+                       "sha256":  "0bc8cfa26ba494df2fa300c9272d091d717f17219265a29c96c4f9820a1bf091",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-069.zip"
+                   },
+                   {
+                       "surah":  70,
+                       "file_name":  "urdu-farhat-hashmi-070.zip",
+                       "size_bytes":  4230700,
+                       "sha256":  "5d257de4223cd1c065d1c1bb6ac88f8472fec4b1b7f984238c48f4a200c6cf9b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-070.zip"
+                   },
+                   {
+                       "surah":  71,
+                       "file_name":  "urdu-farhat-hashmi-071.zip",
+                       "size_bytes":  4393941,
+                       "sha256":  "3d130d0b3c2af1d736b13404925480c2855ebc184efd0dabe62f8e282c2de714",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-071.zip"
+                   },
+                   {
+                       "surah":  72,
+                       "file_name":  "urdu-farhat-hashmi-072.zip",
+                       "size_bytes":  5066856,
+                       "sha256":  "ca22c322acd767398d8fce1aca10a72841109535fd96f3fb52af84791be60e45",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-072.zip"
+                   },
+                   {
+                       "surah":  73,
+                       "file_name":  "urdu-farhat-hashmi-073.zip",
+                       "size_bytes":  3841368,
+                       "sha256":  "e0ed1efe18024f615a1084d715efea0c5a3d776b7be116c9b6e2f2d33b280fec",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-073.zip"
+                   },
+                   {
+                       "surah":  74,
+                       "file_name":  "urdu-farhat-hashmi-074.zip",
+                       "size_bytes":  4573088,
+                       "sha256":  "d53ccaf0e3e7d41617e73fd90b42dc4649feb18dc057dd9202e78c4eb738b6a6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-074.zip"
+                   },
+                   {
+                       "surah":  75,
+                       "file_name":  "urdu-farhat-hashmi-075.zip",
+                       "size_bytes":  3281817,
+                       "sha256":  "cff97740bd95b479d445b20ea5b3c4748da4569952f39cef4bed5a6987fb0c09",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-075.zip"
+                   },
+                   {
+                       "surah":  76,
+                       "file_name":  "urdu-farhat-hashmi-076.zip",
+                       "size_bytes":  4644705,
+                       "sha256":  "75bff8ee382cd7edfe4e5174f2fe53380d228c28fa03e2fd20f0e8d8b3782bec",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-076.zip"
+                   },
+                   {
+                       "surah":  77,
+                       "file_name":  "urdu-farhat-hashmi-077.zip",
+                       "size_bytes":  3832350,
+                       "sha256":  "a207176e0bb8b9d5328c1a8374506b05409b6388a14007cddcbf9ce7ae50252a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-077.zip"
+                   },
+                   {
+                       "surah":  78,
+                       "file_name":  "urdu-farhat-hashmi-078.zip",
+                       "size_bytes":  3436691,
+                       "sha256":  "8abb847aefca348e1079a432f64b08ec2323daa1f342bdf069cf278c81de4578",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-078.zip"
+                   },
+                   {
+                       "surah":  79,
+                       "file_name":  "urdu-farhat-hashmi-079.zip",
+                       "size_bytes":  3794326,
+                       "sha256":  "bf73798adf6725db87f72cd6bda1a25369aac35c5044f7d673668697954dfccf",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-079.zip"
+                   },
+                   {
+                       "surah":  80,
+                       "file_name":  "urdu-farhat-hashmi-080.zip",
+                       "size_bytes":  2971263,
+                       "sha256":  "c09844a5b073776ed9d3a42c20c6cb53268b422185e8745450f290b43921a8b7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-080.zip"
+                   },
+                   {
+                       "surah":  81,
+                       "file_name":  "urdu-farhat-hashmi-081.zip",
+                       "size_bytes":  2205921,
+                       "sha256":  "9d65e556a2dd1b006de85c9f57bbed42e3fa89772201ba22d10c24ac7a300126",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-081.zip"
+                   },
+                   {
+                       "surah":  82,
+                       "file_name":  "urdu-farhat-hashmi-082.zip",
+                       "size_bytes":  1667633,
+                       "sha256":  "6ea14a4a909ce57174c8cb51572257c8499bc91dd46bacd541bd921bb7f1d316",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-082.zip"
+                   },
+                   {
+                       "surah":  83,
+                       "file_name":  "urdu-farhat-hashmi-083.zip",
+                       "size_bytes":  2923282,
+                       "sha256":  "a07aa088d0cb3e7f21a41abecfc384d1a3f95f4aa775f585a338520321131d86",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-083.zip"
+                   },
+                   {
+                       "surah":  84,
+                       "file_name":  "urdu-farhat-hashmi-084.zip",
+                       "size_bytes":  2113243,
+                       "sha256":  "4c06fafcfb97409546e67c01bd96aa815e860e89c5714a45738a4dd11413be84",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-084.zip"
+                   },
+                   {
+                       "surah":  85,
+                       "file_name":  "urdu-farhat-hashmi-085.zip",
+                       "size_bytes":  2140566,
+                       "sha256":  "e23037d4981713ff211ce5a324a6d685f107dd644dc5403808ce29de1dde842d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-085.zip"
+                   },
+                   {
+                       "surah":  86,
+                       "file_name":  "urdu-farhat-hashmi-086.zip",
+                       "size_bytes":  1460031,
+                       "sha256":  "4a90e10290ee6870c104adb479b5b3e1d45ed27a81f92540d0107e19b8ceeee2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-086.zip"
+                   },
+                   {
+                       "surah":  87,
+                       "file_name":  "urdu-farhat-hashmi-087.zip",
+                       "size_bytes":  1756026,
+                       "sha256":  "808ce1afc67aa80d1e7b753a3ce588fe1250f9c2b5c5b7f113fe457b0a6e7ef8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-087.zip"
+                   },
+                   {
+                       "surah":  88,
+                       "file_name":  "urdu-farhat-hashmi-088.zip",
+                       "size_bytes":  2056736,
+                       "sha256":  "7606b4538f84184c6e770ca0a766eceb41d5723c5225563d3e16219d563c81a8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-088.zip"
+                   },
+                   {
+                       "surah":  89,
+                       "file_name":  "urdu-farhat-hashmi-089.zip",
+                       "size_bytes":  2934152,
+                       "sha256":  "4755862f37c32f48d21deedaf055fb3d9db56033778adefa9fdce60b06192491",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-089.zip"
+                   },
+                   {
+                       "surah":  90,
+                       "file_name":  "urdu-farhat-hashmi-090.zip",
+                       "size_bytes":  1991525,
+                       "sha256":  "d5dfaffbe93531f7887f57bc81fafba749304514bb340788c140452280cbb408",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-090.zip"
+                   },
+                   {
+                       "surah":  91,
+                       "file_name":  "urdu-farhat-hashmi-091.zip",
+                       "size_bytes":  1412548,
+                       "sha256":  "c106b5ae4bd7e39bfad321a8c8262446601f183640a41d75d295cedcb0048609",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-091.zip"
+                   },
+                   {
+                       "surah":  92,
+                       "file_name":  "urdu-farhat-hashmi-092.zip",
+                       "size_bytes":  1790553,
+                       "sha256":  "074e07e01d35ce1790bbe033c4298f7b2ad7450a8b63b43a802de3edf7cca214",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-092.zip"
+                   },
+                   {
+                       "surah":  93,
+                       "file_name":  "urdu-farhat-hashmi-093.zip",
+                       "size_bytes":  1195094,
+                       "sha256":  "a538ad9bd08481959272cfeebd1bd2a2d7c3fd84f4c6b9cf4b7166034c10baf2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-093.zip"
+                   },
+                   {
+                       "surah":  94,
+                       "file_name":  "urdu-farhat-hashmi-094.zip",
+                       "size_bytes":  990614,
+                       "sha256":  "660f57c04ca7d7ec47cf8e5186b3c8d27f3b5585c688048ed2f209c9234c9d68",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-094.zip"
+                   },
+                   {
+                       "surah":  95,
+                       "file_name":  "urdu-farhat-hashmi-095.zip",
+                       "size_bytes":  1064608,
+                       "sha256":  "dc8c3f826c49c256b66ca0b4eb834459e61610a029283bbb47f4fb70cfc10d8a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-095.zip"
+                   },
+                   {
+                       "surah":  96,
+                       "file_name":  "urdu-farhat-hashmi-096.zip",
+                       "size_bytes":  1787577,
+                       "sha256":  "f2a20f35d6bb87c22146bf093cd06de6f23b5c4e9abb8a137bc505617d144b5c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-096.zip"
+                   },
+                   {
+                       "surah":  97,
+                       "file_name":  "urdu-farhat-hashmi-097.zip",
+                       "size_bytes":  906746,
+                       "sha256":  "56b40a35f3d1eb12cf2596c7e5874b1e49949b2701ed67db14bbdd1ae8beeb84",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-097.zip"
+                   },
+                   {
+                       "surah":  98,
+                       "file_name":  "urdu-farhat-hashmi-098.zip",
+                       "size_bytes":  1916962,
+                       "sha256":  "2cdf080286db711c60c92d1afa952243bd97fbb3babfb7a94fc3bfcc18794009",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-098.zip"
+                   },
+                   {
+                       "surah":  99,
+                       "file_name":  "urdu-farhat-hashmi-099.zip",
+                       "size_bytes":  1088755,
+                       "sha256":  "2e8795182d2b75bc0b0dec856270496e07fa2240a868167ef8689ac3026722fd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-099.zip"
+                   },
+                   {
+                       "surah":  100,
+                       "file_name":  "urdu-farhat-hashmi-100.zip",
+                       "size_bytes":  1218092,
+                       "sha256":  "f92f411f46299e28d231b145eaea990b1f6404d75eafadc6e13d354ef75415a2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-100.zip"
+                   },
+                   {
+                       "surah":  101,
+                       "file_name":  "urdu-farhat-hashmi-101.zip",
+                       "size_bytes":  1189033,
+                       "sha256":  "e7aa4e447d0e080b2a1c53da60164f5da89b282d53dadcb1ac0c3e25bd3840b7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-101.zip"
+                   },
+                   {
+                       "surah":  102,
+                       "file_name":  "urdu-farhat-hashmi-102.zip",
+                       "size_bytes":  1022394,
+                       "sha256":  "0b31bbb6839674bdda5fc0db5ac8c4bf95fb9072abb045ba07593fda2d993a65",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-102.zip"
+                   },
+                   {
+                       "surah":  103,
+                       "file_name":  "urdu-farhat-hashmi-103.zip",
+                       "size_bytes":  716609,
+                       "sha256":  "f2c06258a4af66f9bef38b71801657f65d5793a81ea1fe79afe37835771738d0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-103.zip"
+                   },
+                   {
+                       "surah":  104,
+                       "file_name":  "urdu-farhat-hashmi-104.zip",
+                       "size_bytes":  1064426,
+                       "sha256":  "cc65370528914e4b001ab73167ac8b5a7c94573825e81c6c4f294db97512a3c0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-104.zip"
+                   },
+                   {
+                       "surah":  105,
+                       "file_name":  "urdu-farhat-hashmi-105.zip",
+                       "size_bytes":  852197,
+                       "sha256":  "0c8358884686ef4b671ed1fadc1844742201a1cf80d9614a5c064c22d3df2712",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-105.zip"
+                   },
+                   {
+                       "surah":  106,
+                       "file_name":  "urdu-farhat-hashmi-106.zip",
+                       "size_bytes":  775260,
+                       "sha256":  "1488a26cf68f24e4565a5bd838d3272d5bfd317e41fe4cbda379d7f3a546f7fe",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-106.zip"
+                   },
+                   {
+                       "surah":  107,
+                       "file_name":  "urdu-farhat-hashmi-107.zip",
+                       "size_bytes":  894143,
+                       "sha256":  "f30e61d979adf4f1e869460b53b14f236b158273b8ed7d5c3cf4291147ffffc0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-107.zip"
+                   },
+                   {
+                       "surah":  108,
+                       "file_name":  "urdu-farhat-hashmi-108.zip",
+                       "size_bytes":  652865,
+                       "sha256":  "9137d5f0abfce9103fff6c4d745fd89662f29d1ee102f2ae5637c49f7302f1e5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-108.zip"
+                   },
+                   {
+                       "surah":  109,
+                       "file_name":  "urdu-farhat-hashmi-109.zip",
+                       "size_bytes":  882632,
+                       "sha256":  "8115781cc07d8bccf51f1aac7a81bff21b0e5c7c9bbe76d873d4c72bc846628c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-109.zip"
+                   },
+                   {
+                       "surah":  110,
+                       "file_name":  "urdu-farhat-hashmi-110.zip",
+                       "size_bytes":  779526,
+                       "sha256":  "96d7deda82bb1e5858061911193ff1fbffadbb999c6f5f56327189ef6c55bd99",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-110.zip"
+                   },
+                   {
+                       "surah":  111,
+                       "file_name":  "urdu-farhat-hashmi-111.zip",
+                       "size_bytes":  823144,
+                       "sha256":  "649871cf6c5a13696ec7b60038bd49b40522f80236a828b235387cb0c9374293",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-111.zip"
+                   },
+                   {
+                       "surah":  112,
+                       "file_name":  "urdu-farhat-hashmi-112.zip",
+                       "size_bytes":  705033,
+                       "sha256":  "33c4b7b8a9cc28dd33ce3051e579d1168eb4af87f8b9049327f307c674f74814",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-112.zip"
+                   },
+                   {
+                       "surah":  113,
+                       "file_name":  "urdu-farhat-hashmi-113.zip",
+                       "size_bytes":  759603,
+                       "sha256":  "382422802d804415cad0b0bb6bcdbbe0603d7e6d854721d9f1ae63a568fe9cdf",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-113.zip"
+                   },
+                   {
+                       "surah":  114,
+                       "file_name":  "urdu-farhat-hashmi-114.zip",
+                       "size_bytes":  800796,
+                       "sha256":  "371d4d564b31bc71258327cad6d776f84ff856ebb79ffdf3279f010c2b5dab7b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-ur-farhat-v1/urdu-farhat-hashmi-114.zip"
+                   }
+               ]
+}
