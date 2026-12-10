@@ -1,0 +1,813 @@
+{
+    "id":  "english-basfar-ibrahim-walk",
+    "language":  "en",
+    "title_en":  "Sheikh Abdullah Basfar + Ibrahim Walk (Arabic \u0026 English)",
+    "title_ur":  "شیخ عبد اللہ بصفر + ابراہیم واک (عربی مع انگریزی)",
+    "type":  "ayah_by_ayah_bilingual",
+    "full_pack":  {
+                      "file_name":  "english-basfar-ibrahim-walk-full.zip",
+                      "size_bytes":  4131038357,
+                      "sha256":  "67e1de004e82645969d0868e222dfd348eac8ceffae89d3f4073a03f8dc2d16c",
+                      "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-full.zip"
+                  },
+    "surahs":  [
+                   {
+                       "surah":  1,
+                       "file_name":  "english-basfar-ibrahim-walk-001.zip",
+                       "size_bytes":  2178096,
+                       "sha256":  "35b0872c63111306a7c10d675be9dfc0bf540fbb54bffa6772cd32130ccb5e41",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-001.zip"
+                   },
+                   {
+                       "surah":  2,
+                       "file_name":  "english-basfar-ibrahim-walk-002.zip",
+                       "size_bytes":  322164926,
+                       "sha256":  "768bfd370cb6d895bd8daec8ebd7132e8fa91a22d1f18b7e40cb770ff55c179c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-002.zip"
+                   },
+                   {
+                       "surah":  3,
+                       "file_name":  "english-basfar-ibrahim-walk-003.zip",
+                       "size_bytes":  181938645,
+                       "sha256":  "0958bc70ddf02056a8f70dbc7c1c2d3c568732082db7ade77307ebfdde189b7c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-003.zip"
+                   },
+                   {
+                       "surah":  4,
+                       "file_name":  "english-basfar-ibrahim-walk-004.zip",
+                       "size_bytes":  191822116,
+                       "sha256":  "bd467652353b2c4a9fc0713eec832ba25924ef9e1f2207db84edc5daf95be195",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-004.zip"
+                   },
+                   {
+                       "surah":  5,
+                       "file_name":  "english-basfar-ibrahim-walk-005.zip",
+                       "size_bytes":  144568066,
+                       "sha256":  "bdbed017a70a7aabf67999b29c1abaaa12d8aeffd64cb7f232f71405a6f365ea",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-005.zip"
+                   },
+                   {
+                       "surah":  6,
+                       "file_name":  "english-basfar-ibrahim-walk-006.zip",
+                       "size_bytes":  164475918,
+                       "sha256":  "ed3058ba912f66644c14379d137e0872e24b6b44fcf1b3778caefb60308ca6d3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-006.zip"
+                   },
+                   {
+                       "surah":  7,
+                       "file_name":  "english-basfar-ibrahim-walk-007.zip",
+                       "size_bytes":  173362813,
+                       "sha256":  "c9f5c192dc21f443a4f9b034c4d7988a23bda6298597ba54283afd66d9e896b9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-007.zip"
+                   },
+                   {
+                       "surah":  8,
+                       "file_name":  "english-basfar-ibrahim-walk-008.zip",
+                       "size_bytes":  64730726,
+                       "sha256":  "35ddc06d8ee9466ebbac1a9f7bb07171592b7758fe0376bd11e0a14a7a6df3f6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-008.zip"
+                   },
+                   {
+                       "surah":  9,
+                       "file_name":  "english-basfar-ibrahim-walk-009.zip",
+                       "size_bytes":  132862940,
+                       "sha256":  "8e528d456c07d9063fcd32a4a9c950bdcd3996f9da526f342585f83c59d6bcc7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-009.zip"
+                   },
+                   {
+                       "surah":  10,
+                       "file_name":  "english-basfar-ibrahim-walk-010.zip",
+                       "size_bytes":  99356998,
+                       "sha256":  "bb0dedc6b0441c27b9c20cde211e2270ca9b8293a0ce30c2ff50bb7204f65fe3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-010.zip"
+                   },
+                   {
+                       "surah":  11,
+                       "file_name":  "english-basfar-ibrahim-walk-011.zip",
+                       "size_bytes":  101778030,
+                       "sha256":  "2e82b95b82b6f765bb3aa6a23ada13e14105f5736736ad4e6cfe332b374335c0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-011.zip"
+                   },
+                   {
+                       "surah":  12,
+                       "file_name":  "english-basfar-ibrahim-walk-012.zip",
+                       "size_bytes":  91908307,
+                       "sha256":  "851a34d90cb55501cca4e8f719f99fa399fe12a0286ec2c5e0494e0ca8aee245",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-012.zip"
+                   },
+                   {
+                       "surah":  13,
+                       "file_name":  "english-basfar-ibrahim-walk-013.zip",
+                       "size_bytes":  44080267,
+                       "sha256":  "c7677175904cb73a98f0afd73d550842c949be9531399115f3b2fa02aaa0572f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-013.zip"
+                   },
+                   {
+                       "surah":  14,
+                       "file_name":  "english-basfar-ibrahim-walk-014.zip",
+                       "size_bytes":  43146748,
+                       "sha256":  "0fad07a86b26383aea7d4bcf02f4d201919cf0a31271b443e70ee40a73af5ab6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-014.zip"
+                   },
+                   {
+                       "surah":  15,
+                       "file_name":  "english-basfar-ibrahim-walk-015.zip",
+                       "size_bytes":  36368506,
+                       "sha256":  "e801c398b2d0df3e4ed67af8d6875052ecb686c010aedba7a431fa0c53ed537d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-015.zip"
+                   },
+                   {
+                       "surah":  16,
+                       "file_name":  "english-basfar-ibrahim-walk-016.zip",
+                       "size_bytes":  97426295,
+                       "sha256":  "5d6db741fb00dfdab39a43e59986b9c89d30e95cbeab3acf4c51d6193aa5dddc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-016.zip"
+                   },
+                   {
+                       "surah":  17,
+                       "file_name":  "english-basfar-ibrahim-walk-017.zip",
+                       "size_bytes":  85194014,
+                       "sha256":  "1ddb2e28838965a1be29af041416086e84a5345f44dd64218abfcc9da96e8e46",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-017.zip"
+                   },
+                   {
+                       "surah":  18,
+                       "file_name":  "english-basfar-ibrahim-walk-018.zip",
+                       "size_bytes":  85856558,
+                       "sha256":  "56e2eacfdf246ac1ba91e785d01759a1f743f3803a6073070e326cbd4697d218",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-018.zip"
+                   },
+                   {
+                       "surah":  19,
+                       "file_name":  "english-basfar-ibrahim-walk-019.zip",
+                       "size_bytes":  53233011,
+                       "sha256":  "86c9145e34e1e453750cd0ae295cffe35cd723e8c75efdac17e92f0688c38f86",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-019.zip"
+                   },
+                   {
+                       "surah":  20,
+                       "file_name":  "english-basfar-ibrahim-walk-020.zip",
+                       "size_bytes":  69583143,
+                       "sha256":  "2ee008c3b68f0bb404023a33ccdca3d2e0c4f3fffb5d917b8b7f89363a26d441",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-020.zip"
+                   },
+                   {
+                       "surah":  21,
+                       "file_name":  "english-basfar-ibrahim-walk-021.zip",
+                       "size_bytes":  61469144,
+                       "sha256":  "bff764eebb4840a5b3a18cd4c7384248c31104d1d510b351ae8466e50ced1761",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-021.zip"
+                   },
+                   {
+                       "surah":  22,
+                       "file_name":  "english-basfar-ibrahim-walk-022.zip",
+                       "size_bytes":  64666197,
+                       "sha256":  "09e5e664cd5cde592eafe139a0d0511856370b3de316f91fa4e994fc9177719b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-022.zip"
+                   },
+                   {
+                       "surah":  23,
+                       "file_name":  "english-basfar-ibrahim-walk-023.zip",
+                       "size_bytes":  55361906,
+                       "sha256":  "72d24c95080e9933df8d804aac6af24e5ed3546784292787c5f7dcaf1afe1bfa",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-023.zip"
+                   },
+                   {
+                       "surah":  24,
+                       "file_name":  "english-basfar-ibrahim-walk-024.zip",
+                       "size_bytes":  69385216,
+                       "sha256":  "52a7167ac08ca8e10b484acbf9bd5d24cfb67fce81b61b6a96eba164651875cd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-024.zip"
+                   },
+                   {
+                       "surah":  25,
+                       "file_name":  "english-basfar-ibrahim-walk-025.zip",
+                       "size_bytes":  46706452,
+                       "sha256":  "d317aeb9f79b5f102a469c623a20220f242f73f2ab15c2e37c2c6023acde2199",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-025.zip"
+                   },
+                   {
+                       "surah":  26,
+                       "file_name":  "english-basfar-ibrahim-walk-026.zip",
+                       "size_bytes":  75850519,
+                       "sha256":  "6dacad3f040a144445abfd3b0bc81666943bb362fa0931d25eab17fcef2a3bdd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-026.zip"
+                   },
+                   {
+                       "surah":  27,
+                       "file_name":  "english-basfar-ibrahim-walk-027.zip",
+                       "size_bytes":  63174113,
+                       "sha256":  "027981fba36b1664aaeade1730bf7898f4e7c8a021ceabf070d10365c82a7bfb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-027.zip"
+                   },
+                   {
+                       "surah":  28,
+                       "file_name":  "english-basfar-ibrahim-walk-028.zip",
+                       "size_bytes":  75850375,
+                       "sha256":  "16c4bf9f8d90fa7e63ca59d562af7c462f8ed51b3b4b3518bc615adbe4a5bccf",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-028.zip"
+                   },
+                   {
+                       "surah":  29,
+                       "file_name":  "english-basfar-ibrahim-walk-029.zip",
+                       "size_bytes":  54417181,
+                       "sha256":  "827133e2ade03af31b41a3afe5ffcb0f1595c502ea60ffc9669ccab243f58da4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-029.zip"
+                   },
+                   {
+                       "surah":  30,
+                       "file_name":  "english-basfar-ibrahim-walk-030.zip",
+                       "size_bytes":  44249629,
+                       "sha256":  "e66dea0ccb0aadf0b4e96046e207029c733e0ccdc120a8534fb62626c54549e4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-030.zip"
+                   },
+                   {
+                       "surah":  31,
+                       "file_name":  "english-basfar-ibrahim-walk-031.zip",
+                       "size_bytes":  27994774,
+                       "sha256":  "14a795efa13c4437c92075714af0b6acb1972f50beee12707f45979b871038e8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-031.zip"
+                   },
+                   {
+                       "surah":  32,
+                       "file_name":  "english-basfar-ibrahim-walk-032.zip",
+                       "size_bytes":  19594742,
+                       "sha256":  "ec2360f52f9f3632127997f031a55b39ad9de5a3cecee2d3253d6601d2864fda",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-032.zip"
+                   },
+                   {
+                       "surah":  33,
+                       "file_name":  "english-basfar-ibrahim-walk-033.zip",
+                       "size_bytes":  68650475,
+                       "sha256":  "43688babe370f3491772dd8776e71de2a662b6c59ecef1d21215374b156c956e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-033.zip"
+                   },
+                   {
+                       "surah":  34,
+                       "file_name":  "english-basfar-ibrahim-walk-034.zip",
+                       "size_bytes":  43918460,
+                       "sha256":  "22d1b191a06ef6de3e8e975d296caba86d90b95c2a2ca23ba3d368f177cccf8a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-034.zip"
+                   },
+                   {
+                       "surah":  35,
+                       "file_name":  "english-basfar-ibrahim-walk-035.zip",
+                       "size_bytes":  41228328,
+                       "sha256":  "1eb09c2c990a9daf19adf8aca16e41b70ca1e75f85ec0b9d46fd886fa85203c0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-035.zip"
+                   },
+                   {
+                       "surah":  36,
+                       "file_name":  "english-basfar-ibrahim-walk-036.zip",
+                       "size_bytes":  39890713,
+                       "sha256":  "cc33079296c62fb31daba166eec62a076a250401468ed3078ac6cbafe30952ba",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-036.zip"
+                   },
+                   {
+                       "surah":  37,
+                       "file_name":  "english-basfar-ibrahim-walk-037.zip",
+                       "size_bytes":  50898712,
+                       "sha256":  "8caae5a546e842d25185b5e541231ef2507cb6bbb6a1e56b0d702669b69826b4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-037.zip"
+                   },
+                   {
+                       "surah":  38,
+                       "file_name":  "english-basfar-ibrahim-walk-038.zip",
+                       "size_bytes":  39163205,
+                       "sha256":  "0aa9aaf160aac46d9f46b4937ca907f47e7d1d8c7675935b8dc2f0c561429a76",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-038.zip"
+                   },
+                   {
+                       "surah":  39,
+                       "file_name":  "english-basfar-ibrahim-walk-039.zip",
+                       "size_bytes":  60538980,
+                       "sha256":  "ac39a3f8011ba3ab87cc9ffbdb92e1369c73366f6f205f284e4cc771f0c9d767",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-039.zip"
+                   },
+                   {
+                       "surah":  40,
+                       "file_name":  "english-basfar-ibrahim-walk-040.zip",
+                       "size_bytes":  64221329,
+                       "sha256":  "d666aa12b82515990abe17f70f5f3ed43e1363d64ba1763ca017fb94bc32882f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-040.zip"
+                   },
+                   {
+                       "surah":  41,
+                       "file_name":  "english-basfar-ibrahim-walk-041.zip",
+                       "size_bytes":  42907695,
+                       "sha256":  "866ed3497406ecc84bfcd906bd2cd81fb4bbfebf6d3e35b48569930f7cd99ea0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-041.zip"
+                   },
+                   {
+                       "surah":  42,
+                       "file_name":  "english-basfar-ibrahim-walk-042.zip",
+                       "size_bytes":  44433043,
+                       "sha256":  "0c018b091ce62bec6f4c0a80474b40ef7bb25b99933b505441b970f10ee04004",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-042.zip"
+                   },
+                   {
+                       "surah":  43,
+                       "file_name":  "english-basfar-ibrahim-walk-043.zip",
+                       "size_bytes":  45070106,
+                       "sha256":  "24877526b84ed671e911d8d8a9c54f4370190e3d405b9ace42716fc77ec96b11",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-043.zip"
+                   },
+                   {
+                       "surah":  44,
+                       "file_name":  "english-basfar-ibrahim-walk-044.zip",
+                       "size_bytes":  20010163,
+                       "sha256":  "497fc85e6dec015020953a022bd93e842604f84fec47994157f6974ba1b300af",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-044.zip"
+                   },
+                   {
+                       "surah":  45,
+                       "file_name":  "english-basfar-ibrahim-walk-045.zip",
+                       "size_bytes":  24605704,
+                       "sha256":  "e8bc8033a0e65a7a216112ecd86bbe14d9d062e187f4f8619f4dacefc19af735",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-045.zip"
+                   },
+                   {
+                       "surah":  46,
+                       "file_name":  "english-basfar-ibrahim-walk-046.zip",
+                       "size_bytes":  32425021,
+                       "sha256":  "1a45716e0c80871491f5cc67a0d3010881702625fd2b1af6d0f621eb39ccb5b2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-046.zip"
+                   },
+                   {
+                       "surah":  47,
+                       "file_name":  "english-basfar-ibrahim-walk-047.zip",
+                       "size_bytes":  27366128,
+                       "sha256":  "8e7f0e9663d46399a1ef8c7ba96bb0729ddad5ffadfe9e3dfd63361160ec02cb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-047.zip"
+                   },
+                   {
+                       "surah":  48,
+                       "file_name":  "english-basfar-ibrahim-walk-048.zip",
+                       "size_bytes":  28726640,
+                       "sha256":  "bad6c37547f4c2d556298f68fedb631dbef28093b315ef48de81fecccc703150",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-048.zip"
+                   },
+                   {
+                       "surah":  49,
+                       "file_name":  "english-basfar-ibrahim-walk-049.zip",
+                       "size_bytes":  18374319,
+                       "sha256":  "0f89c493d1aab4d357d6f67dd5c242c5efe3e0126d2ce4a2582cd743f4da7501",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-049.zip"
+                   },
+                   {
+                       "surah":  50,
+                       "file_name":  "english-basfar-ibrahim-walk-050.zip",
+                       "size_bytes":  19351736,
+                       "sha256":  "3da4a5263bd09e2d9d657e3b70a50a393a35977d8ef6fc4bb7c74f9976ab3ea3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-050.zip"
+                   },
+                   {
+                       "surah":  51,
+                       "file_name":  "english-basfar-ibrahim-walk-051.zip",
+                       "size_bytes":  19498098,
+                       "sha256":  "a2e2d64032f65a704b12c266b7692ae38a83d6a05ba4efec95b5c2c106941c9e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-051.zip"
+                   },
+                   {
+                       "surah":  52,
+                       "file_name":  "english-basfar-ibrahim-walk-052.zip",
+                       "size_bytes":  17123505,
+                       "sha256":  "219dc40bea83be39dae7e52dfd3b8edf29a400fe2ebc32da7d5e3526152178f0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-052.zip"
+                   },
+                   {
+                       "surah":  53,
+                       "file_name":  "english-basfar-ibrahim-walk-053.zip",
+                       "size_bytes":  18285214,
+                       "sha256":  "dbb1499d0a65d40b3a63710e4644c9b44fdf8aa2979d383bb9a5d9ed9615e68c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-053.zip"
+                   },
+                   {
+                       "surah":  54,
+                       "file_name":  "english-basfar-ibrahim-walk-054.zip",
+                       "size_bytes":  18202119,
+                       "sha256":  "2e39706c3a42a7887ebe11b6d2f7ba1910af4378141e83c6e56eaed23d38a3b7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-054.zip"
+                   },
+                   {
+                       "surah":  55,
+                       "file_name":  "english-basfar-ibrahim-walk-055.zip",
+                       "size_bytes":  21319920,
+                       "sha256":  "60d93a3414f3b36e5038be6bcd7439354cbfe3925b841fb72a1e24f66bfbb9e6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-055.zip"
+                   },
+                   {
+                       "surah":  56,
+                       "file_name":  "english-basfar-ibrahim-walk-056.zip",
+                       "size_bytes":  24440353,
+                       "sha256":  "8e5aa2aad0305a884f2a9803bbb52b9f3e0d25851d4675a1be7c003f6a645325",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-056.zip"
+                   },
+                   {
+                       "surah":  57,
+                       "file_name":  "english-basfar-ibrahim-walk-057.zip",
+                       "size_bytes":  30770785,
+                       "sha256":  "31a7b489fd222fca8af19cd02218d1a016547b54e32fab86e625513dd2188d41",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-057.zip"
+                   },
+                   {
+                       "surah":  58,
+                       "file_name":  "english-basfar-ibrahim-walk-058.zip",
+                       "size_bytes":  23897525,
+                       "sha256":  "da8123592bd9e6aa211c836d196373a1c103742776590b274acabfddbbf62fc8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-058.zip"
+                   },
+                   {
+                       "surah":  59,
+                       "file_name":  "english-basfar-ibrahim-walk-059.zip",
+                       "size_bytes":  23444010,
+                       "sha256":  "76b0103aaa81e4571206c72b692f40073f74b53626dcc91176d55ca4404524d1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-059.zip"
+                   },
+                   {
+                       "surah":  60,
+                       "file_name":  "english-basfar-ibrahim-walk-060.zip",
+                       "size_bytes":  18653481,
+                       "sha256":  "5b3e23ebff6a881a50e462cb5a20e38095ff371fcc4df5bcd6f1d1066be284f6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-060.zip"
+                   },
+                   {
+                       "surah":  61,
+                       "file_name":  "english-basfar-ibrahim-walk-061.zip",
+                       "size_bytes":  15623535,
+                       "sha256":  "46c816107c7305d46ee691c473e7515a953357795f12dd1bb90fbbe817fbd0bf",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-061.zip"
+                   },
+                   {
+                       "surah":  62,
+                       "file_name":  "english-basfar-ibrahim-walk-062.zip",
+                       "size_bytes":  9048737,
+                       "sha256":  "508c87cdbf6cbc7db6db8aaa8ea7bcf41a32182cfe5587d534713eb6ff2ee6c8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-062.zip"
+                   },
+                   {
+                       "surah":  63,
+                       "file_name":  "english-basfar-ibrahim-walk-063.zip",
+                       "size_bytes":  9463214,
+                       "sha256":  "a86d45e869329cd2be8ce67753de47adcfbc6db5f05567e95fb1bc20dde0e92d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-063.zip"
+                   },
+                   {
+                       "surah":  64,
+                       "file_name":  "english-basfar-ibrahim-walk-064.zip",
+                       "size_bytes":  12500899,
+                       "sha256":  "9731f96af900989ecd39b456a7ad71c2dc9a27fedb2bd2d4811c512887497706",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-064.zip"
+                   },
+                   {
+                       "surah":  65,
+                       "file_name":  "english-basfar-ibrahim-walk-065.zip",
+                       "size_bytes":  14989484,
+                       "sha256":  "8028a8cd396e265b4c7ac329f559f8705ed23a638e8839303a9d779706d0f188",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-065.zip"
+                   },
+                   {
+                       "surah":  66,
+                       "file_name":  "english-basfar-ibrahim-walk-066.zip",
+                       "size_bytes":  14390672,
+                       "sha256":  "f63009f273b1fbaf25c2f4f8cdb2ecc6711d30515c5fc2b2aecf17a29369e261",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-066.zip"
+                   },
+                   {
+                       "surah":  67,
+                       "file_name":  "english-basfar-ibrahim-walk-067.zip",
+                       "size_bytes":  16722908,
+                       "sha256":  "e5a9837ac1314c80deaf8311ebd8b44d5571793f289c81361c81b6fd618bcc49",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-067.zip"
+                   },
+                   {
+                       "surah":  68,
+                       "file_name":  "english-basfar-ibrahim-walk-068.zip",
+                       "size_bytes":  16970577,
+                       "sha256":  "f932d05b4a0ab272ef90e6d9692a148cc1e6e80a2d114c274f40bad13a0e9be4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-068.zip"
+                   },
+                   {
+                       "surah":  69,
+                       "file_name":  "english-basfar-ibrahim-walk-069.zip",
+                       "size_bytes":  15271945,
+                       "sha256":  "a5eb816210d1331c30146fc2093a5debb0790a62e64c26b9c2ae9d4816edc342",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-069.zip"
+                   },
+                   {
+                       "surah":  70,
+                       "file_name":  "english-basfar-ibrahim-walk-070.zip",
+                       "size_bytes":  12380733,
+                       "sha256":  "6b4f89412f5e21304e907e80f687ca9d6e6e20c435fd002de6c1d6b74f993174",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-070.zip"
+                   },
+                   {
+                       "surah":  71,
+                       "file_name":  "english-basfar-ibrahim-walk-071.zip",
+                       "size_bytes":  11711205,
+                       "sha256":  "387678e477031d6f521a2b031778dfec1f81e8166c7ded8643fb6ffd3c1d4923",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-071.zip"
+                   },
+                   {
+                       "surah":  72,
+                       "file_name":  "english-basfar-ibrahim-walk-072.zip",
+                       "size_bytes":  13847541,
+                       "sha256":  "877fa23c08134cec4a08f5dbbe5ebef5e808363d11ee4525352080b12d294dcc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-072.zip"
+                   },
+                   {
+                       "surah":  73,
+                       "file_name":  "english-basfar-ibrahim-walk-073.zip",
+                       "size_bytes":  10439035,
+                       "sha256":  "03d7fce6b8ab7af1997ae0a42a75ef245c479bf9c8434a96b97eb7a87a30342e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-073.zip"
+                   },
+                   {
+                       "surah":  74,
+                       "file_name":  "english-basfar-ibrahim-walk-074.zip",
+                       "size_bytes":  14500346,
+                       "sha256":  "85d2b4a645449029d4ea102142617f290c6fef652e46983ca1f78fa681b63563",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-074.zip"
+                   },
+                   {
+                       "surah":  75,
+                       "file_name":  "english-basfar-ibrahim-walk-075.zip",
+                       "size_bytes":  9357547,
+                       "sha256":  "c470a3743c79e77ae98b04979dd5ce4824da83061a398d9e2a360ce6c8b61db2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-075.zip"
+                   },
+                   {
+                       "surah":  76,
+                       "file_name":  "english-basfar-ibrahim-walk-076.zip",
+                       "size_bytes":  13725925,
+                       "sha256":  "da6a0d3c0ca62c50c2bbf79eb35bad79f3ad423f8ff170f4e00a0d0056cf58d2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-076.zip"
+                   },
+                   {
+                       "surah":  77,
+                       "file_name":  "english-basfar-ibrahim-walk-077.zip",
+                       "size_bytes":  11689858,
+                       "sha256":  "fb3401249d178e64bf8043a2bd76439448e806c1880b6e9d0554130d241d3430",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-077.zip"
+                   },
+                   {
+                       "surah":  78,
+                       "file_name":  "english-basfar-ibrahim-walk-078.zip",
+                       "size_bytes":  10945828,
+                       "sha256":  "99ccd48a7b9e89f1cbfe7e10e3aa46c0ed11933318828b68749fcd029f52dbd3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-078.zip"
+                   },
+                   {
+                       "surah":  79,
+                       "file_name":  "english-basfar-ibrahim-walk-079.zip",
+                       "size_bytes":  10677533,
+                       "sha256":  "24aa5f85944ef0701051dcb9777e0086326379210880fcba2af968a9ad06bf81",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-079.zip"
+                   },
+                   {
+                       "surah":  80,
+                       "file_name":  "english-basfar-ibrahim-walk-080.zip",
+                       "size_bytes":  8534067,
+                       "sha256":  "523237eb61cf1b449881639a2a72fdf54b6c2ef6b2a997b11e0c26b96f42b09d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-080.zip"
+                   },
+                   {
+                       "surah":  81,
+                       "file_name":  "english-basfar-ibrahim-walk-081.zip",
+                       "size_bytes":  6248087,
+                       "sha256":  "c818d5fed61b0acffbba34d29849cd5adb84d530bd57a9ac192e93dddca85c8f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-081.zip"
+                   },
+                   {
+                       "surah":  82,
+                       "file_name":  "english-basfar-ibrahim-walk-082.zip",
+                       "size_bytes":  4604251,
+                       "sha256":  "a7b05671fd0de463ecc8b7f7eedb0e6d7378e10edcf07539fa252b8c80ae35c0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-082.zip"
+                   },
+                   {
+                       "surah":  83,
+                       "file_name":  "english-basfar-ibrahim-walk-083.zip",
+                       "size_bytes":  10374920,
+                       "sha256":  "047f84a87b69d1f7c9fa98e9209999e872730bc1434e22c2fb4f1cbeb1f76318",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-083.zip"
+                   },
+                   {
+                       "surah":  84,
+                       "file_name":  "english-basfar-ibrahim-walk-084.zip",
+                       "size_bytes":  6240921,
+                       "sha256":  "95caaa3bb6675ae3ef4140d37ac8e8aea1d4b59ff44a6b5cb7b941e50461735b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-084.zip"
+                   },
+                   {
+                       "surah":  85,
+                       "file_name":  "english-basfar-ibrahim-walk-085.zip",
+                       "size_bytes":  6265312,
+                       "sha256":  "30f38a62ee620a15a9866ca8b94cc4a672a2453853c28a3dbd1ec894bc1b1a8e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-085.zip"
+                   },
+                   {
+                       "surah":  86,
+                       "file_name":  "english-basfar-ibrahim-walk-086.zip",
+                       "size_bytes":  3601163,
+                       "sha256":  "9f2cbe168db5d8a5c181a560426f6523cee43096195b733de73511e6cda55fc7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-086.zip"
+                   },
+                   {
+                       "surah":  87,
+                       "file_name":  "english-basfar-ibrahim-walk-087.zip",
+                       "size_bytes":  4170349,
+                       "sha256":  "86feb8e44c43c84db8860a5a736273a47993952aabf6f1c1569e522194f19ff8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-087.zip"
+                   },
+                   {
+                       "surah":  88,
+                       "file_name":  "english-basfar-ibrahim-walk-088.zip",
+                       "size_bytes":  5325669,
+                       "sha256":  "cbb0c1fb1c023671290c0cd462ac7c74d5bced0b97eeae78549df559ed7dfbf3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-088.zip"
+                   },
+                   {
+                       "surah":  89,
+                       "file_name":  "english-basfar-ibrahim-walk-089.zip",
+                       "size_bytes":  8201525,
+                       "sha256":  "8cfbbb44ce1e704d01061f01aa4d0cdc056e7fb7b94786a2acc791e026436fcd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-089.zip"
+                   },
+                   {
+                       "surah":  90,
+                       "file_name":  "english-basfar-ibrahim-walk-090.zip",
+                       "size_bytes":  4438933,
+                       "sha256":  "b8e50183d7317d0de0750e811f19be739b4f846aef2a9b763b685b0dc38dc1d7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-090.zip"
+                   },
+                   {
+                       "surah":  91,
+                       "file_name":  "english-basfar-ibrahim-walk-091.zip",
+                       "size_bytes":  3448349,
+                       "sha256":  "1b0beb288c30d095a3a53b31e914ec075ae667a443a55d21107cc940db5d57c4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-091.zip"
+                   },
+                   {
+                       "surah":  92,
+                       "file_name":  "english-basfar-ibrahim-walk-092.zip",
+                       "size_bytes":  4470519,
+                       "sha256":  "589097743e930bc5390375a1dd6b7d1bafba15c138137441d919d026fefbb8a5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-092.zip"
+                   },
+                   {
+                       "surah":  93,
+                       "file_name":  "english-basfar-ibrahim-walk-093.zip",
+                       "size_bytes":  2355777,
+                       "sha256":  "4de33b1ef3f31e776909127534a0f3cd2f5a2940f0ccd010aea6fb6ae3b91476",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-093.zip"
+                   },
+                   {
+                       "surah":  94,
+                       "file_name":  "english-basfar-ibrahim-walk-094.zip",
+                       "size_bytes":  1556882,
+                       "sha256":  "7537b3553c1828cfe09fa5a00be5290cde1229faa0853fc4062e842f29eecba9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-094.zip"
+                   },
+                   {
+                       "surah":  95,
+                       "file_name":  "english-basfar-ibrahim-walk-095.zip",
+                       "size_bytes":  2024648,
+                       "sha256":  "d0789306b49fd41ff4fdc77cae038537ca9a138cada4da08c3d458bfc06643f1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-095.zip"
+                   },
+                   {
+                       "surah":  96,
+                       "file_name":  "english-basfar-ibrahim-walk-096.zip",
+                       "size_bytes":  3990382,
+                       "sha256":  "baa15f5b0b026277de4fe893f98356847eef6aa97828ac2daab9acec4bc406c6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-096.zip"
+                   },
+                   {
+                       "surah":  97,
+                       "file_name":  "english-basfar-ibrahim-walk-097.zip",
+                       "size_bytes":  1504786,
+                       "sha256":  "24cb61263af60502c61f9dee6f4d5e636ec0e3d54c65160e3d5c953e06811d43",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-097.zip"
+                   },
+                   {
+                       "surah":  98,
+                       "file_name":  "english-basfar-ibrahim-walk-098.zip",
+                       "size_bytes":  4674497,
+                       "sha256":  "6a89b32053072bf9fd16ccc59b5c09f3a785c5d8bca1fb61152bb6f6d6c682bc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-098.zip"
+                   },
+                   {
+                       "surah":  99,
+                       "file_name":  "english-basfar-ibrahim-walk-099.zip",
+                       "size_bytes":  1960686,
+                       "sha256":  "77851d341266451585aba64978e94ddf6e20adc389a1758af2efe657f6bc0f84",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-099.zip"
+                   },
+                   {
+                       "surah":  100,
+                       "file_name":  "english-basfar-ibrahim-walk-100.zip",
+                       "size_bytes":  2436036,
+                       "sha256":  "83f76df9c071c4ed82247c3a168d825fee0810c1b983ddd45f3cc83262808128",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-100.zip"
+                   },
+                   {
+                       "surah":  101,
+                       "file_name":  "english-basfar-ibrahim-walk-101.zip",
+                       "size_bytes":  2247302,
+                       "sha256":  "ad880a38b94fac8ffaf601af96ecdd8473eb22f45ae7e30a0df5b701ca525ad8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-101.zip"
+                   },
+                   {
+                       "surah":  102,
+                       "file_name":  "english-basfar-ibrahim-walk-102.zip",
+                       "size_bytes":  1801423,
+                       "sha256":  "53041ffd8ff1ddbe1e3dc4c9a855acf7c9d2ee32f2719e2134a71fb71c4503f3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-102.zip"
+                   },
+                   {
+                       "surah":  103,
+                       "file_name":  "english-basfar-ibrahim-walk-103.zip",
+                       "size_bytes":  836538,
+                       "sha256":  "3a89afa529591fd3814fe040186d458bc4fc3e732387e00cf27c61d14d75dee7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-103.zip"
+                   },
+                   {
+                       "surah":  104,
+                       "file_name":  "english-basfar-ibrahim-walk-104.zip",
+                       "size_bytes":  1937092,
+                       "sha256":  "a880311824db18fab5a2be7ee05e070c6b7bf2e9138812636596cdf11077171b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-104.zip"
+                   },
+                   {
+                       "surah":  105,
+                       "file_name":  "english-basfar-ibrahim-walk-105.zip",
+                       "size_bytes":  1274033,
+                       "sha256":  "df6d106aa4cac377a272956488df8070f20a96fb69991e78faeca618182b4c00",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-105.zip"
+                   },
+                   {
+                       "surah":  106,
+                       "file_name":  "english-basfar-ibrahim-walk-106.zip",
+                       "size_bytes":  1121442,
+                       "sha256":  "a1fef9b08dc56798bf7535fa54c3b9f3efcb57bcc8719517657a9012c88ecddb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-106.zip"
+                   },
+                   {
+                       "surah":  107,
+                       "file_name":  "english-basfar-ibrahim-walk-107.zip",
+                       "size_bytes":  1487053,
+                       "sha256":  "2cb24b83036961eeaad1dad509c4df4c9aed666cecded130b2fec2821c5c697e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-107.zip"
+                   },
+                   {
+                       "surah":  108,
+                       "file_name":  "english-basfar-ibrahim-walk-108.zip",
+                       "size_bytes":  679157,
+                       "sha256":  "089514cabd6f3abeacd7b660ff43dfae97fb559964b89e53665711c4c1968449",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-108.zip"
+                   },
+                   {
+                       "surah":  109,
+                       "file_name":  "english-basfar-ibrahim-walk-109.zip",
+                       "size_bytes":  1345747,
+                       "sha256":  "00e0876c530ce589cf8f473d53f499e7a929eddd773d0b5f7996afe31680f8fa",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-109.zip"
+                   },
+                   {
+                       "surah":  110,
+                       "file_name":  "english-basfar-ibrahim-walk-110.zip",
+                       "size_bytes":  1016495,
+                       "sha256":  "da55f70d53bf58d42aad59da44f6198fc6da4d26a575558b41eb8ffaf7b755bc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-110.zip"
+                   },
+                   {
+                       "surah":  111,
+                       "file_name":  "english-basfar-ibrahim-walk-111.zip",
+                       "size_bytes":  1245188,
+                       "sha256":  "afb6ed193e9bcf7ec4d721e7b3a63ad6a1efc1a4e4e3e7c76b1d53b917662061",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-111.zip"
+                   },
+                   {
+                       "surah":  112,
+                       "file_name":  "english-basfar-ibrahim-walk-112.zip",
+                       "size_bytes":  715744,
+                       "sha256":  "121fa8d879266160f8dbe9652e9acf72a7bf63fa71f4d8ea062dbedf420c3263",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-112.zip"
+                   },
+                   {
+                       "surah":  113,
+                       "file_name":  "english-basfar-ibrahim-walk-113.zip",
+                       "size_bytes":  1124802,
+                       "sha256":  "5f37b774648147bd00ede281d03d3d2c918da0c53229d2c98d16fb2be917413a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-113.zip"
+                   },
+                   {
+                       "surah":  114,
+                       "file_name":  "english-basfar-ibrahim-walk-114.zip",
+                       "size_bytes":  1390888,
+                       "sha256":  "9cbc8ea39d45bb9ab139037d6dd95de2f4ce84539d9e6d6e4eaf4ba7f19f209a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-basfar-walk-v1/english-basfar-ibrahim-walk-114.zip"
+                   }
+               ]
+}

@@ -1,0 +1,836 @@
+{
+    "id":  "tafseer-ur-dr-israr-ahmed",
+    "language":  "ur",
+    "title_en":  "Dr. Israr Ahmed (Bayan-ul-Quran Audio Tafseer)",
+    "title_ur":  "ڈاکٹر اسرار احمد (بیان القرآن آڈیو تفسیر)",
+    "type":  "surah_by_surah",
+    "extras":  [
+                   {
+                       "id":  "intro",
+                       "title_en":  "Introduction (Deebacha)",
+                       "title_ur":  "دیباچہ (تعارف بیان القرآن)",
+                       "file_name":  "dr-israr-000-intro.mp3",
+                       "size_bytes":  40615529,
+                       "sha256":  "ce6bd5d6099ce2534406f667d6950dd5546083ede10a3d2a0f9fa0fc86e2feef",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-000-intro.mp3"
+                   },
+                   {
+                       "id":  "dua",
+                       "title_en":  "Dua - Salat Al-Witr",
+                       "title_ur":  "دعا صلوٰۃ الوتر",
+                       "file_name":  "dr-israr-extra-dua.mp3",
+                       "size_bytes":  1194628,
+                       "sha256":  "bfbb34c61cddbba739ecb99aed221c62d1be9bcd2eafa6c9c8f114c28dd7a880",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-extra-dua.mp3"
+                   },
+                   {
+                       "id":  "ending",
+                       "title_en":  "Ending Speech (Ikhtitami Bayan)",
+                       "title_ur":  "اختتامی تقریر",
+                       "file_name":  "dr-israr-extra-ending.mp3",
+                       "size_bytes":  15618632,
+                       "sha256":  "ffe6625a81fb59f687c6c1630e683a1929abf782a7d986e8dcdb9cd802d054ee",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-extra-ending.mp3"
+                   }
+               ],
+    "surahs":  [
+                   {
+                       "surah":  1,
+                       "file_name":  "dr-israr-001.mp3",
+                       "size_bytes":  7017488,
+                       "sha256":  "e48f5332002d9fa68ad86a602f6f0b1959d3074e2f5dea1e244e579c007a71a7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-001.mp3"
+                   },
+                   {
+                       "surah":  2,
+                       "file_name":  "dr-israr-002.mp3",
+                       "size_bytes":  117000713,
+                       "sha256":  "ffad0e01a86025d543aff5a6832daa4b650abc213e8aee3868ae3bcff148bcac",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-002.mp3"
+                   },
+                   {
+                       "surah":  3,
+                       "file_name":  "dr-israr-003.mp3",
+                       "size_bytes":  44428897,
+                       "sha256":  "391074c57bed094c750c7c96bd71ca9f0b8e41289dbcedd00772fc3e3a7a8d8f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-003.mp3"
+                   },
+                   {
+                       "surah":  4,
+                       "file_name":  "dr-israr-004.mp3",
+                       "size_bytes":  51153761,
+                       "sha256":  "15385aac27ad86d99480007fd9e36e40d4624b00e163baf7cbf813dfa0740c95",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-004.mp3"
+                   },
+                   {
+                       "surah":  5,
+                       "file_name":  "dr-israr-005.mp3",
+                       "size_bytes":  31774061,
+                       "sha256":  "9364e0948b8c8db35eed5919b8ae7a4ff21c2446cc506d47edca3f26635bece9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-005.mp3"
+                   },
+                   {
+                       "surah":  6,
+                       "file_name":  "dr-israr-006.mp3",
+                       "size_bytes":  40102549,
+                       "sha256":  "3207a839b39597bdf756743d28f1dd6fdabd3c8240c54e4527678c1761aa01b3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-006.mp3"
+                   },
+                   {
+                       "surah":  7,
+                       "file_name":  "dr-israr-007.mp3",
+                       "size_bytes":  45183845,
+                       "sha256":  "0dffd12d795d3c54518dc6608ce163db1346f1c7ee1c0e044f36c063bd13c5ff",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-007.mp3"
+                   },
+                   {
+                       "surah":  8,
+                       "file_name":  "dr-israr-008.mp3",
+                       "size_bytes":  20822457,
+                       "sha256":  "55943aa1ce1e3fcd1143dd6afa282fc626c5859611ff8524efc00cdb82b730a2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-008.mp3"
+                   },
+                   {
+                       "surah":  9,
+                       "file_name":  "dr-israr-009.mp3",
+                       "size_bytes":  31066457,
+                       "sha256":  "ee4f09f34c5a9b95582931c24e9e9528abd2179ec4cb471f9e013af6c9a38f5f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-009.mp3"
+                   },
+                   {
+                       "surah":  10,
+                       "file_name":  "dr-israr-010.mp3",
+                       "size_bytes":  16923742,
+                       "sha256":  "38fbf37d9e9100d74e0cebbfd97ba97a33302918e56cb17127230dad0bd34d9b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-010.mp3"
+                   },
+                   {
+                       "surah":  11,
+                       "file_name":  "dr-israr-011.mp3",
+                       "size_bytes":  20269104,
+                       "sha256":  "3e530d2eec3d47ce778081979a566310f48c847dfb24b8fa97368ef29945e934",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-011.mp3"
+                   },
+                   {
+                       "surah":  12,
+                       "file_name":  "dr-israr-012.mp3",
+                       "size_bytes":  16623442,
+                       "sha256":  "efc10334209f3424755e420d68ff6fa34411bc53d729ff4b51ca57f3868ff919",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-012.mp3"
+                   },
+                   {
+                       "surah":  13,
+                       "file_name":  "dr-israr-013.mp3",
+                       "size_bytes":  7294484,
+                       "sha256":  "db6dac1ba981c7412ee1cc631c02241e98ba4b98e60d05a8599ab737579fdb00",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-013.mp3"
+                   },
+                   {
+                       "surah":  14,
+                       "file_name":  "dr-israr-014.mp3",
+                       "size_bytes":  9570270,
+                       "sha256":  "7abdae0a8b759399b3fe74aab7939b5c40460982d4105f1e86bf776ee2d74b23",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-014.mp3"
+                   },
+                   {
+                       "surah":  15,
+                       "file_name":  "dr-israr-015.mp3",
+                       "size_bytes":  12622564,
+                       "sha256":  "818544fb69a3399e60a32c07e555d6f511a4cd58a64b50c472766261a369d6cc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-015.mp3"
+                   },
+                   {
+                       "surah":  16,
+                       "file_name":  "dr-israr-016.mp3",
+                       "size_bytes":  20967641,
+                       "sha256":  "94e213691866cb8e614690194141a3bad5f54bf54ed000d195ef58ceee8c75f2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-016.mp3"
+                   },
+                   {
+                       "surah":  17,
+                       "file_name":  "dr-israr-017.mp3",
+                       "size_bytes":  24830825,
+                       "sha256":  "6889b158292020654ab081004f80d3aab12ab16aa2e1fa405ba2393bbe21a5eb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-017.mp3"
+                   },
+                   {
+                       "surah":  18,
+                       "file_name":  "dr-israr-018.mp3",
+                       "size_bytes":  23704434,
+                       "sha256":  "f228729442239d1490048c69dd7699cc7edd5aed6ac43b15a613f8ff809e26fd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-018.mp3"
+                   },
+                   {
+                       "surah":  19,
+                       "file_name":  "dr-israr-019.mp3",
+                       "size_bytes":  11822438,
+                       "sha256":  "c3d1fcc141e6c9f80f2402616b337e8915fe0499fb8580af8e90c0d54de9c82d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-019.mp3"
+                   },
+                   {
+                       "surah":  20,
+                       "file_name":  "dr-israr-020.mp3",
+                       "size_bytes":  12371248,
+                       "sha256":  "ae9e6375c0a52e7412d830a47f47eb16c661bf4f9e13de27762c56ce5c4ab96b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-020.mp3"
+                   },
+                   {
+                       "surah":  21,
+                       "file_name":  "dr-israr-021.mp3",
+                       "size_bytes":  14109708,
+                       "sha256":  "37de7b7e9f297f727a04ae153d214851060744fed90390f04a4a782aa9801e06",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-021.mp3"
+                   },
+                   {
+                       "surah":  22,
+                       "file_name":  "dr-israr-022.mp3",
+                       "size_bytes":  18348590,
+                       "sha256":  "14e2af228eb6617396e8f9ed6b300820fed2eaeb9f4157bca9c5152de8c160a6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-022.mp3"
+                   },
+                   {
+                       "surah":  23,
+                       "file_name":  "dr-israr-023.mp3",
+                       "size_bytes":  11208590,
+                       "sha256":  "e4bc06c4e254f3d5999322789452e350f2eb46641b4ee0ae920014673330c7e5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-023.mp3"
+                   },
+                   {
+                       "surah":  24,
+                       "file_name":  "dr-israr-024.mp3",
+                       "size_bytes":  16433904,
+                       "sha256":  "bf3eb1a902cfcf092780c8c17f6c207f5d6edeee6268775b01e85470183ea50a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-024.mp3"
+                   },
+                   {
+                       "surah":  25,
+                       "file_name":  "dr-israr-025.mp3",
+                       "size_bytes":  11707264,
+                       "sha256":  "65a11d30fd4143a4b6e6eec74aa9f72e14d0e097bafe0fc90a6751f63fc03a22",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-025.mp3"
+                   },
+                   {
+                       "surah":  26,
+                       "file_name":  "dr-israr-026.mp3",
+                       "size_bytes":  10948944,
+                       "sha256":  "0270fa6d35294077ac90abb4817a825b3ed71b652222457ecba6f18746b5ef1a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-026.mp3"
+                   },
+                   {
+                       "surah":  27,
+                       "file_name":  "dr-israr-027.mp3",
+                       "size_bytes":  9588676,
+                       "sha256":  "16cb742f584473ec30b3dec7011a4ccd9eeb3e465dad24fed88ff2fda8f336a9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-027.mp3"
+                   },
+                   {
+                       "surah":  28,
+                       "file_name":  "dr-israr-028.mp3",
+                       "size_bytes":  17333298,
+                       "sha256":  "55efcd8b4adb143ed8406558585e4a874c673eab84aa098d6dfddbfe89bc074a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-028.mp3"
+                   },
+                   {
+                       "surah":  29,
+                       "file_name":  "dr-israr-029.mp3",
+                       "size_bytes":  12766456,
+                       "sha256":  "cae26fdda548caba42bd4afb4d87b361fd459d117d75722d8389b8019544ec8c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-029.mp3"
+                   },
+                   {
+                       "surah":  30,
+                       "file_name":  "dr-israr-030.mp3",
+                       "size_bytes":  8208492,
+                       "sha256":  "a7f726231427a38e4c16b9818393c96eb4e468471af0347ad86eeee63bf4f9b8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-030.mp3"
+                   },
+                   {
+                       "surah":  31,
+                       "file_name":  "dr-israr-031.mp3",
+                       "size_bytes":  7551938,
+                       "sha256":  "f15c54cbdf4aa6c8af24da3ac1ef2822884c6a5aa4a4ff39d2a57d0a5dce5e7a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-031.mp3"
+                   },
+                   {
+                       "surah":  32,
+                       "file_name":  "dr-israr-032.mp3",
+                       "size_bytes":  3737848,
+                       "sha256":  "328260aea25fd692eebda915db857cf08cf6bede6b7b8baf7ce9b74b416cf894",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-032.mp3"
+                   },
+                   {
+                       "surah":  33,
+                       "file_name":  "dr-israr-033.mp3",
+                       "size_bytes":  20951494,
+                       "sha256":  "33ae56a8c9cfed3b0243e389389cd54e9c3c682deeaf4fb12b7f39e1c5e6cf09",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-033.mp3"
+                   },
+                   {
+                       "surah":  34,
+                       "file_name":  "dr-israr-034.mp3",
+                       "size_bytes":  8643836,
+                       "sha256":  "9d891d114e3e7b0f85e10feb1b02333936ee09a1a6f4556685cc55c1233799c4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-034.mp3"
+                   },
+                   {
+                       "surah":  35,
+                       "file_name":  "dr-israr-035.mp3",
+                       "size_bytes":  6124334,
+                       "sha256":  "749cbdc92236fcb7ffe2b3121aa7ccebea6b7a36723011b8ebf8ff21e548b26f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-035.mp3"
+                   },
+                   {
+                       "surah":  36,
+                       "file_name":  "dr-israr-036.mp3",
+                       "size_bytes":  7218462,
+                       "sha256":  "266c9795a92f120222830a342cd44eacd6e151348a4bea58b6bf5b118d6860d4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-036.mp3"
+                   },
+                   {
+                       "surah":  37,
+                       "file_name":  "dr-israr-037.mp3",
+                       "size_bytes":  11705440,
+                       "sha256":  "9fbf59fd36ffaec80c3e0b380c9330e10ad0967456476e9a2fd1fee42743dacc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-037.mp3"
+                   },
+                   {
+                       "surah":  38,
+                       "file_name":  "dr-israr-038.mp3",
+                       "size_bytes":  11151374,
+                       "sha256":  "a310ec13d0cf86cb247dd5d0fe30db49a43b2cb08511cd5a69dbe0e09a87dd76",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-038.mp3"
+                   },
+                   {
+                       "surah":  39,
+                       "file_name":  "dr-israr-039.mp3",
+                       "size_bytes":  12740812,
+                       "sha256":  "2964791fb208fb64c2b5204802abe32a3b67417337b5e484cbd39b7bef98af42",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-039.mp3"
+                   },
+                   {
+                       "surah":  40,
+                       "file_name":  "dr-israr-040.mp3",
+                       "size_bytes":  11406028,
+                       "sha256":  "2bd8ced2339442552fb0e14b6ec2b47dfc468fc0e614eb1d5c7ebdf9f6cca303",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-040.mp3"
+                   },
+                   {
+                       "surah":  41,
+                       "file_name":  "dr-israr-041.mp3",
+                       "size_bytes":  9515846,
+                       "sha256":  "68a737220b0b0812d3ceb8d65cb9c34f3d5dfb40dac58c0ffe8a00cdebe8a8a5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-041.mp3"
+                   },
+                   {
+                       "surah":  42,
+                       "file_name":  "dr-israr-042.mp3",
+                       "size_bytes":  12294128,
+                       "sha256":  "e570022bdf42b37f10cd3e2a7623351fbd1d71e0a06193afa39e6e4dcfc1737d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-042.mp3"
+                   },
+                   {
+                       "surah":  43,
+                       "file_name":  "dr-israr-043.mp3",
+                       "size_bytes":  6806370,
+                       "sha256":  "5f15532c2850b6ba2ac5a134a14f8c01f3dfa7c3863a123eeb225066a0d11fcc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-043.mp3"
+                   },
+                   {
+                       "surah":  44,
+                       "file_name":  "dr-israr-044.mp3",
+                       "size_bytes":  4907016,
+                       "sha256":  "9ebd85155d90a6cb97cf3b2739e57e6298bb3ac6ed85a51b4c2be9d875219259",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-044.mp3"
+                   },
+                   {
+                       "surah":  45,
+                       "file_name":  "dr-israr-045.mp3",
+                       "size_bytes":  5209182,
+                       "sha256":  "1c023ff64a1b0cf52b3f6333ee9fa8a0127d876380c71e0ea8dd29d3af4e7670",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-045.mp3"
+                   },
+                   {
+                       "surah":  46,
+                       "file_name":  "dr-israr-046.mp3",
+                       "size_bytes":  7655788,
+                       "sha256":  "30b371e215ad06191c3d1beb2474c192f11dffe8b2d26e349812a5070451d17d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-046.mp3"
+                   },
+                   {
+                       "surah":  47,
+                       "file_name":  "dr-israr-047.mp3",
+                       "size_bytes":  8272673,
+                       "sha256":  "378e35de602bc032c49f9b4eac23fe089f86179ca2d7791c8b72b216eeed3979",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-047.mp3"
+                   },
+                   {
+                       "surah":  48,
+                       "file_name":  "dr-israr-048.mp3",
+                       "size_bytes":  9281462,
+                       "sha256":  "f7473379abf1b7d7b320f16de82aa95f6d96394b635ae569c2baf45487facfae",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-048.mp3"
+                   },
+                   {
+                       "surah":  49,
+                       "file_name":  "dr-israr-049.mp3",
+                       "size_bytes":  6622706,
+                       "sha256":  "a3984207d239c7dadae1773c55687290aa873e59cf7ef398c6306805f3bf821e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-049.mp3"
+                   },
+                   {
+                       "surah":  50,
+                       "file_name":  "dr-israr-050.mp3",
+                       "size_bytes":  7699978,
+                       "sha256":  "46b20d1f30ece32b53d6246dcc94faada06895692cdbef14753bdf2bbf5d8f0d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-050.mp3"
+                   },
+                   {
+                       "surah":  51,
+                       "file_name":  "dr-israr-051.mp3",
+                       "size_bytes":  3971852,
+                       "sha256":  "56ae4fa029b7018cffadc1e7dbe0630e7d9c8bf36e6e6c2a93449aa58e6ef710",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-051.mp3"
+                   },
+                   {
+                       "surah":  52,
+                       "file_name":  "dr-israr-052.mp3",
+                       "size_bytes":  4157068,
+                       "sha256":  "504457ceb6522b4266be678874af151cf6955244e928d6d5083a2d1017b340da",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-052.mp3"
+                   },
+                   {
+                       "surah":  53,
+                       "file_name":  "dr-israr-053.mp3",
+                       "size_bytes":  6497538,
+                       "sha256":  "7c4a793a73ad1f6ad625c2b017060f2dd7935a408b4b884de1ca34f2e8ec7dc9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-053.mp3"
+                   },
+                   {
+                       "surah":  54,
+                       "file_name":  "dr-israr-054.mp3",
+                       "size_bytes":  4791834,
+                       "sha256":  "47e25e91d775f0290f125846e2ccb851334d6b5170d37ac77988a733e7fdec7d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-054.mp3"
+                   },
+                   {
+                       "surah":  55,
+                       "file_name":  "dr-israr-055.mp3",
+                       "size_bytes":  7270572,
+                       "sha256":  "6f753cf3055a9507a1b5e2d94527cde7e94a874eb405affe5f45a81141edb131",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-055.mp3"
+                   },
+                   {
+                       "surah":  56,
+                       "file_name":  "dr-israr-056.mp3",
+                       "size_bytes":  7229806,
+                       "sha256":  "a19602c0fe671d1935e386f3288bf833d49048e790ba61fbc1406ce8ad051ab3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-056.mp3"
+                   },
+                   {
+                       "surah":  57,
+                       "file_name":  "dr-israr-057.mp3",
+                       "size_bytes":  19059696,
+                       "sha256":  "9f8864ef3f23647feaa44d4d7453863be0dcba2e2751d5f799767170639494e5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-057.mp3"
+                   },
+                   {
+                       "surah":  58,
+                       "file_name":  "dr-israr-058.mp3",
+                       "size_bytes":  7404010,
+                       "sha256":  "3c62cfdd392562e0b6e82be3c067700649f55b8ce38ed86b3ade12f376b15130",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-058.mp3"
+                   },
+                   {
+                       "surah":  59,
+                       "file_name":  "dr-israr-059.mp3",
+                       "size_bytes":  10192242,
+                       "sha256":  "5550bf9d0963c648a14c349f4ddac9aeb0b6952701715950238d86b67054cf63",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-059.mp3"
+                   },
+                   {
+                       "surah":  60,
+                       "file_name":  "dr-israr-060.mp3",
+                       "size_bytes":  5190668,
+                       "sha256":  "726f9f547587efdefafaab4748b5e41c117973a610fa6b5dee7d32a681318c4a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-060.mp3"
+                   },
+                   {
+                       "surah":  61,
+                       "file_name":  "dr-israr-061.mp3",
+                       "size_bytes":  6121472,
+                       "sha256":  "4ea8842d552f0173ce991444fe89af12b893e15957c343e9e7e04b1ac2ee6969",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-061.mp3"
+                   },
+                   {
+                       "surah":  62,
+                       "file_name":  "dr-israr-062.mp3",
+                       "size_bytes":  4599608,
+                       "sha256":  "6fa06219dfa171502d2d160ff9cb1ff97be69efbce7173090c1772ed16eeffbf",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-062.mp3"
+                   },
+                   {
+                       "surah":  63,
+                       "file_name":  "dr-israr-063.mp3",
+                       "size_bytes":  5121728,
+                       "sha256":  "2c8c8936104a5e1eb75352fd081ef1be19e12fc3b512c93d9ebf7dea0939bab7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-063.mp3"
+                   },
+                   {
+                       "surah":  64,
+                       "file_name":  "dr-israr-064.mp3",
+                       "size_bytes":  5476144,
+                       "sha256":  "7d5298a2b39bf8fd0737d274fef261946987600d32ab015b7d49b06e223dce23",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-064.mp3"
+                   },
+                   {
+                       "surah":  65,
+                       "file_name":  "dr-israr-065.mp3",
+                       "size_bytes":  4467616,
+                       "sha256":  "fe730c26fdbb1cd852b85ed4e5b3e5f862b30b2558102c07946932d14511383d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-065.mp3"
+                   },
+                   {
+                       "surah":  66,
+                       "file_name":  "dr-israr-066.mp3",
+                       "size_bytes":  4703542,
+                       "sha256":  "967a4356ba8e44d0a29c09b0faea197f6e1c4ab3cb818e6668d1403e7579b623",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-066.mp3"
+                   },
+                   {
+                       "surah":  67,
+                       "file_name":  "dr-israr-067.mp3",
+                       "size_bytes":  3761564,
+                       "sha256":  "2bc6eeee710b45bc7a9964aa440f868094bb233f85ae9ea349bb6f566feee388",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-067.mp3"
+                   },
+                   {
+                       "surah":  68,
+                       "file_name":  "dr-israr-068.mp3",
+                       "size_bytes":  4323932,
+                       "sha256":  "e9de1dd01f3fa9970242afc14b912586569752b246d521b2adebbcb8b253675f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-068.mp3"
+                   },
+                   {
+                       "surah":  69,
+                       "file_name":  "dr-israr-069.mp3",
+                       "size_bytes":  2013736,
+                       "sha256":  "c157c7962e9d58085bb70918861bf525ce7a08a93bea90c03f9e298706253dbc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-069.mp3"
+                   },
+                   {
+                       "surah":  70,
+                       "file_name":  "dr-israr-070.mp3",
+                       "size_bytes":  3208610,
+                       "sha256":  "865ebecae161f9c48b436e2c89b3309d4e84863b5c341afe96494699819670b9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-070.mp3"
+                   },
+                   {
+                       "surah":  71,
+                       "file_name":  "dr-israr-071.mp3",
+                       "size_bytes":  2549912,
+                       "sha256":  "74190246487802bcb4373e34e5b1b9ddd228f357ad7c828020e221711c5cf4e8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-071.mp3"
+                   },
+                   {
+                       "surah":  72,
+                       "file_name":  "dr-israr-072.mp3",
+                       "size_bytes":  3577022,
+                       "sha256":  "796ae35b410041e55811bbe72ddeeaf9ee287b5d0cf10029030a970c980792fd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-072.mp3"
+                   },
+                   {
+                       "surah":  73,
+                       "file_name":  "dr-israr-073.mp3",
+                       "size_bytes":  2716348,
+                       "sha256":  "cce18023d75b6d52ef30d239a5cdd11231a89e022daa96805c3ee2fdbe2aab0a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-073.mp3"
+                   },
+                   {
+                       "surah":  74,
+                       "file_name":  "dr-israr-074.mp3",
+                       "size_bytes":  5635228,
+                       "sha256":  "87024dc5a52cb2326dc54749a2e4990e47f717a64bd56074d5e87145626abe50",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-074.mp3"
+                   },
+                   {
+                       "surah":  75,
+                       "file_name":  "dr-israr-075.mp3",
+                       "size_bytes":  2666848,
+                       "sha256":  "3720c7e528c4c50819673d502cd34d54666ee8c30b0a502e11205816e4645c06",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-075.mp3"
+                   },
+                   {
+                       "surah":  76,
+                       "file_name":  "dr-israr-076.mp3",
+                       "size_bytes":  2413508,
+                       "sha256":  "0911f0dcbdd8e97bb9ab01ff5bff61322cbc40f70e849e6be80652e384f497eb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-076.mp3"
+                   },
+                   {
+                       "surah":  77,
+                       "file_name":  "dr-israr-077.mp3",
+                       "size_bytes":  2187186,
+                       "sha256":  "8ee6a0b090736892de9775b217b5b3b6e26ecdac0769834a8cd5819f9602ced9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-077.mp3"
+                   },
+                   {
+                       "surah":  78,
+                       "file_name":  "dr-israr-078.mp3",
+                       "size_bytes":  1590550,
+                       "sha256":  "adc858bab49b3b25a7eab191e2b22d06064bf06eca1ede9cfaaced57ebb69acf",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-078.mp3"
+                   },
+                   {
+                       "surah":  79,
+                       "file_name":  "dr-israr-079.mp3",
+                       "size_bytes":  2816858,
+                       "sha256":  "604f92954590a824426d233a26a66db212b823570a1c40534e829f6bb071fe08",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-079.mp3"
+                   },
+                   {
+                       "surah":  80,
+                       "file_name":  "dr-israr-080.mp3",
+                       "size_bytes":  2771708,
+                       "sha256":  "26662b86d3465e8525df00eb81b6adf13c57bf9eca6c6cd7b4afc94900458b76",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-080.mp3"
+                   },
+                   {
+                       "surah":  81,
+                       "file_name":  "dr-israr-081.mp3",
+                       "size_bytes":  2143043,
+                       "sha256":  "65d7682e49a5029abc577f9afa338e3a571d5bf922bd7da382e3bea1ae371577",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-081.mp3"
+                   },
+                   {
+                       "surah":  82,
+                       "file_name":  "dr-israr-082.mp3",
+                       "size_bytes":  1569460,
+                       "sha256":  "3d442738912cf0d14f848cb0edd68daad2d9541df2d1fad5eb51b32493384afc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-082.mp3"
+                   },
+                   {
+                       "surah":  83,
+                       "file_name":  "dr-israr-083.mp3",
+                       "size_bytes":  2311678,
+                       "sha256":  "b72e83674a5ab3eef72d414f33c25c4f72e0a9c77e8aa53cd090da5b003d42e2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-083.mp3"
+                   },
+                   {
+                       "surah":  84,
+                       "file_name":  "dr-israr-084.mp3",
+                       "size_bytes":  4945146,
+                       "sha256":  "12211d86b5bdcb840643667278db81845994f8dc8e25321a7011e8e29f069be9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-084.mp3"
+                   },
+                   {
+                       "surah":  85,
+                       "file_name":  "dr-israr-085.mp3",
+                       "size_bytes":  1609884,
+                       "sha256":  "f34decae6985e6892c7da05dc491be9eaf2553d9a4c73a5ec613357f5dd1f7e6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-085.mp3"
+                   },
+                   {
+                       "surah":  86,
+                       "file_name":  "dr-israr-086.mp3",
+                       "size_bytes":  727378,
+                       "sha256":  "5e89a3d0b4e5ecfc16f0bff3d8034154d2d4919d69164f17ad09758e1f5422ef",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-086.mp3"
+                   },
+                   {
+                       "surah":  87,
+                       "file_name":  "dr-israr-087.mp3",
+                       "size_bytes":  3096532,
+                       "sha256":  "3ddc488316e7a08a71b86d80bcf9fa3cd8bc0a25f257b40182aebfe75da54074",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-087.mp3"
+                   },
+                   {
+                       "surah":  88,
+                       "file_name":  "dr-israr-088.mp3",
+                       "size_bytes":  1783538,
+                       "sha256":  "3fe80ae4cca16affa7891431fd824ab9b9aa5804803b0e6189c500113f11b87a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-088.mp3"
+                   },
+                   {
+                       "surah":  89,
+                       "file_name":  "dr-israr-089.mp3",
+                       "size_bytes":  3101684,
+                       "sha256":  "34c5337699d2f8635099f173c96134f2386d8d5e5452843e393d4c8f576bb8c4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-089.mp3"
+                   },
+                   {
+                       "surah":  90,
+                       "file_name":  "dr-israr-090.mp3",
+                       "size_bytes":  2210290,
+                       "sha256":  "4d9cf5c5cbd7b6a6ad0967869e0df89afab9309e865eab7d28e52ddfab33ed1f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-090.mp3"
+                   },
+                   {
+                       "surah":  91,
+                       "file_name":  "dr-israr-091.mp3",
+                       "size_bytes":  2922982,
+                       "sha256":  "7c9647f5316653d22098a2e9f380ff76d72e009fa5731db76090c5d03307b6c2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-091.mp3"
+                   },
+                   {
+                       "surah":  92,
+                       "file_name":  "dr-israr-092.mp3",
+                       "size_bytes":  3620444,
+                       "sha256":  "f1393ee808a9c0c79a5287b96017c34d8e7dc1c09e87dcca4b2a51622161e595",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-092.mp3"
+                   },
+                   {
+                       "surah":  93,
+                       "file_name":  "dr-israr-093.mp3",
+                       "size_bytes":  1794704,
+                       "sha256":  "df0ef4a4c8e2fa5786e89fbaac4c3dad4a102d57a288ad13bae052e6169151d8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-093.mp3"
+                   },
+                   {
+                       "surah":  94,
+                       "file_name":  "dr-israr-094.mp3",
+                       "size_bytes":  1533640,
+                       "sha256":  "1986ea131059d13cc0ac2d351cb7a09e2cbdb00bb86c0b291bc697bc3a4aa2aa",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-094.mp3"
+                   },
+                   {
+                       "surah":  95,
+                       "file_name":  "dr-israr-095.mp3",
+                       "size_bytes":  1074020,
+                       "sha256":  "ac8e67183e7dafd420c09b70633e0ea52b3bc28314dfc311389a54ffc3a34735",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-095.mp3"
+                   },
+                   {
+                       "surah":  96,
+                       "file_name":  "dr-israr-096.mp3",
+                       "size_bytes":  2207480,
+                       "sha256":  "44fbec8bc7f9f3152f91c3704a472635331702959fb6f0cb9e0810169be2dedd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-096.mp3"
+                   },
+                   {
+                       "surah":  97,
+                       "file_name":  "dr-israr-097.mp3",
+                       "size_bytes":  547088,
+                       "sha256":  "fb2860fcc24dc2dda6bb94f4fc0583cc92361ff107825f85f2c2d9dc33f2948c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-097.mp3"
+                   },
+                   {
+                       "surah":  98,
+                       "file_name":  "dr-israr-098.mp3",
+                       "size_bytes":  1580656,
+                       "sha256":  "d98b0b8c3116aa85687654bda1909b62d90a2871259c3a4ab075c65f8c8bfa32",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-098.mp3"
+                   },
+                   {
+                       "surah":  99,
+                       "file_name":  "dr-israr-099.mp3",
+                       "size_bytes":  2175302,
+                       "sha256":  "b9a868a4d202fedce509ccbb5569faf2946db28269584b5851917bcaeb3ad63f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-099.mp3"
+                   },
+                   {
+                       "surah":  100,
+                       "file_name":  "dr-israr-100.mp3",
+                       "size_bytes":  831932,
+                       "sha256":  "166bb1d3142e271efed618088c8ee08af124444200fdd5ea6e81fd5b0b52b22a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-100.mp3"
+                   },
+                   {
+                       "surah":  101,
+                       "file_name":  "dr-israr-101.mp3",
+                       "size_bytes":  560630,
+                       "sha256":  "e454f21662fec5148409b8fac4d10e9885dbb12fd1fc872efc3a00593e55e1bd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-101.mp3"
+                   },
+                   {
+                       "surah":  102,
+                       "file_name":  "dr-israr-102.mp3",
+                       "size_bytes":  681158,
+                       "sha256":  "ef4daf6a323f104b520ddaf940b554ee8b70158818ea25f67bc235eaaddf8a4b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-102.mp3"
+                   },
+                   {
+                       "surah":  103,
+                       "file_name":  "dr-israr-103.mp3",
+                       "size_bytes":  518898,
+                       "sha256":  "be1a8aca728f01e1405c358224802eceb550026447ab4408a5ae85ebb2b282fb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-103.mp3"
+                   },
+                   {
+                       "surah":  104,
+                       "file_name":  "dr-israr-104.mp3",
+                       "size_bytes":  943996,
+                       "sha256":  "db4f1d55714229d0d090752e4c313802f396641c4855c73db7f277f783185ea7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-104.mp3"
+                   },
+                   {
+                       "surah":  105,
+                       "file_name":  "dr-israr-105.mp3",
+                       "size_bytes":  751856,
+                       "sha256":  "2dbe041142bd345266741924f2173b9af2413f2cf04b64e70feef3ec3b2a22ed",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-105.mp3"
+                   },
+                   {
+                       "surah":  106,
+                       "file_name":  "dr-israr-106.mp3",
+                       "size_bytes":  911412,
+                       "sha256":  "a16b1e4b2031cf92ea519b98281f90816d1293fc87a5d5526324cb9de4f63a88",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-106.mp3"
+                   },
+                   {
+                       "surah":  107,
+                       "file_name":  "dr-israr-107.mp3",
+                       "size_bytes":  932724,
+                       "sha256":  "21125fa334b61524fee5dac69bf55b5dcce8f56df59b4c35c07e8b593dccf6eb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-107.mp3"
+                   },
+                   {
+                       "surah":  108,
+                       "file_name":  "dr-israr-108.mp3",
+                       "size_bytes":  659700,
+                       "sha256":  "944fda379601fbf8e19c000b04507a7aaea90165db83841327766ee8351d92cd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-108.mp3"
+                   },
+                   {
+                       "surah":  109,
+                       "file_name":  "dr-israr-109.mp3",
+                       "size_bytes":  476536,
+                       "sha256":  "4b451da8564ec8897169d33a71f6431b29b9d1975bbfec4215e514552e4bfc88",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-109.mp3"
+                   },
+                   {
+                       "surah":  110,
+                       "file_name":  "dr-israr-110.mp3",
+                       "size_bytes":  514112,
+                       "sha256":  "3fe561c915b974488939b6fb05e9b0fc7c226d7256f5e384f6bbf389054fc389",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-110.mp3"
+                   },
+                   {
+                       "surah":  111,
+                       "file_name":  "dr-israr-111.mp3",
+                       "size_bytes":  1296460,
+                       "sha256":  "7b1f72986ac30f13bc42664982333bd10ebda0a47c3c66ed16ef00d53ec1d66b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-111.mp3"
+                   },
+                   {
+                       "surah":  112,
+                       "file_name":  "dr-israr-112.mp3",
+                       "size_bytes":  714422,
+                       "sha256":  "25cec35209f0b4cb2f2c6a90551a038764b320b0c9256f64e39eb13072fc9b75",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-112.mp3"
+                   },
+                   {
+                       "surah":  113,
+                       "file_name":  "dr-israr-113.mp3",
+                       "size_bytes":  1345822,
+                       "sha256":  "87bafccb02e423263b7da0a50349083d574a584c17a85ddae0047b8aec1dc57f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-113.mp3"
+                   },
+                   {
+                       "surah":  114,
+                       "file_name":  "dr-israr-114.mp3",
+                       "size_bytes":  2700572,
+                       "sha256":  "13d55163e49b4c65896219ec741506de7e176a4e00aab613efe9f1ee2b7ae256",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/tafseer-ur-dr-israr-v1/dr-israr-114.mp3"
+                   }
+               ]
+}

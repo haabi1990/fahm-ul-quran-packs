@@ -1,0 +1,813 @@
+{
+    "id":  "english-ibrahim-walk",
+    "language":  "en",
+    "title_en":  "Ibrahim Walk (Saheeh International - English Only)",
+    "title_ur":  "ابراہیم واک (صحيح انٹرنیشنل - انگریزی)",
+    "type":  "ayah_by_ayah",
+    "full_pack":  {
+                      "file_name":  "english-ibrahim-walk-full.zip",
+                      "size_bytes":  1566047236,
+                      "sha256":  "3ed11c8ffe43e9e8eb95860b7a8aa6df16a5371d22f2d22b61b66dd4b623ec9a",
+                      "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-full.zip"
+                  },
+    "surahs":  [
+                   {
+                       "surah":  1,
+                       "file_name":  "english-ibrahim-walk-001.zip",
+                       "size_bytes":  1041534,
+                       "sha256":  "202291db3f4746e9cd952edf129d9a53118888b3a7058b30f7ccf0a740334672",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-001.zip"
+                   },
+                   {
+                       "surah":  2,
+                       "file_name":  "english-ibrahim-walk-002.zip",
+                       "size_bytes":  118915741,
+                       "sha256":  "cf71c0c1cb305021becfd527ade5d75accb41131b84708225ca7a68bd3f000ec",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-002.zip"
+                   },
+                   {
+                       "surah":  3,
+                       "file_name":  "english-ibrahim-walk-003.zip",
+                       "size_bytes":  68993708,
+                       "sha256":  "224c3ddc30a85bd2b650ab007e0847666376aeda5ffc4649974dfff0d07be9d2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-003.zip"
+                   },
+                   {
+                       "surah":  4,
+                       "file_name":  "english-ibrahim-walk-004.zip",
+                       "size_bytes":  72076412,
+                       "sha256":  "6cf0b174da145428ed460ab54b2c8e5f286e266d4999277704c806020bf77232",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-004.zip"
+                   },
+                   {
+                       "surah":  5,
+                       "file_name":  "english-ibrahim-walk-005.zip",
+                       "size_bytes":  52240024,
+                       "sha256":  "f9a13e661f0d57bf93cdf25a3908a19736e4269fe4741fa428f490f72dadf83b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-005.zip"
+                   },
+                   {
+                       "surah":  6,
+                       "file_name":  "english-ibrahim-walk-006.zip",
+                       "size_bytes":  59757105,
+                       "sha256":  "5ef3aae95eafc93e17dfb0e84bfcda9d6d9374d737a1a9cb53624e6043d8fb8c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-006.zip"
+                   },
+                   {
+                       "surah":  7,
+                       "file_name":  "english-ibrahim-walk-007.zip",
+                       "size_bytes":  63665924,
+                       "sha256":  "a9fdc98419ba31ff80f3f8ce552efe76646b212ef2e24654596e123edcd9659f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-007.zip"
+                   },
+                   {
+                       "surah":  8,
+                       "file_name":  "english-ibrahim-walk-008.zip",
+                       "size_bytes":  23573583,
+                       "sha256":  "7117e02dcceaaab4652b0a99bde4db91772a1d5d3c2c451323ff1cf83a9af9be",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-008.zip"
+                   },
+                   {
+                       "surah":  9,
+                       "file_name":  "english-ibrahim-walk-009.zip",
+                       "size_bytes":  49509437,
+                       "sha256":  "0e90475e600b01936570c6288d1a6c663a6f0ec5a8f9b54d8d5400a7a922ddc4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-009.zip"
+                   },
+                   {
+                       "surah":  10,
+                       "file_name":  "english-ibrahim-walk-010.zip",
+                       "size_bytes":  34396548,
+                       "sha256":  "ecab18af7d006692b3acd16d5bde19adda79e3ba05f1652db10461fde0476f84",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-010.zip"
+                   },
+                   {
+                       "surah":  11,
+                       "file_name":  "english-ibrahim-walk-011.zip",
+                       "size_bytes":  36695258,
+                       "sha256":  "8b34eb2978779b18e26456a454108ed193e41887146f15cd186b47218fed4aae",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-011.zip"
+                   },
+                   {
+                       "surah":  12,
+                       "file_name":  "english-ibrahim-walk-012.zip",
+                       "size_bytes":  32366671,
+                       "sha256":  "669d20c3525e5948398ecf4a1c0559c7d3d2f4c212e33e3fc2a860b47a40e034",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-012.zip"
+                   },
+                   {
+                       "surah":  13,
+                       "file_name":  "english-ibrahim-walk-013.zip",
+                       "size_bytes":  16034569,
+                       "sha256":  "ced3a4185f70d5f70db6c7511881b06e7510613562b57b4c7b17ad1a5f25aeae",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-013.zip"
+                   },
+                   {
+                       "surah":  14,
+                       "file_name":  "english-ibrahim-walk-014.zip",
+                       "size_bytes":  15921861,
+                       "sha256":  "408222b84df7ca9c999cc998e91f3b782e8367974287684245f8e753aba7b11f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-014.zip"
+                   },
+                   {
+                       "surah":  15,
+                       "file_name":  "english-ibrahim-walk-015.zip",
+                       "size_bytes":  14169288,
+                       "sha256":  "a38894d2b519a32cd27f1c03165ed18171412018e8686cb3d10b463cdc555312",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-015.zip"
+                   },
+                   {
+                       "surah":  16,
+                       "file_name":  "english-ibrahim-walk-016.zip",
+                       "size_bytes":  34863140,
+                       "sha256":  "2b400e349186fb079fc21fb7cb39f5d63248970dc89969567bf3456dbb9609e0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-016.zip"
+                   },
+                   {
+                       "surah":  17,
+                       "file_name":  "english-ibrahim-walk-017.zip",
+                       "size_bytes":  31218546,
+                       "sha256":  "53f5973b499d867d7859af333eacbb5d7b29c47f430280c7571b1529df605432",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-017.zip"
+                   },
+                   {
+                       "surah":  18,
+                       "file_name":  "english-ibrahim-walk-018.zip",
+                       "size_bytes":  31558172,
+                       "sha256":  "c6901b744b18f865e509d6d57b781b2f3ccf2e51e2dee8d19fb5d3a868205958",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-018.zip"
+                   },
+                   {
+                       "surah":  19,
+                       "file_name":  "english-ibrahim-walk-019.zip",
+                       "size_bytes":  21006868,
+                       "sha256":  "f9572f591eb92ca0ca62d1e448dbfd348ae392c29ec30d25687be08063b2adb7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-019.zip"
+                   },
+                   {
+                       "surah":  20,
+                       "file_name":  "english-ibrahim-walk-020.zip",
+                       "size_bytes":  27422282,
+                       "sha256":  "aadae9d246ea8e116b980cc96d8f5d1191a345795d9cb7cbfd49909bd31a0b0d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-020.zip"
+                   },
+                   {
+                       "surah":  21,
+                       "file_name":  "english-ibrahim-walk-021.zip",
+                       "size_bytes":  23385865,
+                       "sha256":  "29cee028b232142b18e71b350fc00f9c362a0d11917fd5ace6531c5af07fad76",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-021.zip"
+                   },
+                   {
+                       "surah":  22,
+                       "file_name":  "english-ibrahim-walk-022.zip",
+                       "size_bytes":  24555754,
+                       "sha256":  "ed30499d60a3f7f541c7f598040a605f357a6a7248e06f9f810ed6e5b4e2d520",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-022.zip"
+                   },
+                   {
+                       "surah":  23,
+                       "file_name":  "english-ibrahim-walk-023.zip",
+                       "size_bytes":  21462845,
+                       "sha256":  "6cb35500a695e747dba4c1002cc3fb4aa5dc90b50f874ac0932382ef050ac939",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-023.zip"
+                   },
+                   {
+                       "surah":  24,
+                       "file_name":  "english-ibrahim-walk-024.zip",
+                       "size_bytes":  25527713,
+                       "sha256":  "41aa93205dd6baa196ee09d4f1716077437bd12d5a454ca09a074fd1a5d640aa",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-024.zip"
+                   },
+                   {
+                       "surah":  25,
+                       "file_name":  "english-ibrahim-walk-025.zip",
+                       "size_bytes":  18747297,
+                       "sha256":  "c1960178560b5720b70851b837ec8798f695817665adc5a879698cbb8fc90813",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-025.zip"
+                   },
+                   {
+                       "surah":  26,
+                       "file_name":  "english-ibrahim-walk-026.zip",
+                       "size_bytes":  29463122,
+                       "sha256":  "3225d5212e647cceb901dfda5488ce6a380fee057d8e8a4578612700062e8581",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-026.zip"
+                   },
+                   {
+                       "surah":  27,
+                       "file_name":  "english-ibrahim-walk-027.zip",
+                       "size_bytes":  23844300,
+                       "sha256":  "bbe98d4a7b985d0355b62ccff95dc05ebc0359f890996becbebe4e4e7f908d9a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-027.zip"
+                   },
+                   {
+                       "surah":  28,
+                       "file_name":  "english-ibrahim-walk-028.zip",
+                       "size_bytes":  28349703,
+                       "sha256":  "b9fa7e4845ae1e9eab7c1ae83cc87c618d3a8b26aa6103f46164576ee9373e9a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-028.zip"
+                   },
+                   {
+                       "surah":  29,
+                       "file_name":  "english-ibrahim-walk-029.zip",
+                       "size_bytes":  20703078,
+                       "sha256":  "da3a1a92b6b5f89e746b60094d298f00e094def9415e5690e1aca4cdfa771808",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-029.zip"
+                   },
+                   {
+                       "surah":  30,
+                       "file_name":  "english-ibrahim-walk-030.zip",
+                       "size_bytes":  17555652,
+                       "sha256":  "7985ee54a0452a6a176066e89d1fa773a9c10177d6b64650bf834caad0f6ae5e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-030.zip"
+                   },
+                   {
+                       "surah":  31,
+                       "file_name":  "english-ibrahim-walk-031.zip",
+                       "size_bytes":  11318477,
+                       "sha256":  "f5c415c77164758127db808939bacdf2262f874f06b30bd5659d92e0af6df543",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-031.zip"
+                   },
+                   {
+                       "surah":  32,
+                       "file_name":  "english-ibrahim-walk-032.zip",
+                       "size_bytes":  7738444,
+                       "sha256":  "f2b1c1a47f251f882c8bd7df32a7fd8138002f8ab1cfe7d4ca22a5dff0795fde",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-032.zip"
+                   },
+                   {
+                       "surah":  33,
+                       "file_name":  "english-ibrahim-walk-033.zip",
+                       "size_bytes":  27034509,
+                       "sha256":  "7919736d9f4857b60bf488e187a346b7a4cd02e4d8329e49de5803643ae7dc63",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-033.zip"
+                   },
+                   {
+                       "surah":  34,
+                       "file_name":  "english-ibrahim-walk-034.zip",
+                       "size_bytes":  17474844,
+                       "sha256":  "03e9a9d2aa69aa329c58f7949c78fbd2d671495fc8e000b9b62554d3c9311556",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-034.zip"
+                   },
+                   {
+                       "surah":  35,
+                       "file_name":  "english-ibrahim-walk-035.zip",
+                       "size_bytes":  15942838,
+                       "sha256":  "3fb52b0413ee0a2550e269e81b20eec1dc7f8adb7fca9cc84d6a396addd3040f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-035.zip"
+                   },
+                   {
+                       "surah":  36,
+                       "file_name":  "english-ibrahim-walk-036.zip",
+                       "size_bytes":  15812208,
+                       "sha256":  "8a95a3864ba217262dffd29716afa46cfd0ec80b9b2fefa553ba45ffb9c13b30",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-036.zip"
+                   },
+                   {
+                       "surah":  37,
+                       "file_name":  "english-ibrahim-walk-037.zip",
+                       "size_bytes":  20331137,
+                       "sha256":  "b0bc7ab4466882342e9ddfbda9a56edaf4333aecc32f73771c8a914023c62506",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-037.zip"
+                   },
+                   {
+                       "surah":  38,
+                       "file_name":  "english-ibrahim-walk-038.zip",
+                       "size_bytes":  16409699,
+                       "sha256":  "10bc809c47410aa6ba680794dde03537cce7dea09751efac40a2ff932b2fa63c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-038.zip"
+                   },
+                   {
+                       "surah":  39,
+                       "file_name":  "english-ibrahim-walk-039.zip",
+                       "size_bytes":  23729742,
+                       "sha256":  "86e71936338be501263cdce257b644c5259c42f89a2d64b18bee2e0b8c095283",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-039.zip"
+                   },
+                   {
+                       "surah":  40,
+                       "file_name":  "english-ibrahim-walk-040.zip",
+                       "size_bytes":  24868956,
+                       "sha256":  "978fb924642d3124d2de515e4c55ecd8ab6a07233273d82acf85c6c57b2be75f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-040.zip"
+                   },
+                   {
+                       "surah":  41,
+                       "file_name":  "english-ibrahim-walk-041.zip",
+                       "size_bytes":  16682274,
+                       "sha256":  "6a842e71a82a995f07643c00c2f0ad6321e2fcdfb855bdc277268425faee564e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-041.zip"
+                   },
+                   {
+                       "surah":  42,
+                       "file_name":  "english-ibrahim-walk-042.zip",
+                       "size_bytes":  17847706,
+                       "sha256":  "20336fb48ad9bd8187a05bb421e94e0e5c059bdd017550e0eed2280f17b6acab",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-042.zip"
+                   },
+                   {
+                       "surah":  43,
+                       "file_name":  "english-ibrahim-walk-043.zip",
+                       "size_bytes":  18268447,
+                       "sha256":  "bc025415817d54defd89df356d5e5a3f9dafcd159b048dc561fbb4d90d106fdc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-043.zip"
+                   },
+                   {
+                       "surah":  44,
+                       "file_name":  "english-ibrahim-walk-044.zip",
+                       "size_bytes":  8148225,
+                       "sha256":  "f51921c9f6e3f906532637d92dab566ad09284370f53961c05e8a768be88c7e9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-044.zip"
+                   },
+                   {
+                       "surah":  45,
+                       "file_name":  "english-ibrahim-walk-045.zip",
+                       "size_bytes":  9959106,
+                       "sha256":  "643c88da29d3d41b6ba6767328b6166c29fd568a0a28649fb5741a379be1ef08",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-045.zip"
+                   },
+                   {
+                       "surah":  46,
+                       "file_name":  "english-ibrahim-walk-046.zip",
+                       "size_bytes":  12809807,
+                       "sha256":  "9757008bbb1de7d2097a2ac3cfa8e63d240d334a1f642cf62e1731b8524ccb39",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-046.zip"
+                   },
+                   {
+                       "surah":  47,
+                       "file_name":  "english-ibrahim-walk-047.zip",
+                       "size_bytes":  10755670,
+                       "sha256":  "d7fecdc5af0b0d6a54ba2f3641f36f73a33d5c514054a1cd29ef4d92c9de09a7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-047.zip"
+                   },
+                   {
+                       "surah":  48,
+                       "file_name":  "english-ibrahim-walk-048.zip",
+                       "size_bytes":  11713619,
+                       "sha256":  "c15a175236229c25ed40fa80d6b33589a045ea9a34703a2c3b2f1344a70cc8d9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-048.zip"
+                   },
+                   {
+                       "surah":  49,
+                       "file_name":  "english-ibrahim-walk-049.zip",
+                       "size_bytes":  6720559,
+                       "sha256":  "7403d92c1083b36a9fdd25e63abdc51aeab074e9758d2545dc281bdc8ff3f4cc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-049.zip"
+                   },
+                   {
+                       "surah":  50,
+                       "file_name":  "english-ibrahim-walk-050.zip",
+                       "size_bytes":  8118063,
+                       "sha256":  "f94cd3f5528eea7849f1984b00f977846e758007274aa14c4934c8683607c164",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-050.zip"
+                   },
+                   {
+                       "surah":  51,
+                       "file_name":  "english-ibrahim-walk-051.zip",
+                       "size_bytes":  8070069,
+                       "sha256":  "b09688a3415e505b100da524c3b5a91fc7340e81a25acb9eb56be71f0403f598",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-051.zip"
+                   },
+                   {
+                       "surah":  52,
+                       "file_name":  "english-ibrahim-walk-052.zip",
+                       "size_bytes":  7006619,
+                       "sha256":  "2e6b89adf6d3e46521947b522ab204bca04024e64c03cf1de17a6220749e1b0f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-052.zip"
+                   },
+                   {
+                       "surah":  53,
+                       "file_name":  "english-ibrahim-walk-053.zip",
+                       "size_bytes":  7386403,
+                       "sha256":  "ad67ac48d280b647adef4a355e2e1d49050e5fa28f89c0e39d5032ef5a75f940",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-053.zip"
+                   },
+                   {
+                       "surah":  54,
+                       "file_name":  "english-ibrahim-walk-054.zip",
+                       "size_bytes":  7509623,
+                       "sha256":  "7f6194f9ff096eef5cddd3ad4fd1a40742592226916f18e45abd2a4138ce7d0c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-054.zip"
+                   },
+                   {
+                       "surah":  55,
+                       "file_name":  "english-ibrahim-walk-055.zip",
+                       "size_bytes":  7995737,
+                       "sha256":  "03a76eac781ca6f190b6369c6bd60f58879a08654a4161b025e50bfb4a4da659",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-055.zip"
+                   },
+                   {
+                       "surah":  56,
+                       "file_name":  "english-ibrahim-walk-056.zip",
+                       "size_bytes":  9215632,
+                       "sha256":  "06cc5d946100f70385a39b359c1d2ebcd2b303b69eb5a22db73d4a8f59a16bf5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-056.zip"
+                   },
+                   {
+                       "surah":  57,
+                       "file_name":  "english-ibrahim-walk-057.zip",
+                       "size_bytes":  11667666,
+                       "sha256":  "b48f0872e1b7b42e1c934810226a34033c7a82ef2c7d8100ec618dbf91b5e0ef",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-057.zip"
+                   },
+                   {
+                       "surah":  58,
+                       "file_name":  "english-ibrahim-walk-058.zip",
+                       "size_bytes":  9614603,
+                       "sha256":  "bf2a734a47ac33124a8ea453583dd7d1dfe1b4a88f367564674506a9ea55d3c4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-058.zip"
+                   },
+                   {
+                       "surah":  59,
+                       "file_name":  "english-ibrahim-walk-059.zip",
+                       "size_bytes":  9262668,
+                       "sha256":  "fb765862239598f41382ef78b512b5b6571f3c0cc3c93855181997f621403bc7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-059.zip"
+                   },
+                   {
+                       "surah":  60,
+                       "file_name":  "english-ibrahim-walk-060.zip",
+                       "size_bytes":  7170282,
+                       "sha256":  "aab010bed307c9c20397ad336b3f73c9d1e86de808790f1abe56cb2526d118fe",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-060.zip"
+                   },
+                   {
+                       "surah":  61,
+                       "file_name":  "english-ibrahim-walk-061.zip",
+                       "size_bytes":  4585869,
+                       "sha256":  "151f8d76e3f4d98eefa0647f4fcfc5e01835b3628b9abb9f0c1402e392a9472c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-061.zip"
+                   },
+                   {
+                       "surah":  62,
+                       "file_name":  "english-ibrahim-walk-062.zip",
+                       "size_bytes":  3595100,
+                       "sha256":  "697d27134c6ef028147173e740e253629974a90c2a9d2d8d860f27d52bbc4b44",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-062.zip"
+                   },
+                   {
+                       "surah":  63,
+                       "file_name":  "english-ibrahim-walk-063.zip",
+                       "size_bytes":  3726151,
+                       "sha256":  "80f86f723c573aaaaba08c55c57d234670a397cb1981a2661530e70dd6adaddd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-063.zip"
+                   },
+                   {
+                       "surah":  64,
+                       "file_name":  "english-ibrahim-walk-064.zip",
+                       "size_bytes":  5159882,
+                       "sha256":  "e1a617a7661290cf92c863bd6fd4e499859ad38db459c378f9662ae3e879d1f2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-064.zip"
+                   },
+                   {
+                       "surah":  65,
+                       "file_name":  "english-ibrahim-walk-065.zip",
+                       "size_bytes":  5614994,
+                       "sha256":  "49f47fa7fe4e90ab8b1e86cc81618712cac0e38f8941ff8f9c505908462bece9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-065.zip"
+                   },
+                   {
+                       "surah":  66,
+                       "file_name":  "english-ibrahim-walk-066.zip",
+                       "size_bytes":  5161033,
+                       "sha256":  "e9c8e0401173f18ace99440a99a38d4b10e9c4c8d8246c03167a17911c781d38",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-066.zip"
+                   },
+                   {
+                       "surah":  67,
+                       "file_name":  "english-ibrahim-walk-067.zip",
+                       "size_bytes":  6330763,
+                       "sha256":  "ba2bcfc244a5a73ad76a6e2d70ae36aa0f5bb245292963d835316bdccae6678b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-067.zip"
+                   },
+                   {
+                       "surah":  68,
+                       "file_name":  "english-ibrahim-walk-068.zip",
+                       "size_bytes":  6602547,
+                       "sha256":  "e6ad1fb309d1f1b5f7781fa1390b34788aca8b4cef2af0e9f8ddcd7cf0b5d274",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-068.zip"
+                   },
+                   {
+                       "surah":  69,
+                       "file_name":  "english-ibrahim-walk-069.zip",
+                       "size_bytes":  5989632,
+                       "sha256":  "5e24247aa6a249276e75a43df21b0968c4c5a66ebe49036976ce78aaa033efd3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-069.zip"
+                   },
+                   {
+                       "surah":  70,
+                       "file_name":  "english-ibrahim-walk-070.zip",
+                       "size_bytes":  4681699,
+                       "sha256":  "865fd53108e5deffc02751b6c4b17d50f39df927a7db668bcb1f94e407c313c4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-070.zip"
+                   },
+                   {
+                       "surah":  71,
+                       "file_name":  "english-ibrahim-walk-071.zip",
+                       "size_bytes":  4728863,
+                       "sha256":  "b87ae276b390aca12ba79f62d8ea2ea34217cddbef1decc0aaf29571bca00df6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-071.zip"
+                   },
+                   {
+                       "surah":  72,
+                       "file_name":  "english-ibrahim-walk-072.zip",
+                       "size_bytes":  5656875,
+                       "sha256":  "fbcb4b663c442e5ced1479f7f975941c3326e89b28ff5a4eeabc1ba41a8e8256",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-072.zip"
+                   },
+                   {
+                       "surah":  73,
+                       "file_name":  "english-ibrahim-walk-073.zip",
+                       "size_bytes":  4121342,
+                       "sha256":  "dfc4aa22963b1b5450d7fec2446011b061e885591003ff1bb8093e77f421dead",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-073.zip"
+                   },
+                   {
+                       "surah":  74,
+                       "file_name":  "english-ibrahim-walk-074.zip",
+                       "size_bytes":  5619955,
+                       "sha256":  "a6c55d128a13654fb7f2bfecde9c349268abdd9833d73a02b04cc954c9f30c71",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-074.zip"
+                   },
+                   {
+                       "surah":  75,
+                       "file_name":  "english-ibrahim-walk-075.zip",
+                       "size_bytes":  3799188,
+                       "sha256":  "2c449cc01be0ec4240c9647af03d317df341aefc1b3d98d0a6c2f8be356ac30b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-075.zip"
+                   },
+                   {
+                       "surah":  76,
+                       "file_name":  "english-ibrahim-walk-076.zip",
+                       "size_bytes":  5220505,
+                       "sha256":  "47073781ea07174f7cfef73c72d047a76f3e2de76d71297ad75f264432656cb5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-076.zip"
+                   },
+                   {
+                       "surah":  77,
+                       "file_name":  "english-ibrahim-walk-077.zip",
+                       "size_bytes":  4439769,
+                       "sha256":  "e5f5c295f0c67fa79fe75ff8c715b15820b51e774f0c3bacd43ab7f35befe29d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-077.zip"
+                   },
+                   {
+                       "surah":  78,
+                       "file_name":  "english-ibrahim-walk-078.zip",
+                       "size_bytes":  4003606,
+                       "sha256":  "3628eadcccd919b6c5f0f06981c5c2656e67ced91d06ff3f558e710cb805b94f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-078.zip"
+                   },
+                   {
+                       "surah":  79,
+                       "file_name":  "english-ibrahim-walk-079.zip",
+                       "size_bytes":  4227861,
+                       "sha256":  "1a368132b71cd23b7aaf453cae7b0611ce7ce841ee596e4d0bda31d0c815598f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-079.zip"
+                   },
+                   {
+                       "surah":  80,
+                       "file_name":  "english-ibrahim-walk-080.zip",
+                       "size_bytes":  3325852,
+                       "sha256":  "b3564d8701e70e9940d4c409c0035d2b5dca21f0ebf036e36a5a3af893c1c9f4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-080.zip"
+                   },
+                   {
+                       "surah":  81,
+                       "file_name":  "english-ibrahim-walk-081.zip",
+                       "size_bytes":  2636048,
+                       "sha256":  "6d76f04c5028fa42d74de94e28a9bf4b7d5c71b08841b2f110ded28f615fcc8c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-081.zip"
+                   },
+                   {
+                       "surah":  82,
+                       "file_name":  "english-ibrahim-walk-082.zip",
+                       "size_bytes":  1851244,
+                       "sha256":  "dd1d3567bd0b3afe53307f56e1f894f1c1da6b54dae13f021ccb09c38566d910",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-082.zip"
+                   },
+                   {
+                       "surah":  83,
+                       "file_name":  "english-ibrahim-walk-083.zip",
+                       "size_bytes":  3801419,
+                       "sha256":  "3da5817d6ed86ffc4cf5eb2479fa2c0c721f134212bcf5d29638d5dcd1555bc9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-083.zip"
+                   },
+                   {
+                       "surah":  84,
+                       "file_name":  "english-ibrahim-walk-084.zip",
+                       "size_bytes":  2475882,
+                       "sha256":  "ab5ad601f9c22f6b66850e21d2eb954a50f2ebed7089ae2d42f5e48fba7d16ec",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-084.zip"
+                   },
+                   {
+                       "surah":  85,
+                       "file_name":  "english-ibrahim-walk-085.zip",
+                       "size_bytes":  2457007,
+                       "sha256":  "3d7bcc0567f0fa8a27990f2000a442bfb64225fe7cb49f3b74caea71cac3c499",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-085.zip"
+                   },
+                   {
+                       "surah":  86,
+                       "file_name":  "english-ibrahim-walk-086.zip",
+                       "size_bytes":  1443212,
+                       "sha256":  "3b156b73940d6ef9a97d7e433adbc560c9e103b67b786ede785d44871b9a1c4a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-086.zip"
+                   },
+                   {
+                       "surah":  87,
+                       "file_name":  "english-ibrahim-walk-087.zip",
+                       "size_bytes":  1607947,
+                       "sha256":  "1066a3e1ece91836f5b819fcf2c0b613f80c5163af7a5e36c0b065fa3f2257ae",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-087.zip"
+                   },
+                   {
+                       "surah":  88,
+                       "file_name":  "english-ibrahim-walk-088.zip",
+                       "size_bytes":  2129962,
+                       "sha256":  "5bb8257db588aba4867adf2c5fd3160d32b01685146cfd0d1a576f0639267df1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-088.zip"
+                   },
+                   {
+                       "surah":  89,
+                       "file_name":  "english-ibrahim-walk-089.zip",
+                       "size_bytes":  3220046,
+                       "sha256":  "152ddea9821aec1e1b274181eb0b03dc9e40c43fea05fc629ff540848bd32b95",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-089.zip"
+                   },
+                   {
+                       "surah":  90,
+                       "file_name":  "english-ibrahim-walk-090.zip",
+                       "size_bytes":  1800062,
+                       "sha256":  "aed6f5c5fb3ec034f3da826ed968e853bacdabd23073b7dc23c6bce8b40fc55d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-090.zip"
+                   },
+                   {
+                       "surah":  91,
+                       "file_name":  "english-ibrahim-walk-091.zip",
+                       "size_bytes":  1466594,
+                       "sha256":  "1456016dc564d0c163f27b9bca72cf2908f98efd377c705accb1911353f3e300",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-091.zip"
+                   },
+                   {
+                       "surah":  92,
+                       "file_name":  "english-ibrahim-walk-092.zip",
+                       "size_bytes":  1776455,
+                       "sha256":  "362bfd29539b69bf8d46eae8776d2ac20e723c68a72021b89047b97521a069a5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-092.zip"
+                   },
+                   {
+                       "surah":  93,
+                       "file_name":  "english-ibrahim-walk-093.zip",
+                       "size_bytes":  996044,
+                       "sha256":  "1a084458b1683def5b696203701cb73eba08c37a2748d53b8a4a053991f74643",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-093.zip"
+                   },
+                   {
+                       "surah":  94,
+                       "file_name":  "english-ibrahim-walk-094.zip",
+                       "size_bytes":  773397,
+                       "sha256":  "baf961a88c4b8ea7759169a325c27f01f36e91cc05d0e0e05dfffe84df470d56",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-094.zip"
+                   },
+                   {
+                       "surah":  95,
+                       "file_name":  "english-ibrahim-walk-095.zip",
+                       "size_bytes":  867450,
+                       "sha256":  "8e45173d30e2501b69f60912eb1dc3130d2584c54befc3b800b1440bd72d0901",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-095.zip"
+                   },
+                   {
+                       "surah":  96,
+                       "file_name":  "english-ibrahim-walk-096.zip",
+                       "size_bytes":  1652463,
+                       "sha256":  "d44fc96eccdb637def46cabd1948c47f6dddae7dc192d48bbc25545656e06c14",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-096.zip"
+                   },
+                   {
+                       "surah":  97,
+                       "file_name":  "english-ibrahim-walk-097.zip",
+                       "size_bytes":  652317,
+                       "sha256":  "4711698b098a1167cc0697181dbfab59e8fea4e1fae1d719380f351b8cdea76a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-097.zip"
+                   },
+                   {
+                       "surah":  98,
+                       "file_name":  "english-ibrahim-walk-098.zip",
+                       "size_bytes":  1829946,
+                       "sha256":  "e47e074d334b68094562dc00375e60768fa1a0c937e7d7419530caffc28e8867",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-098.zip"
+                   },
+                   {
+                       "surah":  99,
+                       "file_name":  "english-ibrahim-walk-099.zip",
+                       "size_bytes":  800011,
+                       "sha256":  "6953e975ccd12368a0ae930ed5392b08875e56eb2b60e70a4ce0dd00c639594a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-099.zip"
+                   },
+                   {
+                       "surah":  100,
+                       "file_name":  "english-ibrahim-walk-100.zip",
+                       "size_bytes":  1056869,
+                       "sha256":  "0d0cc87fa5d00bccb12ca84a5a111bb4acac78adc585e5a4bc2e467f240644b2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-100.zip"
+                   },
+                   {
+                       "surah":  101,
+                       "file_name":  "english-ibrahim-walk-101.zip",
+                       "size_bytes":  971584,
+                       "sha256":  "d89c7368167d5d0c7496c3f0424bca581ebe63856e392c9c7cf8e4959fa11f78",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-101.zip"
+                   },
+                   {
+                       "surah":  102,
+                       "file_name":  "english-ibrahim-walk-102.zip",
+                       "size_bytes":  753950,
+                       "sha256":  "b05e002e27bbf7906481a31a19b4119f2dfac0e40e6855107840bf12803d31c7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-102.zip"
+                   },
+                   {
+                       "surah":  103,
+                       "file_name":  "english-ibrahim-walk-103.zip",
+                       "size_bytes":  437426,
+                       "sha256":  "126df9aee522689ce47b6731f099226d767a3e751da167a0e28bf9eeb07ee552",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-103.zip"
+                   },
+                   {
+                       "surah":  104,
+                       "file_name":  "english-ibrahim-walk-104.zip",
+                       "size_bytes":  821586,
+                       "sha256":  "f026b7119bcb0717d45c28a9b3f8354c0e26755745add4c7fd7bf35b7061e421",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-104.zip"
+                   },
+                   {
+                       "surah":  105,
+                       "file_name":  "english-ibrahim-walk-105.zip",
+                       "size_bytes":  542593,
+                       "sha256":  "1c33d8273a9733093923b914239233f730d2e3f7ae739cf7da6354e3f00abbc7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-105.zip"
+                   },
+                   {
+                       "surah":  106,
+                       "file_name":  "english-ibrahim-walk-106.zip",
+                       "size_bytes":  508504,
+                       "sha256":  "b424c2dbac7daff350c786ac3de27a0f4166cb50b5a973a2dd6fbcf92be13b02",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-106.zip"
+                   },
+                   {
+                       "surah":  107,
+                       "file_name":  "english-ibrahim-walk-107.zip",
+                       "size_bytes":  640238,
+                       "sha256":  "2c8d11451c2e416d9e20cbc1cf1647692aca13732339702e5d460d3a55cac45e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-107.zip"
+                   },
+                   {
+                       "surah":  108,
+                       "file_name":  "english-ibrahim-walk-108.zip",
+                       "size_bytes":  387257,
+                       "sha256":  "d4b31ebefcb4abaf8cfaa5e60f839fc1a844da65d976431921bc35c12ca8dd4b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-108.zip"
+                   },
+                   {
+                       "surah":  109,
+                       "file_name":  "english-ibrahim-walk-109.zip",
+                       "size_bytes":  534671,
+                       "sha256":  "bf182a24175dea4e3b5cd83930d9ebb1480d2142514171d88f3980c902299be2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-109.zip"
+                   },
+                   {
+                       "surah":  110,
+                       "file_name":  "english-ibrahim-walk-110.zip",
+                       "size_bytes":  486327,
+                       "sha256":  "3af309061791e418d678d3f92dba256c4df348cec3271a9a74a686b411476b09",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-110.zip"
+                   },
+                   {
+                       "surah":  111,
+                       "file_name":  "english-ibrahim-walk-111.zip",
+                       "size_bytes":  582711,
+                       "sha256":  "9953474250ea547efaf425b6be5785318de3ab0d1a9298469a2920bece3dd0bf",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-111.zip"
+                   },
+                   {
+                       "surah":  112,
+                       "file_name":  "english-ibrahim-walk-112.zip",
+                       "size_bytes":  410060,
+                       "sha256":  "46f19b65ba870feaecfca9539d4d2b9352d88f5c8dbe741cf5cc1bb83dd01140",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-112.zip"
+                   },
+                   {
+                       "surah":  113,
+                       "file_name":  "english-ibrahim-walk-113.zip",
+                       "size_bytes":  536316,
+                       "sha256":  "60be823ea751d19579cf856ae38df2829f1285314aa017ccb5ab69ec30daa5de",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-113.zip"
+                   },
+                   {
+                       "surah":  114,
+                       "file_name":  "english-ibrahim-walk-114.zip",
+                       "size_bytes":  582320,
+                       "sha256":  "064e9bac1877e3f20c06091dad1a301acf85141a3994bc84c6bf16a37c9fa82a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-audio-en-walk-v1/english-ibrahim-walk-114.zip"
+                   }
+               ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "fahm-ul-quran-text",
+  "title_en": "Complete Quran Text, 12 Translations & 5 Tafsirs (SQLite)",
+  "title_ur": "مکمل قرآن متن، ۱۲ تراجم اور ۵ تفاسیر",
+  "updated_at": "2026-12-11",
+  "pack": {
+    "file_name": "fahm-ul-quran-text.db.zip",
+    "size_bytes": 28126901,
+    "sha256": "fbfb671b9e1b74449f32f5bb7415bbb5db1a68d8f66b2b2c4ef3aa9efdfd2b4c",
+    "url": "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-text-v1/fahm-ul-quran-text.db.zip"
+  },
+  "included_editions": [
+    {
+      "id": "ur.jalandhry",
+      "language": "ur",
+      "type": "translation",
+      "scholar_en": "Fateh Muhammad Jalandhry",
+      "scholar_ur": "فتح محمد جالندھری"
+    },
+    {
+      "id": "ur.maududi",
+      "language": "ur",
+      "type": "translation",
+      "scholar_en": "Syed Abul Ala Maududi",
+      "scholar_ur": "سید ابو الاعلیٰ مودودی"
+    },
+    {
+      "id": "ur.kanzuliman",
+      "language": "ur",
+      "type": "translation",
+      "scholar_en": "Ahmed Raza Khan (Kanz-ul-Irman)",
+      "scholar_ur": "احمد رضا خان (کنز الایمان)"
+    },
+    {
+      "id": "ur.junagarhi",
+      "language": "ur",
+      "type": "translation",
+      "scholar_en": "Muhammad Junagarhi",
+      "scholar_ur": "محمد جوناگڑھی"
+    },
+    {
+      "id": "ur.qadri",
+      "language": "ur",
+      "type": "translation",
+      "scholar_en": "Dr. Tahir-ul-Qadri",
+      "scholar_ur": "ڈاکٹر طاہر القادری"
+    },
+    {
+      "id": "ur.abdulmajid",
+      "language": "ur",
+      "type": "translation",
+      "scholar_en": "Abdul Majid Daryabadi",
+      "scholar_ur": "عبد الماجد دریا بادی"
+    },
+    {
+      "id": "ur.najafi",
+      "language": "ur",
+      "type": "translation",
+      "scholar_en": "Muhammad Hussain Najafi",
+      "scholar_ur": "محمد حسین نجفی"
+    },
+    {
+      "id": "en.sahih",
+      "language": "en",
+      "type": "translation",
+      "scholar_en": "Saheeh International",
+      "scholar_ur": "صحیح انٹرنیشنل"
+    },
+    {
+      "id": "en.pickthall",
+      "language": "en",
+      "type": "translation",
+      "scholar_en": "Marmaduke Pickthall",
+      "scholar_ur": "مارماڈیوک پکتھال"
+    },
+    {
+      "id": "en.yusufali",
+      "language": "en",
+      "type": "translation",
+      "scholar_en": "Abdullah Yusuf Ali",
+      "scholar_ur": "عبد اللہ یوسف علی"
+    },
+    {
+      "id": "en.taqiusmani",
+      "language": "en",
+      "type": "translation",
+      "scholar_en": "Mufti Muhammad Taqi Usmani",
+      "scholar_ur": "مفتی محمد تقی عثمانی"
+    },
+    {
+      "id": "en.asad",
+      "language": "en",
+      "type": "translation",
+      "scholar_en": "Muhammad Asad",
+      "scholar_ur": "محمد اسد"
+    },
+    {
+      "id": "ur-tafsir-bayan-ul-quran",
+      "language": "ur",
+      "type": "tafsir",
+      "scholar_en": "Dr. Israr Ahmed (Bayan-ul-Quran)",
+      "scholar_ur": "ڈاکٹر اسرار احمد (بیان القرآن)"
+    },
+    {
+      "id": "ur-tafseer-ibn-e-kaseer",
+      "language": "ur",
+      "type": "tafsir",
+      "scholar_en": "Tafsir Ibn Kathir (Urdu)",
+      "scholar_ur": "تفسیر ابن کثیر (اردو)"
+    },
+    {
+      "id": "ur-tazkirul-quran",
+      "language": "ur",
+      "type": "tafsir",
+      "scholar_en": "Tazkir-ul-Quran (Maulana Wahiduddin)",
+      "scholar_ur": "تذکیر القرآن (مولانا وحید الدین)"
+    },
+    {
+      "id": "en-al-jalalayn",
+      "language": "en",
+      "type": "tafsir",
+      "scholar_en": "Tafsir al-Jalalayn (English)",
+      "scholar_ur": "تفسیر الجلالین (انگریزی)"
+    }
+  ]
+}
