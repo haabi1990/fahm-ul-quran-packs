@@ -1,6 +1,6 @@
 {
     "app":  "Fahm Ul Quran",
-    "updated_at":  "2026-12-10",
+    "updated_at":  "2026-12-11",
     "hadith":  [
                    {
                        "id":  "alAdabAlMufrad",
@@ -109,9 +109,7 @@
                    }
                ],
     "hadith_json_backup_manifest":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/hadith-json-backup.json",
-    "quran_text":  [
-
-                   ],
+    "quran_text_manifest":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/quran-text.json",
     "audio_translations":  [
                                {
                                    "id":  "urdu-shamshad-ali-khan",
@@ -128,6 +126,22 @@
                                    "title_ur":  "ڈاکٹر فرحت ہاشمی (لفظی ترجمہ)",
                                    "type":  "ayah_by_ayah",
                                    "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/audio-ur-farhat.json"
+                               },
+                               {
+                                   "id":  "english-ibrahim-walk",
+                                   "language":  "en",
+                                   "title_en":  "Ibrahim Walk (Saheeh International - English Only)",
+                                   "title_ur":  "ابراہیم واک (صحيح انٹرنیشنل - انگریزی)",
+                                   "type":  "ayah_by_ayah",
+                                   "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/audio-en-ibrahim-walk.json"
+                               },
+                               {
+                                   "id":  "english-basfar-ibrahim-walk",
+                                   "language":  "en",
+                                   "title_en":  "Sheikh Abdullah Basfar + Ibrahim Walk (Arabic \u0026 English)",
+                                   "title_ur":  "شیخ عبد اللہ بصفر + ابراہیم واک (عربی مع انگریزی)",
+                                   "type":  "ayah_by_ayah_bilingual",
+                                   "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/audio-en-basfar-walk.json"
                                }
                            ],
     "recitations":  [
@@ -189,6 +203,13 @@
                         }
                     ],
     "tafseer_audio":  [
-
+                          {
+                              "id":  "tafseer-ur-dr-israr-ahmed",
+                              "language":  "ur",
+                              "title_en":  "Dr. Israr Ahmed (Bayan-ul-Quran Audio Tafseer)",
+                              "title_ur":  "ڈاکٹر اسرار احمد (بیان القرآن آڈیو تفسیر)",
+                              "type":  "surah_by_surah",
+                              "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/tafseer-ur-dr-israr.json"
+                          }
                       ]
 }
