@@ -1,0 +1,12 @@
+{
+  "id": "fahm-ul-quran-essentials",
+  "title_en": "Islamic Essentials (99 Names, Daily Duas, 6 Kalimas, Namaz-e-Janaza & 40 Rabbana)",
+  "title_ur": "اسلامی ضروریات (اسماء الحسنیٰ، اسماء النبی ﷺ، مسنون دعائیں، چھ کلمے اور نماز جنازہ)",
+  "updated_at": "2026-12-11",
+  "pack": {
+    "file_name": "fahm-ul-quran-essentials.db.zip",
+    "size_bytes": 17054,
+    "sha256": "20e198776cb884e7ad461c8a103600870883d80482aebbc9f90c645a0036f857",
+    "url": "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/essentials-v1/fahm-ul-quran-essentials.db.zip"
+  }
+}
