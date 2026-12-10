@@ -393,10 +393,65 @@
                                    "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/audio-ur-farhat.json"
                                }
                            ],
+    "recitations":  [
+                        {
+                            "id":  "saad-al-ghamidi",
+                            "title_en":  "Sheikh Saad Al-Ghamidi",
+                            "title_ar":  "الشيخ سعد الغامدي",
+                            "title_ur":  "شیخ سعد الغامدی",
+                            "type":  "ayah_by_ayah",
+                            "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/reciter-saad-al-ghamidi.json"
+                        },
+                        {
+                            "id":  "mishary-alafasy",
+                            "title_en":  "Sheikh Mishary Rashid Alafasy",
+                            "title_ar":  "الشيخ مشاري راشد العفاسي",
+                            "title_ur":  "شیخ مشاری راشد العفاسی",
+                            "type":  "ayah_by_ayah",
+                            "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/reciter-mishary-alafasy.json"
+                        },
+                        {
+                            "id":  "abdul-basit",
+                            "title_en":  "Sheikh Abdul Basit Abdus Samad",
+                            "title_ar":  "الشيخ عبد الباسط عبد الصمد",
+                            "title_ur":  "شیخ عبد الباسط عبد الصمد",
+                            "type":  "ayah_by_ayah",
+                            "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/reciter-abdul-basit.json"
+                        },
+                        {
+                            "id":  "abdurrahman-sudais",
+                            "title_en":  "Sheikh Abdul Rahman Al-Sudais",
+                            "title_ar":  "الشيخ عبد الرحمن السديس",
+                            "title_ur":  "شیخ عبد الرحمن السدیس",
+                            "type":  "ayah_by_ayah",
+                            "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/reciter-abdurrahman-sudais.json"
+                        },
+                        {
+                            "id":  "saud-al-shuraim",
+                            "title_en":  "Sheikh Saud Al-Shuraim",
+                            "title_ar":  "الشيخ سعود الشريم",
+                            "title_ur":  "شیخ سعود الشریم",
+                            "type":  "ayah_by_ayah",
+                            "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/reciter-saud-al-shuraim.json"
+                        },
+                        {
+                            "id":  "maher-al-muaiqly",
+                            "title_en":  "Sheikh Maher Al-Muaiqly",
+                            "title_ar":  "الشيخ ماهر المعيقلي",
+                            "title_ur":  "شیخ ماہر المعیقلی",
+                            "type":  "ayah_by_ayah",
+                            "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/reciter-maher-al-muaiqly.json"
+                        },
+                        {
+                            "id":  "khalil-al-husary",
+                            "title_en":  "Sheikh Mahmoud Khalil Al-Husary",
+                            "title_ar":  "الشيخ محمود خليل الحصري",
+                            "title_ur":  "شیخ محمود خلیل الحصری",
+                            "type":  "ayah_by_ayah",
+                            "manifest_url":  "https://raw.githubusercontent.com/haabi1990/fahm-ul-quran-packs/main/manifests/reciter-khalil-al-husary.json"
+                        }
+                    ],
     "tafseer_audio":  [
 
-                      ],
-    "recitations":  [
-
-                    ]
+                      ]
 }
