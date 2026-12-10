@@ -1,0 +1,813 @@
+﻿{
+    "id":  "saad-al-ghamidi",
+    "title_en":  "Sheikh Saad Al-Ghamidi",
+    "title_ar":  "الشيخ سعد الغامدي",
+    "title_ur":  "شیخ سعد الغامدی",
+    "type":  "ayah_by_ayah",
+    "full_pack":  {
+                      "file_name":  "saad-al-ghamidi-full.zip",
+                      "size_bytes":  446662812,
+                      "sha256":  "040aa1e9a544a21c62081614c1f844874686c64949e50673c88c124f16801a35",
+                      "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-full.zip"
+                  },
+    "surahs":  [
+                   {
+                       "surah":  1,
+                       "file_name":  "saad-al-ghamidi-001.zip",
+                       "size_bytes":  206691,
+                       "sha256":  "5f0e8e0ab4cdc4b5c8cab289f3eed0e23219a6020877c6769082a2a765d6f9be",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-001.zip"
+                   },
+                   {
+                       "surah":  2,
+                       "file_name":  "saad-al-ghamidi-002.zip",
+                       "size_bytes":  35352128,
+                       "sha256":  "8c48c1c7711f92bfd0f3048b1a4c3ecb56311c6815ee401329eae0f921d384a9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-002.zip"
+                   },
+                   {
+                       "surah":  3,
+                       "file_name":  "saad-al-ghamidi-003.zip",
+                       "size_bytes":  19725385,
+                       "sha256":  "37a3cb70aa4f0f0e2c07bc5ff35806f15a6ff8506a9f9ffe7f91300d73310de2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-003.zip"
+                   },
+                   {
+                       "surah":  4,
+                       "file_name":  "saad-al-ghamidi-004.zip",
+                       "size_bytes":  21967141,
+                       "sha256":  "27fb8a7cf0e32e33b85a0ad995e772c9f799eed257989024d415924f31b4091b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-004.zip"
+                   },
+                   {
+                       "surah":  5,
+                       "file_name":  "saad-al-ghamidi-005.zip",
+                       "size_bytes":  15100283,
+                       "sha256":  "05891aca608c00ed6b397c290a1606ac8e99010ac25500f55c230a6de68acb38",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-005.zip"
+                   },
+                   {
+                       "surah":  6,
+                       "file_name":  "saad-al-ghamidi-006.zip",
+                       "size_bytes":  16695953,
+                       "sha256":  "d4784c3a44c496888bc549fd850a0036039324462b1dc2b3caf15463bf11a213",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-006.zip"
+                   },
+                   {
+                       "surah":  7,
+                       "file_name":  "saad-al-ghamidi-007.zip",
+                       "size_bytes":  19307962,
+                       "sha256":  "4334ef51d9cfe396ac3c98772f06e4e31fdb7e94d36bf0c6500da346c1f2af83",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-007.zip"
+                   },
+                   {
+                       "surah":  8,
+                       "file_name":  "saad-al-ghamidi-008.zip",
+                       "size_bytes":  6773409,
+                       "sha256":  "6540a42a10223e3decfc49f5cab3236d1c5a473c152e942903ad11f61045d6ee",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-008.zip"
+                   },
+                   {
+                       "surah":  9,
+                       "file_name":  "saad-al-ghamidi-009.zip",
+                       "size_bytes":  14682237,
+                       "sha256":  "009883dcf025184a54add2fd251bf889afce4b29740f51fcc0eff1a3aaaaa56f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-009.zip"
+                   },
+                   {
+                       "surah":  10,
+                       "file_name":  "saad-al-ghamidi-010.zip",
+                       "size_bytes":  10613050,
+                       "sha256":  "fc12a3f3608a7bf5057de51148f89afc3c6ecb97fb7f7880ea2c5323c966cd1f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-010.zip"
+                   },
+                   {
+                       "surah":  11,
+                       "file_name":  "saad-al-ghamidi-011.zip",
+                       "size_bytes":  10818715,
+                       "sha256":  "f194f13b109b76ff22d691244cc4572e225d3ff96acdaeeb1d3457b9be379c8d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-011.zip"
+                   },
+                   {
+                       "surah":  12,
+                       "file_name":  "saad-al-ghamidi-012.zip",
+                       "size_bytes":  9688429,
+                       "sha256":  "bfc571b327446fa0298b78f02c98865e20529fcfe0e4a7d2c083c1254463a67c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-012.zip"
+                   },
+                   {
+                       "surah":  13,
+                       "file_name":  "saad-al-ghamidi-013.zip",
+                       "size_bytes":  4499158,
+                       "sha256":  "731badb4e36ebd05c5721250d88bbea44b23f4392dd20c20af3d41db64eaa95c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-013.zip"
+                   },
+                   {
+                       "surah":  14,
+                       "file_name":  "saad-al-ghamidi-014.zip",
+                       "size_bytes":  5380480,
+                       "sha256":  "ec6bcb96bd65f32ddfd3fe36bdd76a63ea37d939d453d59b596c9fc8fba0855c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-014.zip"
+                   },
+                   {
+                       "surah":  15,
+                       "file_name":  "saad-al-ghamidi-015.zip",
+                       "size_bytes":  4180032,
+                       "sha256":  "de6698093088db3db487fcce5a92e3dac90bf1859e1ed05ae4f182cba0fcf60d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-015.zip"
+                   },
+                   {
+                       "surah":  16,
+                       "file_name":  "saad-al-ghamidi-016.zip",
+                       "size_bytes":  10272515,
+                       "sha256":  "353729247326f6e39554a83daa1675cdb6c9abe707951367475801fe035076e7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-016.zip"
+                   },
+                   {
+                       "surah":  17,
+                       "file_name":  "saad-al-ghamidi-017.zip",
+                       "size_bytes":  8709833,
+                       "sha256":  "44b36de9b0bf79dcb2b2e831f82632837442d9259ee4e153269ccdf696b18cc8",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-017.zip"
+                   },
+                   {
+                       "surah":  18,
+                       "file_name":  "saad-al-ghamidi-018.zip",
+                       "size_bytes":  8774131,
+                       "sha256":  "d144de62a7ac9e71f5a8cf1931fdb94e510b09981f3333731ed03dc6b90f7ff3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-018.zip"
+                   },
+                   {
+                       "surah":  19,
+                       "file_name":  "saad-al-ghamidi-019.zip",
+                       "size_bytes":  5294762,
+                       "sha256":  "4335a4c1715ccbe6d4bbff579eea3f5940037e36bd1e33faf11829f4133bcb4b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-019.zip"
+                   },
+                   {
+                       "surah":  20,
+                       "file_name":  "saad-al-ghamidi-020.zip",
+                       "size_bytes":  6827495,
+                       "sha256":  "5b82b88559e10207ac81797039444380d5e6c9e461b82909655f1e595bc522fd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-020.zip"
+                   },
+                   {
+                       "surah":  21,
+                       "file_name":  "saad-al-ghamidi-021.zip",
+                       "size_bytes":  7553309,
+                       "sha256":  "468615013fb1f125cbc7ce80672510978502b698769f49789073f1418bcf99b6",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-021.zip"
+                   },
+                   {
+                       "surah":  22,
+                       "file_name":  "saad-al-ghamidi-022.zip",
+                       "size_bytes":  7476745,
+                       "sha256":  "c4316e4a4469e608bdfdd1277ee0c1ea16b8132790fb090f673a6a69161acc45",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-022.zip"
+                   },
+                   {
+                       "surah":  23,
+                       "file_name":  "saad-al-ghamidi-023.zip",
+                       "size_bytes":  6607821,
+                       "sha256":  "5c7db35da618993e28f92aef7d022ccf1244d3be6ccef1734666dc7913eb14e9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-023.zip"
+                   },
+                   {
+                       "surah":  24,
+                       "file_name":  "saad-al-ghamidi-024.zip",
+                       "size_bytes":  7925045,
+                       "sha256":  "14fd0053aa240f4b40539a57a97f5cc69a4ed419a661f8d59e08dde110d0279d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-024.zip"
+                   },
+                   {
+                       "surah":  25,
+                       "file_name":  "saad-al-ghamidi-025.zip",
+                       "size_bytes":  4999217,
+                       "sha256":  "bcfdc3c7305033f8e0e50be433318aefa5fd91bdfbf1a41cbb282adb0de8ea7c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-025.zip"
+                   },
+                   {
+                       "surah":  26,
+                       "file_name":  "saad-al-ghamidi-026.zip",
+                       "size_bytes":  7137710,
+                       "sha256":  "43b16307b1d648b5268c94188e0c1da884c5253ab6934427b030aa7bd43a8eda",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-026.zip"
+                   },
+                   {
+                       "surah":  27,
+                       "file_name":  "saad-al-ghamidi-027.zip",
+                       "size_bytes":  7079256,
+                       "sha256":  "269ecf5a56e30688b3188920256ab4eab9b1814db16fb2b2e00ef4c2b89248b7",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-027.zip"
+                   },
+                   {
+                       "surah":  28,
+                       "file_name":  "saad-al-ghamidi-028.zip",
+                       "size_bytes":  7423235,
+                       "sha256":  "cbde635f8d3caac9c1a01afd1a6f055d4481112f2592696ff86a1a97b6d5096b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-028.zip"
+                   },
+                   {
+                       "surah":  29,
+                       "file_name":  "saad-al-ghamidi-029.zip",
+                       "size_bytes":  6000526,
+                       "sha256":  "595f3e7537d15c138d10d9bd96f9b84cc56a6c48bfcd376f7e8a1d3a8c1f4d24",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-029.zip"
+                   },
+                   {
+                       "surah":  30,
+                       "file_name":  "saad-al-ghamidi-030.zip",
+                       "size_bytes":  4427125,
+                       "sha256":  "fb5827ec92afaf2eb665606cadc59fd5e8d145c68d22cf9a734b5ab0d10a9dab",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-030.zip"
+                   },
+                   {
+                       "surah":  31,
+                       "file_name":  "saad-al-ghamidi-031.zip",
+                       "size_bytes":  2837317,
+                       "sha256":  "81d38312916f74fd926e3f6c0a9f0da137092df4473b5146bd68fb00bea2ab7e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-031.zip"
+                   },
+                   {
+                       "surah":  32,
+                       "file_name":  "saad-al-ghamidi-032.zip",
+                       "size_bytes":  2148769,
+                       "sha256":  "b78b7a8ffb7505dc708ef9d232f810bcc18ca831e23ea195159fc4c32f973f0f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-032.zip"
+                   },
+                   {
+                       "surah":  33,
+                       "file_name":  "saad-al-ghamidi-033.zip",
+                       "size_bytes":  7679380,
+                       "sha256":  "7658e81ad2442425a0231bc62bc4b8312a0931c1e4c8896bd3908069b92e3ad5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-033.zip"
+                   },
+                   {
+                       "surah":  34,
+                       "file_name":  "saad-al-ghamidi-034.zip",
+                       "size_bytes":  5086638,
+                       "sha256":  "8c366676e47fce85732a874a2dfca9382df8e17c8e97bf0be89f632f5e9b3150",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-034.zip"
+                   },
+                   {
+                       "surah":  35,
+                       "file_name":  "saad-al-ghamidi-035.zip",
+                       "size_bytes":  4296609,
+                       "sha256":  "9a911128cec17943368782b544966b424d823479e845ca19d4f3d17c970782b9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-035.zip"
+                   },
+                   {
+                       "surah":  36,
+                       "file_name":  "saad-al-ghamidi-036.zip",
+                       "size_bytes":  3958406,
+                       "sha256":  "43e28a05c3163cd3a26c0986d9a27b3a0e3109bf1a8ade17941b65cfc430d6fd",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-036.zip"
+                   },
+                   {
+                       "surah":  37,
+                       "file_name":  "saad-al-ghamidi-037.zip",
+                       "size_bytes":  5376804,
+                       "sha256":  "595ff9076bfb4cf9c4928f8de5eaaa13838f81276ff21a6b81ee674539c3d00c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-037.zip"
+                   },
+                   {
+                       "surah":  38,
+                       "file_name":  "saad-al-ghamidi-038.zip",
+                       "size_bytes":  4420928,
+                       "sha256":  "3d71fa65ee3b60b72bf3636bff9bd4fc2ca98ec4e48e30f2a9052bb6e0001044",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-038.zip"
+                   },
+                   {
+                       "surah":  39,
+                       "file_name":  "saad-al-ghamidi-039.zip",
+                       "size_bytes":  7057914,
+                       "sha256":  "b4757b9677e12c029e3583f53f920f4fbafaa13e069766eefe4f7b05ec953190",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-039.zip"
+                   },
+                   {
+                       "surah":  40,
+                       "file_name":  "saad-al-ghamidi-040.zip",
+                       "size_bytes":  6689311,
+                       "sha256":  "2f408d3638804fee7618c0912606b771d9404dae1b57e23b502d7d7c7e5b2d7a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-040.zip"
+                   },
+                   {
+                       "surah":  41,
+                       "file_name":  "saad-al-ghamidi-041.zip",
+                       "size_bytes":  4615441,
+                       "sha256":  "97f3a968deff961ab213efa55b3025989585fe2883cbea5ae39868778daca633",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-041.zip"
+                   },
+                   {
+                       "surah":  42,
+                       "file_name":  "saad-al-ghamidi-042.zip",
+                       "size_bytes":  4638736,
+                       "sha256":  "aed65f02a166217ea9aa937e160efac714fb3d382406336746dd683072543dc9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-042.zip"
+                   },
+                   {
+                       "surah":  43,
+                       "file_name":  "saad-al-ghamidi-043.zip",
+                       "size_bytes":  5003774,
+                       "sha256":  "befe851bf7f6f3a8cf42da9aadfc64744c77a7c8fbacb3f1f3ad2e3c83e8dacc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-043.zip"
+                   },
+                   {
+                       "surah":  44,
+                       "file_name":  "saad-al-ghamidi-044.zip",
+                       "size_bytes":  2071728,
+                       "sha256":  "7390a0f85a125da9af0cd656518756a5bddda2c8bcce209faa4dd3f024f8ae97",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-044.zip"
+                   },
+                   {
+                       "surah":  45,
+                       "file_name":  "saad-al-ghamidi-045.zip",
+                       "size_bytes":  2703966,
+                       "sha256":  "1f3c0c57560feb5d9a0c951da54320d0f5a7c04430191941fd5eea979c89f8ee",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-045.zip"
+                   },
+                   {
+                       "surah":  46,
+                       "file_name":  "saad-al-ghamidi-046.zip",
+                       "size_bytes":  3587487,
+                       "sha256":  "c294d13e5a01ccb12f59bcc24f604070b986f253de45c6d97d30ae175f8d0c9a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-046.zip"
+                   },
+                   {
+                       "surah":  47,
+                       "file_name":  "saad-al-ghamidi-047.zip",
+                       "size_bytes":  2957750,
+                       "sha256":  "184a3f5b01e9be412a56c1f9199476120f50a42366dfdd9b0d2c85dd51a8f5bf",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-047.zip"
+                   },
+                   {
+                       "surah":  48,
+                       "file_name":  "saad-al-ghamidi-048.zip",
+                       "size_bytes":  3108283,
+                       "sha256":  "6bab6e871f72f746ccd312f0d688dcd8369b137f9a420040fcc47fa5a2ce3f44",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-048.zip"
+                   },
+                   {
+                       "surah":  49,
+                       "file_name":  "saad-al-ghamidi-049.zip",
+                       "size_bytes":  1945777,
+                       "sha256":  "a0ff4f3b7b5c745dd59d507ce5f0a932353ac9fe3eaf73611a737bc787198392",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-049.zip"
+                   },
+                   {
+                       "surah":  50,
+                       "file_name":  "saad-al-ghamidi-050.zip",
+                       "size_bytes":  2175538,
+                       "sha256":  "8674e271e548676c6c92c72afe7efa1bae214bed2ba712c67566c820e9938291",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-050.zip"
+                   },
+                   {
+                       "surah":  51,
+                       "file_name":  "saad-al-ghamidi-051.zip",
+                       "size_bytes":  2087229,
+                       "sha256":  "5f8233d06dce1fa372ec25f4daf943bead6599c0228e47fe2d1a823cf45ef4d1",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-051.zip"
+                   },
+                   {
+                       "surah":  52,
+                       "file_name":  "saad-al-ghamidi-052.zip",
+                       "size_bytes":  1827288,
+                       "sha256":  "5a1e9c3a80be59847c5bc06c5c70885b417715fb1c4dbace24c83ae20101da7f",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-052.zip"
+                   },
+                   {
+                       "surah":  53,
+                       "file_name":  "saad-al-ghamidi-053.zip",
+                       "size_bytes":  2162754,
+                       "sha256":  "75a57887efa661359ac95f7d90439082cf427950b0cc8a6cdbc2a1cac1c1ea3e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-053.zip"
+                   },
+                   {
+                       "surah":  54,
+                       "file_name":  "saad-al-ghamidi-054.zip",
+                       "size_bytes":  1990471,
+                       "sha256":  "ff4338f8280b82bf77582462cd9ffadafd3b542d8aa53338bf8066a223e0edb4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-054.zip"
+                   },
+                   {
+                       "surah":  55,
+                       "file_name":  "saad-al-ghamidi-055.zip",
+                       "size_bytes":  2569879,
+                       "sha256":  "01bd866ecce3317ec8746db4098d08b82691c7116860fa6a85700983283edfcf",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-055.zip"
+                   },
+                   {
+                       "surah":  56,
+                       "file_name":  "saad-al-ghamidi-056.zip",
+                       "size_bytes":  2534129,
+                       "sha256":  "070fe616ca26d39ecc37606382689b55b9660b5cebb978d6a60dbaa67d94c776",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-056.zip"
+                   },
+                   {
+                       "surah":  57,
+                       "file_name":  "saad-al-ghamidi-057.zip",
+                       "size_bytes":  3381308,
+                       "sha256":  "fac09ab922c15fc3050c9a0a415249dd228b4a2863e6440b583fbab2f6532d9e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-057.zip"
+                   },
+                   {
+                       "surah":  58,
+                       "file_name":  "saad-al-ghamidi-058.zip",
+                       "size_bytes":  2650653,
+                       "sha256":  "fa115cb57f2c33fd433c523c7c10e17a1254233fbb58cae045d9041415de178e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-058.zip"
+                   },
+                   {
+                       "surah":  59,
+                       "file_name":  "saad-al-ghamidi-059.zip",
+                       "size_bytes":  2496069,
+                       "sha256":  "a753eaf0c9a9dd0e48bc57c7ee204e11ab3660c9e98ac65d08493ae1449023e0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-059.zip"
+                   },
+                   {
+                       "surah":  60,
+                       "file_name":  "saad-al-ghamidi-060.zip",
+                       "size_bytes":  2093173,
+                       "sha256":  "12139740f22757e7a2b24ca9f1025e7c8663389c7c5cbdb568657da4e62d17b5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-060.zip"
+                   },
+                   {
+                       "surah":  61,
+                       "file_name":  "saad-al-ghamidi-061.zip",
+                       "size_bytes":  1254099,
+                       "sha256":  "34c10e89b1dad81d75f95fcf2f8ff134bf2581e9d7f5b6dbd0e403322a0bb339",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-061.zip"
+                   },
+                   {
+                       "surah":  62,
+                       "file_name":  "saad-al-ghamidi-062.zip",
+                       "size_bytes":  954265,
+                       "sha256":  "c338899b930bc6f023770cdfeee7672fa49df5db73a83b08e8299f99c7563a18",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-062.zip"
+                   },
+                   {
+                       "surah":  63,
+                       "file_name":  "saad-al-ghamidi-063.zip",
+                       "size_bytes":  1000506,
+                       "sha256":  "7373aa5202204524391ffc9c17b9002f164667bcfa4d427e9a67043e10a3f693",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-063.zip"
+                   },
+                   {
+                       "surah":  64,
+                       "file_name":  "saad-al-ghamidi-064.zip",
+                       "size_bytes":  1353486,
+                       "sha256":  "62c1e5d9fa0a61dbdc645948994629d22f303a1bb7704f2b17e67fa7fe7e5c4c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-064.zip"
+                   },
+                   {
+                       "surah":  65,
+                       "file_name":  "saad-al-ghamidi-065.zip",
+                       "size_bytes":  1601642,
+                       "sha256":  "ec5fcd14934ad2084f00fe643a3f6d7815b2a06bf93b523b99e6dcb2f02c616b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-065.zip"
+                   },
+                   {
+                       "surah":  66,
+                       "file_name":  "saad-al-ghamidi-066.zip",
+                       "size_bytes":  1455984,
+                       "sha256":  "07d6e82eb4df86614a6628e9a5d6d74c0df81bd44964e3a1c7be69710f0b79fa",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-066.zip"
+                   },
+                   {
+                       "surah":  67,
+                       "file_name":  "saad-al-ghamidi-067.zip",
+                       "size_bytes":  1924202,
+                       "sha256":  "d8273aed42a67974edb467ef1351cc498e7c501a4f975b1684bebca89a36076e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-067.zip"
+                   },
+                   {
+                       "surah":  68,
+                       "file_name":  "saad-al-ghamidi-068.zip",
+                       "size_bytes":  1796825,
+                       "sha256":  "fa37038594ea1a067c1d9e8f2eee4e1bc2661b9b251da878b6135c436c194a60",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-068.zip"
+                   },
+                   {
+                       "surah":  69,
+                       "file_name":  "saad-al-ghamidi-069.zip",
+                       "size_bytes":  1663715,
+                       "sha256":  "f9db6095f86148f8a33f98cd54ee16e2b679b9bd4c16bb6d29fecf8c26c4ec76",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-069.zip"
+                   },
+                   {
+                       "surah":  70,
+                       "file_name":  "saad-al-ghamidi-070.zip",
+                       "size_bytes":  1404050,
+                       "sha256":  "eaecbdccc9c1d235b64c3cfe39da99a0f1b0b551afc870825f8f1bb23efd6c5b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-070.zip"
+                   },
+                   {
+                       "surah":  71,
+                       "file_name":  "saad-al-ghamidi-071.zip",
+                       "size_bytes":  1314608,
+                       "sha256":  "0d98447c0f64ad22d18e3ef7bcee6ff842d9ac9de7bdbaa2c1e18ce1442548f9",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-071.zip"
+                   },
+                   {
+                       "surah":  72,
+                       "file_name":  "saad-al-ghamidi-072.zip",
+                       "size_bytes":  1524402,
+                       "sha256":  "9394908a5dfb96387f5d9d23ba5c8a45f3bcf652c3d30641f22a56c753a4f3af",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-072.zip"
+                   },
+                   {
+                       "surah":  73,
+                       "file_name":  "saad-al-ghamidi-073.zip",
+                       "size_bytes":  1175900,
+                       "sha256":  "0b17006cd2021a344e2ea87d1e17c5feeb966a3babf73361c687fc639a078dca",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-073.zip"
+                   },
+                   {
+                       "surah":  74,
+                       "file_name":  "saad-al-ghamidi-074.zip",
+                       "size_bytes":  1492073,
+                       "sha256":  "9006452c02198e8c469467889926f9f5eb97bdc12c7bed180023bb404d326b0e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-074.zip"
+                   },
+                   {
+                       "surah":  75,
+                       "file_name":  "saad-al-ghamidi-075.zip",
+                       "size_bytes":  910907,
+                       "sha256":  "5947aa948947a307c5d6864b5263556b3f1b67a32e915f1cdee8cf9205dae423",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-075.zip"
+                   },
+                   {
+                       "surah":  76,
+                       "file_name":  "saad-al-ghamidi-076.zip",
+                       "size_bytes":  1431686,
+                       "sha256":  "03e485e924c44166138d0ffcc015c68da48f09011ee8d5fef9ead20768f6db7e",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-076.zip"
+                   },
+                   {
+                       "surah":  77,
+                       "file_name":  "saad-al-ghamidi-077.zip",
+                       "size_bytes":  1221598,
+                       "sha256":  "856153ad3744ed41f1fc10f147b2ecd88d1e42b0c173104e708e52db02d47c7a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-077.zip"
+                   },
+                   {
+                       "surah":  78,
+                       "file_name":  "saad-al-ghamidi-078.zip",
+                       "size_bytes":  1203523,
+                       "sha256":  "3cc1e729fc147dc1d1171ee01a0db0402d4e96cc23a24cfdf2c593139e019c02",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-078.zip"
+                   },
+                   {
+                       "surah":  79,
+                       "file_name":  "saad-al-ghamidi-079.zip",
+                       "size_bytes":  1107567,
+                       "sha256":  "e8628a5a76edada1abcd42465e2715ff8b66afd4b97c60313a3f55edc4fd3285",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-079.zip"
+                   },
+                   {
+                       "surah":  80,
+                       "file_name":  "saad-al-ghamidi-080.zip",
+                       "size_bytes":  933704,
+                       "sha256":  "5fb0478b12dc09f407cd5e377832dd30174ed522c0479c44559e848e305b376c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-080.zip"
+                   },
+                   {
+                       "surah":  81,
+                       "file_name":  "saad-al-ghamidi-081.zip",
+                       "size_bytes":  624176,
+                       "sha256":  "d29b70771d9d08fd3690bd50ea8d54c58dd8f7945415cbea67b1d123e8809bbb",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-081.zip"
+                   },
+                   {
+                       "surah":  82,
+                       "file_name":  "saad-al-ghamidi-082.zip",
+                       "size_bytes":  510484,
+                       "sha256":  "c246f83c2287d7000dcae0e142c0249f002bb7a6e137645779a2e330c8d0edef",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-082.zip"
+                   },
+                   {
+                       "surah":  83,
+                       "file_name":  "saad-al-ghamidi-083.zip",
+                       "size_bytes":  1139426,
+                       "sha256":  "58d422c95b494f8278c9c94c65ecc3685f461bcac62a4e868dccefa6a629274b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-083.zip"
+                   },
+                   {
+                       "surah":  84,
+                       "file_name":  "saad-al-ghamidi-084.zip",
+                       "size_bytes":  639074,
+                       "sha256":  "bbd2be1479c4a675ec6dbf1602f2c9db7994fa4d00d7cf09116c1984f15d8892",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-084.zip"
+                   },
+                   {
+                       "surah":  85,
+                       "file_name":  "saad-al-ghamidi-085.zip",
+                       "size_bytes":  693787,
+                       "sha256":  "97c7aede7a1916a03d3f9a6c04a201919c63c40b78342706274b553c32489e44",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-085.zip"
+                   },
+                   {
+                       "surah":  86,
+                       "file_name":  "saad-al-ghamidi-086.zip",
+                       "size_bytes":  381614,
+                       "sha256":  "dc5a49aa5195247dcfff68154ee1f38fbeceef9295c2b340671b2e61811406ba",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-086.zip"
+                   },
+                   {
+                       "surah":  87,
+                       "file_name":  "saad-al-ghamidi-087.zip",
+                       "size_bytes":  405718,
+                       "sha256":  "c781171f58ce3c09380d237f633595bf1b994c51c3e3dda99f781f49c7b2df1d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-087.zip"
+                   },
+                   {
+                       "surah":  88,
+                       "file_name":  "saad-al-ghamidi-088.zip",
+                       "size_bytes":  569279,
+                       "sha256":  "6709742d96c827d7c810f1d9444164171d317ba9b8c953e6aa42dc4ac25d1b3a",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-088.zip"
+                   },
+                   {
+                       "surah":  89,
+                       "file_name":  "saad-al-ghamidi-089.zip",
+                       "size_bytes":  864906,
+                       "sha256":  "f943f73c44163c819efda35a05933c4074e6d484f601962dc4edb85289e0d624",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-089.zip"
+                   },
+                   {
+                       "surah":  90,
+                       "file_name":  "saad-al-ghamidi-090.zip",
+                       "size_bytes":  480004,
+                       "sha256":  "2ed0d29a6de90950119e586a85b8818f8a65bc7ec01358ed24aa2d83b7c08a39",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-090.zip"
+                   },
+                   {
+                       "surah":  91,
+                       "file_name":  "saad-al-ghamidi-091.zip",
+                       "size_bytes":  358439,
+                       "sha256":  "25a71381b439e2731f85d5a4aa1c15b786c37ae4071828612089000ade258c6b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-091.zip"
+                   },
+                   {
+                       "surah":  92,
+                       "file_name":  "saad-al-ghamidi-092.zip",
+                       "size_bytes":  463906,
+                       "sha256":  "0ce71396344474d20adf6aba60a922a896bc783b6e0d0b5c2f97aad6904807f5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-092.zip"
+                   },
+                   {
+                       "surah":  93,
+                       "file_name":  "saad-al-ghamidi-093.zip",
+                       "size_bytes":  266738,
+                       "sha256":  "00eb3f588d9a35616c6fe133992d13d3ed6193e11d41925b326f7d3d03f1abb0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-093.zip"
+                   },
+                   {
+                       "surah":  94,
+                       "file_name":  "saad-al-ghamidi-094.zip",
+                       "size_bytes":  158948,
+                       "sha256":  "6405e5ae2b552863a3a22ea4e2db8eb5272442474e8ca904b20775e0a178d2e4",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-094.zip"
+                   },
+                   {
+                       "surah":  95,
+                       "file_name":  "saad-al-ghamidi-095.zip",
+                       "size_bytes":  241511,
+                       "sha256":  "8698696113cc1a5d23dc052ff48d85f3e0c6053650518d208a91dbccff7f5486",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-095.zip"
+                   },
+                   {
+                       "surah":  96,
+                       "file_name":  "saad-al-ghamidi-096.zip",
+                       "size_bytes":  410425,
+                       "sha256":  "be546708f2a6b1426d9a83d921f08e82e82a3bfccc36ebee32968730ee889459",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-096.zip"
+                   },
+                   {
+                       "surah":  97,
+                       "file_name":  "saad-al-ghamidi-097.zip",
+                       "size_bytes":  182958,
+                       "sha256":  "9c66e34b9c8abbc28d1f96311ea770e318324b39e099e7546f98b8d08187fa64",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-097.zip"
+                   },
+                   {
+                       "surah":  98,
+                       "file_name":  "saad-al-ghamidi-098.zip",
+                       "size_bytes":  556070,
+                       "sha256":  "59f81c64568dff275b71f349775f38340ca24e4e8cf099f4a08bd9c032370b77",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-098.zip"
+                   },
+                   {
+                       "surah":  99,
+                       "file_name":  "saad-al-ghamidi-099.zip",
+                       "size_bytes":  238114,
+                       "sha256":  "eab66aaf8470f000b45d61af4feed9829746c2a8505248d54bbcec87bae0afbc",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-099.zip"
+                   },
+                   {
+                       "surah":  100,
+                       "file_name":  "saad-al-ghamidi-100.zip",
+                       "size_bytes":  282160,
+                       "sha256":  "0a7f19eb0cf2b891e27b000dc89d1eabf9f3b8d1471a451cad11af6918d76c49",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-100.zip"
+                   },
+                   {
+                       "surah":  101,
+                       "file_name":  "saad-al-ghamidi-101.zip",
+                       "size_bytes":  250160,
+                       "sha256":  "77fb12f60d707c679e7ec70f5b5996c6e12a0cd170da45bd5a54eb2a68fc2452",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-101.zip"
+                   },
+                   {
+                       "surah":  102,
+                       "file_name":  "saad-al-ghamidi-102.zip",
+                       "size_bytes":  214861,
+                       "sha256":  "94b98398582b8f57356b01b6b3b78e058dba3806122e823cbb51237e4c3e98db",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-102.zip"
+                   },
+                   {
+                       "surah":  103,
+                       "file_name":  "saad-al-ghamidi-103.zip",
+                       "size_bytes":  104388,
+                       "sha256":  "222532a68124d4e9edd26db015e180e0be3cf327e8dc2c3160f9a7a6fede1089",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-103.zip"
+                   },
+                   {
+                       "surah":  104,
+                       "file_name":  "saad-al-ghamidi-104.zip",
+                       "size_bytes":  220957,
+                       "sha256":  "c5b331e258695ab6e5f6685963e6d4f69a9dbac236c8c514c108668461ca1c1c",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-104.zip"
+                   },
+                   {
+                       "surah":  105,
+                       "file_name":  "saad-al-ghamidi-105.zip",
+                       "size_bytes":  160090,
+                       "sha256":  "3d294bcb8cc420d55dc8b90eeac812c858f4d2b0b0fd89d85cfe4073e095b4a2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-105.zip"
+                   },
+                   {
+                       "surah":  106,
+                       "file_name":  "saad-al-ghamidi-106.zip",
+                       "size_bytes":  150854,
+                       "sha256":  "c346a377310df9aef6307b427b30daa5486a77b534a809efb3aa9d65c53d51a3",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-106.zip"
+                   },
+                   {
+                       "surah":  107,
+                       "file_name":  "saad-al-ghamidi-107.zip",
+                       "size_bytes":  199215,
+                       "sha256":  "e3f7a44d378a84bac7e1c0809382b64b7f4b43f2d65884e3234fe81d34fbde83",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-107.zip"
+                   },
+                   {
+                       "surah":  108,
+                       "file_name":  "saad-al-ghamidi-108.zip",
+                       "size_bytes":  87273,
+                       "sha256":  "cbe0bac875850c5053fcf3ed6cd291426b98bb20c827eaeeed5fa993aa6f35f0",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-108.zip"
+                   },
+                   {
+                       "surah":  109,
+                       "file_name":  "saad-al-ghamidi-109.zip",
+                       "size_bytes":  194806,
+                       "sha256":  "48a603313964dd47e6c75a15fd8bbf21501ef211a9f203c5a969485db89221c5",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-109.zip"
+                   },
+                   {
+                       "surah":  110,
+                       "file_name":  "saad-al-ghamidi-110.zip",
+                       "size_bytes":  132475,
+                       "sha256":  "f719a8ad395cadb04873e9427b0b4d8cff45646d57d9a0b9ef78c52f1b7b7d44",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-110.zip"
+                   },
+                   {
+                       "surah":  111,
+                       "file_name":  "saad-al-ghamidi-111.zip",
+                       "size_bytes":  154343,
+                       "sha256":  "159619c762f15411cf32c5742fa6a6410bfe29efb55d874f1ff5255ed8c6c377",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-111.zip"
+                   },
+                   {
+                       "surah":  112,
+                       "file_name":  "saad-al-ghamidi-112.zip",
+                       "size_bytes":  82147,
+                       "sha256":  "56957d2c811b224acbb291160fea5df3bfa94a7f6f3995c428be575f78c2bb2b",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-112.zip"
+                   },
+                   {
+                       "surah":  113,
+                       "file_name":  "saad-al-ghamidi-113.zip",
+                       "size_bytes":  138801,
+                       "sha256":  "88ac084453a432fca183ca4ae36f8d95673220829424443e4d0568a75807c44d",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-113.zip"
+                   },
+                   {
+                       "surah":  114,
+                       "file_name":  "saad-al-ghamidi-114.zip",
+                       "size_bytes":  173907,
+                       "sha256":  "408f1435747065b444b5aba3e05927b74101fde30eee6297e1037fe2aa3d3ad2",
+                       "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-recitation-ghamidi-v1/saad-al-ghamidi-114.zip"
+                   }
+               ]
+}
