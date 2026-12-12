@@ -1,7 +1,7 @@
 ﻿{
     "app":  "Fahm Ul Quran",
-    "version":  "1.0.4",
-    "generated_at":  "2026-12-12T17:37:56Z",
+    "version":  "1.0.5",
+    "generated_at":  "2026-12-12T22:52:21Z",
     "releases":  [
                      {
                          "tag":  "tajweed-models-v1",
@@ -8754,6 +8754,66 @@
                                             "size_bytes":  907387,
                                             "sha256":  "367d5be60fdf74a7d5507e24dae59cd3f60e5d50e314e4740b689c5b4dc6383e",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-json-v1/urd-tirmidhi.json.zip"
+                                        }
+                                    ]
+                     },
+                     {
+                         "tag":  "islamic-books-v1",
+                         "title":  "Classical Islamic Books v1 (Urdu \u0026 English)",
+                         "assets":  [
+                                        {
+                                            "name":  "ar-raheeq-al-makhtum-english.pdf",
+                                            "size_bytes":  7076124,
+                                            "sha256":  "ce15052b8bef33dea1a0a09323e69d162927a6ec859aa9bbb250aaf997ebea1e",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/islamic-books-v1/ar-raheeq-al-makhtum-english.pdf"
+                                        },
+                                        {
+                                            "name":  "ar-raheeq-al-makhtum-urdu.pdf",
+                                            "size_bytes":  20820750,
+                                            "sha256":  "eb52c6132fbcaf2db390cf4739c4742f30ccd4fa25e3cb3cb0d48fa7f0d34e10",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/islamic-books-v1/ar-raheeq-al-makhtum-urdu.pdf"
+                                        },
+                                        {
+                                            "name":  "bahishti-zewar-english.pdf",
+                                            "size_bytes":  46359124,
+                                            "sha256":  "cd324eb5427087a64b5c563c7a6a2ba50ae11b5fe1c54213358be24b12af007f",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/islamic-books-v1/bahishti-zewar-english.pdf"
+                                        },
+                                        {
+                                            "name":  "bahishti-zewar-urdu.pdf",
+                                            "size_bytes":  20001635,
+                                            "sha256":  "ded9d7e5a2dfe50162dda9e1a864a192db61a36a6889442376096d8a2283f8b5",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/islamic-books-v1/bahishti-zewar-urdu.pdf"
+                                        },
+                                        {
+                                            "name":  "fazail-e-amaal-zakariyya-urdu.pdf",
+                                            "size_bytes":  32516771,
+                                            "sha256":  "b1ababc3a98dc0145b0dc42bc1296e34a82f4a3fc5ef5cd57ab678aa6142c949",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/islamic-books-v1/fazail-e-amaal-zakariyya-urdu.pdf"
+                                        },
+                                        {
+                                            "name":  "hayatus-sahabah-english.pdf",
+                                            "size_bytes":  13450172,
+                                            "sha256":  "27b2ef6c7e63a3b041cd34374069a0f09d391c19c6713cc1587bd0b12251fa67",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/islamic-books-v1/hayatus-sahabah-english.pdf"
+                                        },
+                                        {
+                                            "name":  "hayatus-sahabah-kandhlawi-urdu.pdf",
+                                            "size_bytes":  33478119,
+                                            "sha256":  "ab0e5f87b6212ba3923fe988656e201cb7ace9cafe98ddbfcecdf18ee379acff",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/islamic-books-v1/hayatus-sahabah-kandhlawi-urdu.pdf"
+                                        },
+                                        {
+                                            "name":  "seerat-un-nabi-shibli-urdu.pdf",
+                                            "size_bytes":  49576964,
+                                            "sha256":  "5b417503ee9294006de70d02bca2e6a2e40b35c82ab9c9019e9d5cb639eec7d8",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/islamic-books-v1/seerat-un-nabi-shibli-urdu.pdf"
+                                        },
+                                        {
+                                            "name":  "tareekh-al-tabari-english.pdf",
+                                            "size_bytes":  12361557,
+                                            "sha256":  "0b38f6784656f95171665a58c0db0f2800e7d3d854fac303535298d2b713a0d4",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/islamic-books-v1/tareekh-al-tabari-english.pdf"
                                         }
                                     ]
                      }
