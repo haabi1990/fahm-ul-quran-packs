@@ -1,7 +1,7 @@
 ﻿{
     "app":  "Fahm Ul Quran",
-    "version":  "1.0.5",
-    "generated_at":  "2026-12-12T22:52:21Z",
+    "version":  "1.0.6",
+    "generated_at":  "2026-12-13T01:26:42Z",
     "releases":  [
                      {
                          "tag":  "tajweed-models-v1",
@@ -740,10 +740,10 @@
                          "title":  "Quran Text, 12 Translations \u0026 4 Tafsirs SQLite v1",
                          "assets":  [
                                         {
-                                            "name":  "fahm-ul-quran-text.db.zip",
-                                            "size_bytes":  28126901,
-                                            "sha256":  "fbfb671b9e1b74449f32f5bb7415bbb5db1a68d8f66b2b2c4ef3aa9efdfd2b4c",
-                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-text-v1/fahm-ul-quran-text.db.zip"
+                                            "name":  "fahm-ul-quran-text-89ee03c64b14.db.zip",
+                                            "size_bytes":  29551090,
+                                            "sha256":  "ae26a82f6135741c3298efa9a7e0d48df2ff457597c7ee8d613652972bd6130d",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/quran-text-v1/fahm-ul-quran-text-89ee03c64b14.db.zip"
                                         }
                                     ]
                      },
