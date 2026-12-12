@@ -1,7 +1,7 @@
 ﻿{
     "app":  "Fahm Ul Quran",
-    "version":  "1.0.3",
-    "generated_at":  "2026-12-12T17:18:54Z",
+    "version":  "1.0.4",
+    "generated_at":  "2026-12-12T17:37:56Z",
     "releases":  [
                      {
                          "tag":  "tajweed-models-v1",
@@ -8426,12 +8426,6 @@
                          "title":  "Hadith Packs v1 (Arabic, Urdu \u0026 English SQLite)",
                          "assets":  [
                                         {
-                                            "name":  "mishkatAlMasabih-en-grades.json",
-                                            "size_bytes":  2206308,
-                                            "sha256":  "0feb33a8838471d420ee2372b8856b8d9e1fa064cd1126249d74bf4b1bcbe969",
-                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/mishkatAlMasabih-en-grades.json"
-                                        },
-                                        {
                                             "name":  "alAdabAlMufrad-c726b57bdf40.db.zip",
                                             "size_bytes":  1712944,
                                             "sha256":  "03b6f7d2a7058e5d1ef589e8806a93b23abaa1b26aa61af753d04f3128a35267",
@@ -8502,6 +8496,36 @@
                                             "size_bytes":  5756832,
                                             "sha256":  "555e9695f1abfda13ca7b15691821014edf53071b7a8e45f144eb108b637f545",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sahihMuslim-798f9f72e280.db.zip"
+                                        },
+                                        {
+                                            "name":  "sunanAbiDawud-4cd71ed6101c.db.zip",
+                                            "size_bytes":  4425562,
+                                            "sha256":  "ca556256cd5ceda95844da3593d7a856e9b0de2a78bb316c92c3862f6ee95198",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sunanAbiDawud-4cd71ed6101c.db.zip"
+                                        },
+                                        {
+                                            "name":  "sunanAdDarimi-7b6664efe20b.db.zip",
+                                            "size_bytes":  645658,
+                                            "sha256":  "246edaf735fee9c627e32c836788682a3b07dbc648b1a33f0e87f633438fadd3",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sunanAdDarimi-7b6664efe20b.db.zip"
+                                        },
+                                        {
+                                            "name":  "sunanIbneMajah-20ee13d3e633.db.zip",
+                                            "size_bytes":  3847008,
+                                            "sha256":  "987570ccf2b391f5b8a7d8931df0eaa96b48184f0b07a008bcec6fc9e6749248",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sunanIbneMajah-20ee13d3e633.db.zip"
+                                        },
+                                        {
+                                            "name":  "sunanNisai-90172a4eb844.db.zip",
+                                            "size_bytes":  3883341,
+                                            "sha256":  "888c8726e57eb893a46d43068687051a7ade79eb11119dca5e1a4e0f762710b3",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sunanNisai-90172a4eb844.db.zip"
+                                        },
+                                        {
+                                            "name":  "mishkatAlMasabih-en-grades.json",
+                                            "size_bytes":  2206308,
+                                            "sha256":  "0feb33a8838471d420ee2372b8856b8d9e1fa064cd1126249d74bf4b1bcbe969",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/mishkatAlMasabih-en-grades.json"
                                         }
                                     ]
                      },
