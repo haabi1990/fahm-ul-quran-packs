@@ -1,7 +1,7 @@
 ﻿{
     "app":  "Fahm Ul Quran",
-    "version":  "1.0.1",
-    "generated_at":  "2026-12-12T04:06:30Z",
+    "version":  "1.0.3",
+    "generated_at":  "2026-12-12T17:09:31Z",
     "releases":  [
                      {
                          "tag":  "tajweed-models-v1",
