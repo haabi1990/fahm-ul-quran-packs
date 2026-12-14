@@ -1,7 +1,7 @@
 ﻿{
     "app":  "Fahm Ul Quran",
-    "version":  "1.0.8",
-    "generated_at":  "2026-12-14T23:41:07Z",
+    "version":  "1.0.9",
+    "generated_at":  "2026-12-15T00:19:03Z",
     "releases":  [
                      {
                          "tag":  "tajweed-models-v1",
@@ -8829,158 +8829,158 @@
                                         },
                                         {
                                             "name":  "avatar_abul-hasan-nadwi.png",
-                                            "size_bytes":  4085,
-                                            "sha256":  "c50a0d444783659983463ad56465e9f6c9f291c35c0ef2bf3516aeac4519f0a5",
+                                            "size_bytes":  73818,
+                                            "sha256":  "d16234c3c2219afc03ce165960a4a6524bfeb22af974560b522f0e9339452276",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_abul-hasan-nadwi.png"
                                         },
                                         {
                                             "name":  "avatar_al-albani.png",
-                                            "size_bytes":  3828,
-                                            "sha256":  "7f7f4a9d6797c390144ae0096274f28444fcae3acf4bb74d11b56a1e2e7c7663",
+                                            "size_bytes":  81013,
+                                            "sha256":  "fa1da47aa61513667c3aea4301486560dc5de0b6c940126278583ede3dbac0f7",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_al-albani.png"
                                         },
                                         {
                                             "name":  "avatar_ashraf-thanwi.png",
-                                            "size_bytes":  4375,
-                                            "sha256":  "55de900de30df992df2f1923e2bdcc912d3bade1ec38f10fb6ca56bd1b6fc836",
+                                            "size_bytes":  74308,
+                                            "sha256":  "7ad87feb3bfe3dfa3b8e7f5ec1f83dcdc3c752245c418b6b7bc770ce63c84276",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_ashraf-thanwi.png"
                                         },
                                         {
                                             "name":  "avatar_bilal-philips.png",
-                                            "size_bytes":  108443,
-                                            "sha256":  "c429dad158dc5d0baa90c4a51bd3a90f850f683f053f585d22e638765630e40b",
+                                            "size_bytes":  108970,
+                                            "sha256":  "8195bf72f622dc626598d46e347ba21dbfd20a17844f2054696a77a1a33d8dec",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_bilal-philips.png"
                                         },
                                         {
                                             "name":  "avatar_hamza-yusuf.png",
-                                            "size_bytes":  95790,
-                                            "sha256":  "6fd1da309f62248cafeb089575f73ed754dceb98090cb93e31883c2e4be7c129",
+                                            "size_bytes":  97309,
+                                            "sha256":  "51dbdc123c3e6ca7e7f6fd87d772e76b482e89a81416d98d597f346348cabba0",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_hamza-yusuf.png"
                                         },
                                         {
                                             "name":  "avatar_ibn-baz.png",
-                                            "size_bytes":  4375,
-                                            "sha256":  "55de900de30df992df2f1923e2bdcc912d3bade1ec38f10fb6ca56bd1b6fc836",
+                                            "size_bytes":  90270,
+                                            "sha256":  "1d6a6d66a14c3ed83adb1454d0966c54dd604803d5bf43b7400798972532eb8c",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_ibn-baz.png"
                                         },
                                         {
                                             "name":  "avatar_ibn-kathir.png",
-                                            "size_bytes":  3101,
-                                            "sha256":  "09a23eddca1384d0a39c3f057fcce91c8ffe87eca27ce7cf6299fc51b287670d",
+                                            "size_bytes":  75738,
+                                            "sha256":  "1e1996dd18df82ec5a2d28eddd4432da2529a699fa7dea06986491531d8854a3",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_ibn-kathir.png"
                                         },
                                         {
                                             "name":  "avatar_ibn-qayyim.png",
-                                            "size_bytes":  5204,
-                                            "sha256":  "9c5eac37fb7807909aafa24dd6d5259ad64676dad5e32425e64e4de6e979e2b5",
+                                            "size_bytes":  121237,
+                                            "sha256":  "f4725831838b5c8d276ad92020eab7ba123436663801f8f9dc74510abf734452",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_ibn-qayyim.png"
                                         },
                                         {
                                             "name":  "avatar_ibn-taymiyyah.png",
-                                            "size_bytes":  3110,
-                                            "sha256":  "819bbc1c0e8e6ce825c18b87caf8fb1d8bff91301f0b4579644e4a23effb106c",
+                                            "size_bytes":  51686,
+                                            "sha256":  "755647e36323dfe772fb35e737abb538e2d0005a54c922b6054a54a66571607e",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_ibn-taymiyyah.png"
                                         },
                                         {
                                             "name":  "avatar_imam-ghazali.png",
-                                            "size_bytes":  4336,
-                                            "sha256":  "94627238760b278fa7445b724e5786207345c718e8aecdd8d168df6ddd0e4a9f",
+                                            "size_bytes":  85165,
+                                            "sha256":  "81f94c0468c93f53d211a5650bcf97a4ccac7016db318f0a3520a4b3347a5dad",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_imam-ghazali.png"
                                         },
                                         {
                                             "name":  "avatar_imam-nawawi.png",
-                                            "size_bytes":  5784,
-                                            "sha256":  "f0212b30bd9a1d40dea248998a0fb37b265b8bf994549092e29ebcdf4ab244d4",
+                                            "size_bytes":  78668,
+                                            "sha256":  "05fd6d367b8ba42acbe763b16b2dfa0b96e6b341782e20413fc9d579a2b5369e",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_imam-nawawi.png"
                                         },
                                         {
                                             "name":  "avatar_imam-tabari.png",
-                                            "size_bytes":  3734,
-                                            "sha256":  "bdeea8d305e21126a0431acef0f4bc9df02bae8bb978fc9c1f42aa4f7a0ce9f9",
+                                            "size_bytes":  94613,
+                                            "sha256":  "30a238bf87a67364ddb2682f9915af261db605101d452fc0a6f81ba557e0ad66",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_imam-tabari.png"
                                         },
                                         {
                                             "name":  "avatar_israr-ahmad.png",
-                                            "size_bytes":  4275,
-                                            "sha256":  "43daf2ea7fba8afeea59b3f12fda8580ca0af89e4b077a59a2e129d7d5da98ee",
+                                            "size_bytes":  71207,
+                                            "sha256":  "863c92baf9b0474060c5342a0f5187e7925b192edb9ca56624edf0c9316f1a7a",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_israr-ahmad.png"
                                         },
                                         {
                                             "name":  "avatar_maududi.png",
-                                            "size_bytes":  4375,
-                                            "sha256":  "55de900de30df992df2f1923e2bdcc912d3bade1ec38f10fb6ca56bd1b6fc836",
+                                            "size_bytes":  77998,
+                                            "sha256":  "f7226b133400fa77798f2d8b27ab30b5798b9433f88f43f5fcbd999c23462606",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_maududi.png"
                                         },
                                         {
                                             "name":  "avatar_mubarakpuri.png",
-                                            "size_bytes":  5917,
-                                            "sha256":  "2b760f5795b6e0067d42b3b8d87087bae398844ed65c3e98ab1174be41a201e2",
+                                            "size_bytes":  50609,
+                                            "sha256":  "38d87f7e81b2017cf1c8435c0f4a8acdbe0175fd86ba51c3549e21b2f1f77389",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_mubarakpuri.png"
                                         },
                                         {
                                             "name":  "avatar_mufti-menk.png",
-                                            "size_bytes":  3694,
-                                            "sha256":  "9ffbe09906b209329cf08f0337d3be1c5fc6dca72d9a1a3cf54834b1e82d21f7",
+                                            "size_bytes":  67859,
+                                            "sha256":  "382ef11b2afc976e36ce74b25e4098d2159bd2c321ebaa31de12112ca06885d9",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_mufti-menk.png"
                                         },
                                         {
                                             "name":  "avatar_pir-naseer.png",
-                                            "size_bytes":  4495,
-                                            "sha256":  "f7d116d0f4815ba45b9414a3822f467611a178f9f22ea6ef312d0aaac1980a41",
+                                            "size_bytes":  58014,
+                                            "sha256":  "b703912975727fcd3244d02298371e58671fd6ef9bfbbab459f792da8d92dbbd",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_pir-naseer.png"
                                         },
                                         {
                                             "name":  "avatar_shah-waliullah.png",
-                                            "size_bytes":  6466,
-                                            "sha256":  "b3e9343ee60b00ea07316438950a68a51141ad4d965e5dd5994d2f4e583bbf1d",
+                                            "size_bytes":  126509,
+                                            "sha256":  "b9b072a9076fe1c620dd593cb3a9395982106497d1f389c88b9055a8ee10e4dd",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_shah-waliullah.png"
                                         },
                                         {
                                             "name":  "avatar_shibli-nomani.png",
-                                            "size_bytes":  5625,
-                                            "sha256":  "a17efc9715e381af9283cc9d24318083c83a0dd09335b08a7007be692d25f454",
+                                            "size_bytes":  80617,
+                                            "sha256":  "7bbd52f8da80010bb126cf8d0eda1bea1ada4905514784e849588d1b568e9ded",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_shibli-nomani.png"
                                         },
                                         {
                                             "name":  "avatar_taqi-usmani.png",
-                                            "size_bytes":  77835,
-                                            "sha256":  "dd7db33ec9f11350f4e5550e9e6575765ee24490520ff24cc4d9aae712a0057b",
+                                            "size_bytes":  79637,
+                                            "sha256":  "b0dc9e0b0143c08efed090928139ee12b85cda4415a31149a76e54382cad40e1",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_taqi-usmani.png"
                                         },
                                         {
                                             "name":  "avatar_tariq-jameel.png",
-                                            "size_bytes":  3762,
-                                            "sha256":  "92fa4a5bf0c4cd207e8ae5af8cc41bd9f2ec92689e456641fcdb17fd6a76fe84",
+                                            "size_bytes":  67659,
+                                            "sha256":  "32572a6ce03932e5f6b10d20d0bed6159da061abcd1544d55b606cb4a6d5f2aa",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_tariq-jameel.png"
                                         },
                                         {
                                             "name":  "avatar_uthaymeen.png",
-                                            "size_bytes":  3735,
-                                            "sha256":  "59bb2ab0fe23383389f228a75b3e194aaca4a0d244ebb4f57a790f9a4af3988b",
+                                            "size_bytes":  130161,
+                                            "sha256":  "0e4dff1b50cf41416490d1d6ac72a0a0bdb160774f59fb3d2590b2cd3791c64c",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_uthaymeen.png"
                                         },
                                         {
                                             "name":  "avatar_wahiduddin.png",
-                                            "size_bytes":  90676,
-                                            "sha256":  "0964e51da29285cbdc91b6d68fb6cc387caae4378692a73a631eccecd284962a",
+                                            "size_bytes":  91878,
+                                            "sha256":  "445a19a806d831e9fd9eaea5ee9809609841902892490bf0e48424b4394592aa",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_wahiduddin.png"
                                         },
                                         {
                                             "name":  "avatar_yasir-qadhi.png",
-                                            "size_bytes":  57775,
-                                            "sha256":  "810db4b9f553d333ecafbc9ef36df34c8174541faa2c3c91be5c2db27c46877a",
+                                            "size_bytes":  59160,
+                                            "sha256":  "524c8e97ab653fc1c18ae7b910167820d1859c9184aaa012bb9abf5324d4ba4e",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_yasir-qadhi.png"
                                         },
                                         {
                                             "name":  "avatar_yusuf-kandhlawi.png",
-                                            "size_bytes":  5039,
-                                            "sha256":  "da3e7da2db91747d12cbffe709498d3318ce0b93f13eccd4a473a4ef0124a33e",
+                                            "size_bytes":  47522,
+                                            "sha256":  "7ea7448c7a5a8f90e36865914d36c055f50c984d07a8a98f5498c1e3360c1f52",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_yusuf-kandhlawi.png"
                                         },
                                         {
                                             "name":  "avatar_zakariyya.png",
-                                            "size_bytes":  4933,
-                                            "sha256":  "3989af265dec2477d9b52f095a82d672a88e5c819698f3b40581011ae4c3a1a1",
+                                            "size_bytes":  74291,
+                                            "sha256":  "2a5b8a7ae90216785e4c6ab8440150b224c14e3c41c7afdf76b2b30af949d5b7",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/avatar_zakariyya.png"
                                         },
                                         {
