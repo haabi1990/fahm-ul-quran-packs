@@ -1,7 +1,7 @@
 ﻿{
     "app":  "Fahm Ul Quran",
-    "version":  "1.0.9",
-    "generated_at":  "2026-12-15T00:19:03Z",
+    "version":  "1.1.0",
+    "generated_at":  "2026-12-15T01:10:25Z",
     "releases":  [
                      {
                          "tag":  "tajweed-models-v1",
@@ -8823,8 +8823,8 @@
                          "assets":  [
                                         {
                                             "name":  "scholars-catalog.json",
-                                            "size_bytes":  53519,
-                                            "sha256":  "9d146575884ff3ab1c2b48bf230f40d3a4ccaf3ba3646f2bab713722bf139215",
+                                            "size_bytes":  50924,
+                                            "sha256":  "66659c2a29f27ce49fd5b1003ca02069c4fef0a6f3f9305eeb87ccd565e9226d",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/scholars-catalog.json"
                                         },
                                         {
