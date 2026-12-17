@@ -1,7 +1,7 @@
 ﻿{
     "app":  "Fahm Ul Quran",
-    "version":  "1.1.5",
-    "generated_at":  "2026-12-17T23:03:24Z",
+    "version":  "1.1.6",
+    "generated_at":  "2026-12-17T23:11:53Z",
     "releases":  [
                      {
                          "tag":  "tajweed-models-v1",
@@ -8829,8 +8829,8 @@
                          "assets":  [
                                         {
                                             "name":  "scholars-catalog.json",
-                                            "size_bytes":  57546,
-                                            "sha256":  "ad549a129990fe49028be8680cb0bfc3c857cce022a84be093e05da7cb7c08b3",
+                                            "size_bytes":  58312,
+                                            "sha256":  "2ef079eb444c2122b87dc2fc3eef9a0564a8329c9fbb910b0be6cf733099bd01",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/scholars-catalog.json"
                                         },
                                         {
@@ -9222,6 +9222,18 @@
                                             "size_bytes":  2532550,
                                             "sha256":  "4f2f7b2b0224e6d9b29cebe398e5a1810b4fe7a35913f7a578320df7ae58609e",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/ibn-jawzi_en_5.pdf"
+                                        },
+                                        {
+                                            "name":  "ibn-jawzi_ur_2.pdf",
+                                            "size_bytes":  25634997,
+                                            "sha256":  "23c3b26808f380da49adef6971898418639ac01b6720abfff39204d13b2bad7c",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/ibn-jawzi_ur_2.pdf"
+                                        },
+                                        {
+                                            "name":  "ibn-jawzi_ur_4.pdf",
+                                            "size_bytes":  11337887,
+                                            "sha256":  "f23769927d74c41fd136c6cda7cecea97fa23b84e3246e18560f71c6b5f3e7bd",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v1/ibn-jawzi_ur_4.pdf"
                                         },
                                         {
                                             "name":  "ibn-kathir_en_1.pdf",
