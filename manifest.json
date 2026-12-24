@@ -1,7 +1,7 @@
 {
     "app":  "Fahm Ul Quran",
-    "version":  "1.1.8",
-    "generated_at":  "2026-12-18T23:06:18Z",
+    "version":  "1.2.0",
+    "generated_at":  "2026-12-24T18:05:27Z",
     "releases":  [
                      {
                          "tag":  "tajweed-models-v1",
@@ -8480,10 +8480,10 @@
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/muwattaMalik-039726f3df6b.db.zip"
                                         },
                                         {
-                                            "name":  "nahjulBalagha-619b6cacb574.db.zip",
-                                            "size_bytes":  535969,
-                                            "sha256":  "cc7101c6e7aa40e8e7702150b9e28c63240b757cb40c46de63201e404894c270",
-                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/nahjulBalagha-619b6cacb574.db.zip"
+                                            "name":  "nahjulBalagha-21ee5a72979f.db.zip",
+                                            "size_bytes":  1113700,
+                                            "sha256":  "8392c2504a47d3b74b5a2721977a595b07c5f79052a9ce0a6399133fdbd436db",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/nahjulBalagha-21ee5a72979f.db.zip"
                                         },
                                         {
                                             "name":  "riyadAsSalihin-1a0217658d80.db.zip",
@@ -9678,18 +9678,6 @@
                                             "size_bytes":  616526,
                                             "sha256":  "fc772ffe16ccf463c7247ced3f1689e674aeb33cc131a5a1c29bdbd52c7c3a5e",
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/scholars-books-v2/zakariyya_ur_5.pdf"
-                                        }
-                                    ]
-                     },
-                     {
-                         "tag":  "bayanat-v1",
-                         "title":  "Urdu Islamic Bayanat v1 (Syed Ataullah Shah Bukhari)",
-                         "assets":  [
-                                        {
-                                            "name":  "ataullah-shah-bukhari-bayanat.zip",
-                                            "size_bytes":  9514280,
-                                            "sha256":  "a5d65efb21e5a3f08bd3b8d7d73eec4d49b6148fbcaacff7a0129c3a0c461d13",
-                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/bayanat-v1/ataullah-shah-bukhari-bayanat.zip"
                                         }
                                     ]
                      }
