@@ -1,7 +1,7 @@
 {
     "app":  "Fahm Ul Quran",
-    "version":  "1.2.1",
-    "generated_at":  "2026-12-24T18:28:25Z",
+    "version":  "1.2.3",
+    "generated_at":  "2026-12-24T20:08:34Z",
     "releases":  [
                      {
                          "tag":  "tajweed-models-v1",
@@ -8456,34 +8456,22 @@
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/hisnAlMuslim-67d5e2834dc3.db.zip"
                                         },
                                         {
-                                            "name":  "jamiaTarmizi-4ae4b0b1b113.db.zip",
-                                            "size_bytes":  4737540,
-                                            "sha256":  "066a0e21f192e3a1eab0930e91202036cdb0f828179f9bed9ff613f01495cc8b",
-                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/jamiaTarmizi-4ae4b0b1b113.db.zip"
+                                            "name":  "jamiAtTirmidhi-2dd281afefb1.db.zip",
+                                            "size_bytes":  4526169,
+                                            "sha256":  "07d4905f8876da142daa81f89a044e6c5b119d1766deee5bb787e7f61be68b69",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/jamiAtTirmidhi-2dd281afefb1.db.zip"
                                         },
                                         {
-                                            "name":  "jamiAtTirmidhi-279d812f2072.db.zip",
-                                            "size_bytes":  4456318,
-                                            "sha256":  "f775a6fba03992ceedaf816d817849389a5d76f1a948fc6c1a1d97de9ddc70ea",
-                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/jamiAtTirmidhi-279d812f2072.db.zip"
+                                            "name":  "mishkatAlMasabih-fdac59b6755a.db.zip",
+                                            "size_bytes":  3274263,
+                                            "sha256":  "318a451617782d5758af0ac255df77da273b6729d055a6d3c9392132f30263b9",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/mishkatAlMasabih-fdac59b6755a.db.zip"
                                         },
                                         {
-                                            "name":  "mishkatAlMasabih-499bc09a9e50.db.zip",
-                                            "size_bytes":  3131221,
-                                            "sha256":  "cbebf303690916753f5258431373e548e1d86acfe67d0f1271aa439a008aa612",
-                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/mishkatAlMasabih-499bc09a9e50.db.zip"
-                                        },
-                                        {
-                                            "name":  "musnadAhmad-2dfa0b19640a.db.zip",
-                                            "size_bytes":  10900101,
-                                            "sha256":  "bdcf1b4ef99d41a702d8fbbb3e585fe70f71c5c4fe859dcffe7b581750095c63",
-                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/musnadAhmad-2dfa0b19640a.db.zip"
-                                        },
-                                        {
-                                            "name":  "musnadAhmen-678328268ea7.db.zip",
-                                            "size_bytes":  1745335,
-                                            "sha256":  "3ff01cbbb4df5a4efb4e38fd5cd85deee07367fce8c92c75826a2cd5dc6f6954",
-                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/musnadAhmen-678328268ea7.db.zip"
+                                            "name":  "musnadAhmad-156963c35d9d.db.zip",
+                                            "size_bytes":  10897384,
+                                            "sha256":  "e0ea879be614bc16e9cf51851613355891bf7510927bdfc05201a46a9a471b75",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/musnadAhmad-156963c35d9d.db.zip"
                                         },
                                         {
                                             "name":  "muwattaMalik-039726f3df6b.db.zip",
@@ -8504,28 +8492,28 @@
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/riyadAsSalihin-1a0217658d80.db.zip"
                                         },
                                         {
-                                            "name":  "sahihBukhari-cbb0adcbef5a.db.zip",
-                                            "size_bytes":  7712874,
-                                            "sha256":  "8699a768609427c1f276a1813b038e16140d3c66f32bfe5b7110ccef2f11768e",
-                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sahihBukhari-cbb0adcbef5a.db.zip"
+                                            "name":  "sahihBukhari-bca4072147dd.db.zip",
+                                            "size_bytes":  7933263,
+                                            "sha256":  "d5347c6ed7873b08b7bff3547a3c9ef5514dbee0061a88d4e3d1093f9ca3505d",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sahihBukhari-bca4072147dd.db.zip"
                                         },
                                         {
-                                            "name":  "sahihMuslim-23972b7fbedc.db.zip",
-                                            "size_bytes":  5461282,
-                                            "sha256":  "3787694f81297c0373469946dd02130f7948d04e25e8dc300dbf400dc3baa73b",
-                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sahihMuslim-23972b7fbedc.db.zip"
+                                            "name":  "sahihMuslim-47035861f625.db.zip",
+                                            "size_bytes":  5610120,
+                                            "sha256":  "1767fbdc8d87b189f8bbc39a946ce5b6a97797359b01bfbdb42288be32d54392",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sahihMuslim-47035861f625.db.zip"
                                         },
                                         {
-                                            "name":  "silsilaSahiha-c6c480ec254a.db.zip",
-                                            "size_bytes":  2104812,
-                                            "sha256":  "ea85e88716312baaec667ceac4d933221f47cfeb9c54bc54f8ac407d440082dc",
-                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/silsilaSahiha-c6c480ec254a.db.zip"
+                                            "name":  "silsilaSahiha-f13282b39895.db.zip",
+                                            "size_bytes":  2164046,
+                                            "sha256":  "d71e09967768c7b44bf86a3deef7573c2543f318d597ab422a38778330473bb7",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/silsilaSahiha-f13282b39895.db.zip"
                                         },
                                         {
-                                            "name":  "sunanAbiDawud-3826eb6caedf.db.zip",
-                                            "size_bytes":  4835620,
-                                            "sha256":  "e955881f3b38522d6cd0ab978022288b02d92ee6b9210a080fdfb89005898a50",
-                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sunanAbiDawud-3826eb6caedf.db.zip"
+                                            "name":  "sunanAbiDawud-bb4176d3d6d1.db.zip",
+                                            "size_bytes":  4952051,
+                                            "sha256":  "61fa8b14e88c47ddee67fe24cdb9d2b6f68511c473e7e84efc0e5dbd9cf8e61f",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sunanAbiDawud-bb4176d3d6d1.db.zip"
                                         },
                                         {
                                             "name":  "sunanAdDarimi-7b6664efe20b.db.zip",
@@ -8534,28 +8522,16 @@
                                             "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sunanAdDarimi-7b6664efe20b.db.zip"
                                         },
                                         {
-                                            "name":  "sunanAnNasai-a4584662b70d.db.zip",
-                                            "size_bytes":  3943534,
-                                            "sha256":  "03cb1504edd8d7ec0f8f823e15067d25b3566192456507afea9f28dc1af5cb7a",
-                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sunanAnNasai-a4584662b70d.db.zip"
+                                            "name":  "sunanAnNasai-2dba0e13ea60.db.zip",
+                                            "size_bytes":  4047820,
+                                            "sha256":  "498b7232f9bab0eccbfe2c2d75d82496d08993bd539dd97b58fe46e704ef90e4",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sunanAnNasai-2dba0e13ea60.db.zip"
                                         },
                                         {
-                                            "name":  "sunanIbneMajah-20ee13d3e633.db.zip",
-                                            "size_bytes":  3847008,
-                                            "sha256":  "987570ccf2b391f5b8a7d8931df0eaa96b48184f0b07a008bcec6fc9e6749248",
-                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sunanIbneMajah-20ee13d3e633.db.zip"
-                                        },
-                                        {
-                                            "name":  "sunanIbnMajah-8817b2f15bce.db.zip",
-                                            "size_bytes":  3711526,
-                                            "sha256":  "c6cf9f201eb70ef6e76521cc50d016c971a65627f38e359f03aaf9670821ad8f",
-                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sunanIbnMajah-8817b2f15bce.db.zip"
-                                        },
-                                        {
-                                            "name":  "sunanNisai-90172a4eb844.db.zip",
-                                            "size_bytes":  3883341,
-                                            "sha256":  "888c8726e57eb893a46d43068687051a7ade79eb11119dca5e1a4e0f762710b3",
-                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sunanNisai-90172a4eb844.db.zip"
+                                            "name":  "sunanIbnMajah-cd2ec2555c2d.db.zip",
+                                            "size_bytes":  3763126,
+                                            "sha256":  "ae723e3d654f73b5bf5e7bacd1777d3c6432165c0d305855fd93f3bc9d195fbd",
+                                            "url":  "https://github.com/haabi1990/fahm-ul-quran-packs/releases/download/hadith-v1/sunanIbnMajah-cd2ec2555c2d.db.zip"
                                         },
                                         {
                                             "name":  "mishkatAlMasabih-en-grades.json",
